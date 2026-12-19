@@ -1,0 +1,2107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="g1_ryh5">
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/base_link_visual_0.stl" />
+      </geometry>
+      <material name="base_link_1">
+        <color rgba=".59 .008 .008 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/base_link_visual_1.stl" />
+      </geometry>
+      <material name="base_link_2">
+        <color rgba=".035 .043 .055 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/base_link_visual_2.stl" />
+      </geometry>
+      <material name="base_link_3">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="23.208538055419922" />
+      <origin xyz="-0.0134486975148 0.00152103940491 -0.0320076756179" rpy="0 0 0" />
+      <inertia ixx="0.38695565441074703" ixy="0.0001354175192475374" ixz="0.0066930130378777" iyy="0.3668004043044225" iyz="0.00010571358793657691" izz="0.5468529338614296" />
+    </inertial>
+  </link>
+  <link name="body_link1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/body_link1_visual_0.stl" />
+      </geometry>
+      <material name="body_link1_1">
+        <color rgba=".035 .043 .055 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="3.262754440307617" />
+      <origin xyz="0.0338351540267 -0.00248044054024 0.000838431122247" rpy="0 0 0" />
+      <inertia ixx="0.012830186206057746" ixy="8.249677573664978e-06" ixz="1.3825432580807164e-05" iyy="0.006104109772431141" iyz="-7.993927757910548e-06" izz="0.011172109283415128" />
+    </inertial>
+  </link>
+  <joint name="idx01_body_joint1" type="fixed">
+    <parent link="base_link" />
+    <child link="body_link1" />
+    <origin xyz="0 0 1.06850002527" rpy="0 0 0" />
+  </joint>
+  <link name="body_link2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/body_link2_visual_0.stl" />
+      </geometry>
+      <material name="body_link2_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/body_link2_visual_1.stl" />
+      </geometry>
+      <material name="body_link2_2">
+        <color rgba=".035 .043 .055 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="7.531991958618164" />
+      <origin xyz="0.193733558059 -0.000484180171043 -0.00124011421576" rpy="0 0 0" />
+      <inertia ixx="0.01654668468144407" ixy="0.0002744413257878559" ixz="0.0010275738096588575" iyy="0.04454412052151256" iyz="-0.0002368582458127686" izz="0.040203635945682124" />
+    </inertial>
+  </link>
+  <joint name="idx02_body_joint2" type="fixed">
+    <parent link="body_link1" />
+    <child link="body_link2" />
+    <origin xyz="0.130999997258 0 0" rpy="-1.57079632679 0.645699 0" />
+  </joint>
+  <link name="arm_base_link" />
+  <joint name="idx10_arm_base_joint" type="fixed">
+    <parent link="body_link2" />
+    <child link="arm_base_link" />
+    <origin xyz="0 -0.305000007153 0" rpy="1.57079632679 0 0" />
+  </joint>
+  <link name="arm_l_base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_base_link_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_base_link_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.37595000863075256" />
+      <origin xyz="-0.00020640999719 0.000574879988562 0.0322959981859" rpy="0 0 0" />
+      <inertia ixx="0.0002433499952003537" ixy="1.2188071316976189e-06" ixz="-2.4281017070331775e-06" iyy="0.000240389967137402" iyz="6.6932025211732765e-06" izz="0.00032195000548173333" />
+    </inertial>
+  </link>
+  <joint name="idx11_arm_l_base_joint" type="fixed">
+    <parent link="arm_base_link" />
+    <child link="arm_l_base_link" />
+    <origin xyz="0 0.0250000003725 0" rpy="-1.57079632679 0 0" />
+  </joint>
+  <link name="arm_l_link1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link1_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_link1_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link1_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4936000108718872" />
+      <origin xyz="-0.00126549997367 -0.000437779992353 -0.0183879993856" rpy="0 0 0" />
+      <inertia ixx="0.0007539600951460913" ixy="6.693510704588505e-06" ixz="6.114101929412201e-06" iyy="0.0006575499749589894" iyz="1.2196002590640807e-06" izz="0.0003184799945270657" />
+    </inertial>
+  </link>
+  <joint name="idx21_arm_l_joint1" type="revolute">
+    <parent link="arm_l_base_link" />
+    <child link="arm_l_link1" />
+    <origin xyz="0 0 0.185900002718" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_l_link2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link2_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_link2_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link2_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4624499976634979" />
+      <origin xyz="5.30370016349e-05 -0.0782580003142 0.00470839999616" rpy="0 0 0" />
+      <inertia ixx="0.0006571899084218196" ixy="3.711202883138292e-07" ixz="-3.6668045560871853e-06" iyy="0.00043458999969203237" iyz="-2.5170009643450475e-05" izz="0.0007257100660868731" />
+    </inertial>
+  </link>
+  <joint name="idx22_arm_l_joint2" type="revolute">
+    <parent link="arm_l_link1" />
+    <child link="arm_l_link2" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 1.57079632679" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_l_link3">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link3_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_link3_1">
+        <color rgba=".59 .008 .008 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link3_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.5002599954605103" />
+      <origin xyz="-0.00120319996495 0.000871399999596 -0.0552649982274" rpy="0 0 0" />
+      <inertia ixx="0.001301600175615281" ixy="3.1401050614622465e-06" ixz="1.4255001630787819e-05" iyy="0.0014270000943572456" iyz="2.4361000668452557e-05" izz="0.0003358700083594825" />
+    </inertial>
+  </link>
+  <joint name="idx23_arm_l_joint3" type="revolute">
+    <parent link="arm_l_link2" />
+    <child link="arm_l_link3" />
+    <origin xyz="0 -0.305000007153 0" rpy="1.57079620759 1.57079632679 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_l_link4">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link4_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_link4_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link4_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.27472999691963196" />
+      <origin xyz="3.7034998968e-05 -0.0624799989164 0.00253770011477" rpy="0 0 0" />
+      <inertia ixx="0.00029284004174116163" ixy="4.6614996067753804e-07" ixz="6.235890983473093e-08" iyy="0.00018853002089662537" iyz="-1.1061992181978178e-06" izz="0.00031237995687342067" />
+    </inertial>
+  </link>
+  <joint name="idx24_arm_l_joint4" type="revolute">
+    <parent link="arm_l_link3" />
+    <child link="arm_l_link4" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 -3.14159256617" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_l_link5">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link5_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_link5_1">
+        <color rgba=".59 .008 .008 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link5_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2513900101184845" />
+      <origin xyz="-7.94039976854e-07 -0.00023094000062 -0.024142999202" rpy="0 0 0" />
+      <inertia ixx="0.00023516000844876943" ixy="-1.349599627571556e-09" ixz="-2.03140057158298e-08" iyy="0.0002880800070686819" iyz="-1.2106001481106801e-05" izz="0.00013068997834204097" />
+    </inertial>
+  </link>
+  <joint name="idx25_arm_l_joint5" type="revolute">
+    <parent link="arm_l_link4" />
+    <child link="arm_l_link5" />
+    <origin xyz="0 -0.197500005364 0" rpy="-1.57079632679 0 3.14159256617" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_l_link6">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link6_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_link6_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_link6_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2663399875164032" />
+      <origin xyz="1.76900005042e-06 -0.0866919979453 0.00255710002966" rpy="0 0 0" />
+      <inertia ixx="0.0003143400117139989" ixy="-2.925420280648978e-09" ixz="1.0017017436441733e-07" iyy="0.0001446399856923398" iyz="-2.03290070461461e-05" izz="0.0003245000224843647" />
+    </inertial>
+  </link>
+  <joint name="idx26_arm_l_joint6" type="revolute">
+    <parent link="arm_l_link5" />
+    <child link="arm_l_link6" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_l_end_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_end_link_visual_0.stl" />
+      </geometry>
+      <material name="arm_l_end_link_1">
+        <color rgba=".18 .2 .23 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_l_end_link_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.06157999858260155" />
+      <origin xyz="-7.51129991841e-05 -0.000245209987042 -0.0167050007731" rpy="0 0 0" />
+      <inertia ixx="1.840699866170623e-05" ixy="3.479581441091123e-08" ixz="-3.242404139254687e-09" iyy="1.8180000924787023e-05" iyz="1.1327002575108021e-07" izz="2.854700008284908e-05" />
+    </inertial>
+  </link>
+  <joint name="idx27_arm_l_joint7" type="revolute">
+    <parent link="arm_l_link6" />
+    <child link="arm_l_end_link" />
+    <origin xyz="0 -0.180500000715 0" rpy="1.57079632679 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_base_link_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_base_link_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.37595000863075256" />
+      <origin xyz="0.00020640999719 -0.000574879988562 0.0343960002065" rpy="0 0 0" />
+      <inertia ixx="0.0002433499952003537" ixy="1.2188071316976189e-06" ixz="2.4281017070331775e-06" iyy="0.000240389967137402" iyz="-6.6932025211732765e-06" izz="0.00032195000548173333" />
+    </inertial>
+  </link>
+  <joint name="idx12_arm_r_base_joint" type="fixed">
+    <parent link="arm_base_link" />
+    <child link="arm_r_base_link" />
+    <origin xyz="0 -0.0250000003725 0" rpy="-1.57079632679 0 -3.14159256617" />
+  </joint>
+  <link name="arm_r_link1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link1_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_link1_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link1_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4936000108718872" />
+      <origin xyz="0.00126789999194 -0.000158099996042 -0.0181089993566" rpy="0 0 0" />
+      <inertia ixx="0.0007539600227902223" ixy="-2.414403481642002e-06" ixz="-1.8364002873040838e-06" iyy="0.0006605000065471727" iyz="1.2174005228061456e-06" izz="0.0003155299770870919" />
+    </inertial>
+  </link>
+  <joint name="idx61_arm_r_joint1" type="revolute">
+    <parent link="arm_r_base_link" />
+    <child link="arm_r_link1" />
+    <origin xyz="0 0 0.187999993563" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_link2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link2_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_link2_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link2_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4166199862957001" />
+      <origin xyz="-0.000442070013378 -0.0822980031371 0.000194859996554" rpy="0 0 0" />
+      <inertia ixx="0.0005459199504381751" ixy="4.726498080301511e-06" ixz="2.4946027184997115e-06" iyy="0.0003950699596892608" iyz="-2.0629000611055116e-05" izz="0.0005779099848905301" />
+    </inertial>
+  </link>
+  <joint name="idx62_arm_r_joint2" type="revolute">
+    <parent link="arm_r_link1" />
+    <child link="arm_r_link2" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 -1.57079632679" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_link3">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link3_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_link3_1">
+        <color rgba=".59 .008 .008 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link3_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4941299855709076" />
+      <origin xyz="0.00105580000672 4.44159995823e-05 -0.0561279989779" rpy="0 0 0" />
+      <inertia ixx="0.0013405000444802013" ixy="-6.852659575898403e-07" ixz="-1.3380999149054084e-05" iyy="0.0014200000061143907" iyz="2.8510998319727067e-05" izz="0.0003760499966074422" />
+    </inertial>
+  </link>
+  <joint name="idx63_arm_r_joint3" type="revolute">
+    <parent link="arm_r_link2" />
+    <child link="arm_r_link3" />
+    <origin xyz="0 -0.305000007153 0" rpy="1.570796446 -1.57079632679 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_link4">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link4_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_link4_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link4_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.27472999691963196" />
+      <origin xyz="2.42120004259e-05 -0.0624799989164 0.00253599998541" rpy="0 0 0" />
+      <inertia ixx="0.00029283003864641327" ixy="4.558600722107081e-07" ixz="5.8041869604678344e-08" iyy="0.00018852000553718303" iyz="-1.1160007506636028e-06" izz="0.00031238003920374855" />
+    </inertial>
+  </link>
+  <joint name="idx64_arm_r_joint4" type="revolute">
+    <parent link="arm_r_link3" />
+    <child link="arm_r_link4" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 -3.14159256617" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_link5">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link5_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_link5_1">
+        <color rgba=".59 .008 .008 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link5_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2513900101184845" />
+      <origin xyz="2.62229991671e-06 -0.000230410005315 -0.0241410005838" rpy="0 0 0" />
+      <inertia ixx="0.00023516000911364714" ixy="-6.586795400783326e-09" ixz="-1.942798771060399e-08" iyy="0.00028807001113664664" iyz="-1.2107998913155137e-05" izz="0.0001306800083815047" />
+    </inertial>
+  </link>
+  <joint name="idx65_arm_r_joint5" type="revolute">
+    <parent link="arm_r_link4" />
+    <child link="arm_r_link5" />
+    <origin xyz="0 -0.197500005364 0" rpy="-1.57079632679 0 3.14159256617" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_link6">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link6_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_link6_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_link6_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2663399875164032" />
+      <origin xyz="5.03820001541e-06 -0.0866959989071 0.00255599990487" rpy="0 0 0" />
+      <inertia ixx="0.0003143399790382708" ixy="-1.2113246231183446e-09" ixz="1.0011007906446654e-07" iyy="0.00014463999342495683" iyz="-2.0330000554838636e-05" izz="0.0003244900211578835" />
+    </inertial>
+  </link>
+  <joint name="idx66_arm_r_joint6" type="revolute">
+    <parent link="arm_r_link5" />
+    <child link="arm_r_link6" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="arm_r_end_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_end_link_visual_0.stl" />
+      </geometry>
+      <material name="arm_r_end_link_1">
+        <color rgba=".18 .2 .23 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/arm_r_end_link_collision_1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.06157999858260155" />
+      <origin xyz="-7.51339975978e-05 -0.000245209987042 -0.0167050007731" rpy="0 0 0" />
+      <inertia ixx="1.8406999219413093e-05" ixy="3.481834030373706e-08" ixz="-3.2902020398930866e-09" iyy="1.8180001994767658e-05" iyz="1.13260044276434e-07" izz="2.8547003912129768e-05" />
+    </inertial>
+  </link>
+  <joint name="idx67_arm_r_joint7" type="revolute">
+    <parent link="arm_r_link6" />
+    <child link="arm_r_end_link" />
+    <origin xyz="0 -0.180500000715 0" rpy="1.57079632679 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="100" velocity="5" />
+  </joint>
+  <link name="head_link1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/head_link1_visual_0.stl" />
+      </geometry>
+      <material name="head_link1_1">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.41434288024902344" />
+      <origin xyz="0.0446068122983 0.00241753133014 0.0528373755515" rpy="0 0 0" />
+      <inertia ixx="0.00015869571721794246" ixy="-1.0459102312360727e-06" ixz="-6.585304259418399e-06" iyy="0.00011774286530571154" iyz="-2.6501133228256882e-06" izz="0.0001709470272083556" />
+    </inertial>
+  </link>
+  <joint name="idx11_head_joint1" type="fixed">
+    <parent link="body_link2" />
+    <child link="head_link1" />
+    <origin xyz="0 -0.441000014544 0" rpy="1.57079632679 -0.46 0" />
+  </joint>
+  <link name="head_link2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/head_link2_visual_0.stl" />
+      </geometry>
+      <material name="head_link2_1">
+        <color rgba=".035 .043 .055 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/head_link2_visual_1.stl" />
+      </geometry>
+      <material name="head_link2_2">
+        <color rgba=".9 .9 .9 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.7070639729499817" />
+      <origin xyz="0.0257009267807 0.0316254086792 -3.77390133508e-05" rpy="0 0 0" />
+      <inertia ixx="0.0020540958862937486" ixy="0.00034773016227562824" ixz="-2.138577414359237e-06" iyy="0.002003572935000084" iyz="5.161360012814811e-08" izz="0.0018499903647564648" />
+    </inertial>
+  </link>
+  <joint name="idx12_head_joint2" type="fixed">
+    <parent link="head_link1" />
+    <child link="head_link2" />
+    <origin xyz="0.0502379983664 0 0.0600650012493" rpy="-1.57079632679 0.26 0" />
+  </joint>
+  <link name="left_tcp" />
+  <joint name="left_tcp_fixed" type="fixed">
+    <parent link="arm_l_end_link" />
+    <child link="left_tcp" />
+    <origin xyz="0 0 0.0005" rpy="0 0 -1.57079632679" />
+  </joint>
+  <link name="left_palm">
+    <visual>
+      <origin xyz="0.089383787138421 -0.080279505252404 0.048636909993869" rpy="0.03183739125436039 -0.3345624453382028 0.4534107282347923" />
+      <geometry>
+        <box size="0.046 0.048 0.006" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.098132582903827 -0.07555616308178401 0.03833406517341" rpy="0.03183739125436039 -0.3345624453382028 0.4534107282347923" />
+      <geometry>
+        <box size="0.026 0.066 0.02" />
+      </geometry>
+      <material name="mat_11_17_23_255">
+        <color rgba="0.04500000178813934 0.06499999761581421 0.09000000357627869 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0125 -0.044 0.0255" rpy="-2.271650734679347 -0.2569189990481229 0.542297210974521" />
+      <geometry>
+        <cylinder radius="0.007" length="0.043289721643826724" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.018 -0.06 0.03900000000000001" rpy="-2.271650734679347 -0.2569189990481229 0.542297210974521" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.006999999999999998 -0.028 0.012" rpy="-2.271650734679347 -0.2569189990481229 0.542297210974521" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.047039518223388 -0.073363541431092 0.0407195700362165" rpy="-1.698769334194631 -1.136378620539997 1.255703524175679" />
+      <geometry>
+        <cylinder radius="0.007" length="0.06402608153983655" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.07607903644677599 -0.086727082862184 0.042439140072433" rpy="-1.698769334194631 -1.136378620539997 1.255703524175679" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.018 -0.06 0.03899999999999999" rpy="-1.698769334194631 -1.136378620539997 1.255703524175679" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.09783836863706349 -0.08484271208026001 0.0546230978922465" rpy="-2.96099711109321 0.2849246896276703 -2.01541781979173" />
+      <geometry>
+        <cylinder radius="0.003" length="0.0029999999999999025" />
+      </geometry>
+      <material name="mat_5_12_17_255">
+        <color rgba="0.01999999955296516 0.04600000008940697 0.06800000369548798 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0925016193953165 -0.07032529356716699 0.0544952234087105" rpy="-2.96099711109321 0.2849246896276703 -2.01541781979173" />
+      <geometry>
+        <cylinder radius="0.003" length="0.0029999999999999025" />
+      </geometry>
+      <material name="mat_107_128_145_255">
+        <color rgba="0.4199999868869781 0.5 0.5699999928474426 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0849843510182965 -0.090634062476972 0.0485489887465745" rpy="-2.96099711109321 0.2849246896276703 -2.01541781979173" />
+      <geometry>
+        <cylinder radius="0.003" length="0.0029999999999999025" />
+      </geometry>
+      <material name="mat_107_128_145_255">
+        <color rgba="0.4199999868869781 0.5 0.5699999928474426 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0782756170107035 -0.077729187123525 0.0500973855970245" rpy="-2.960997111093206 0.28492468962767 -2.015417819791705" />
+      <geometry>
+        <cylinder radius="0.003" length="0.002999999999999905" />
+      </geometry>
+      <material name="mat_5_12_17_255">
+        <color rgba="0.01999999955296516 0.04600000008940697 0.06800000369548798 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="left_palm_fixed" type="fixed">
+    <parent link="left_tcp" />
+    <child link="left_palm" />
+    <origin xyz="8.71279265369e-19 -5.08590345267e-19 -2.77555756156e-17" rpy="1.57079632679 -1.57079632679 0" />
+  </joint>
+  <link name="left_H5">
+    <inertial>
+      <origin xyz="-0.004214 -0.00056738 0.056936" rpy="0 0 0" />
+      <mass value="0.17117" />
+      <inertia ixx="0.00023364" ixy="-4.1366E-07" ixz="4.3196E-06" iyy="0.00014448" iyz="3.9771E-06" izz="0.00010117" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_H5.stl" />
+      </geometry>
+      <material name="left_H5_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_H5.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_H5_fixed" type="fixed">
+    <parent link="left_palm" />
+    <child link="left_H5" />
+    <origin xyz="0.0166981781414 0.00114397985455 -0.0036805429627" rpy="-0.660681680798 1.54675233358 -0.668188073744" />
+  </joint>
+  <link name="left_mlink11">
+    <inertial>
+      <origin xyz="-0.0058341 -0.00057794 0.0093937" rpy="0 0 0" />
+      <mass value="0.01138" />
+      <inertia ixx="8.3467E-07" ixy="-2.2179E-08" ixz="-1.4997E-07" iyy="1.1089E-06" iyz="-1.2039E-08" izz="1.0053E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink11.stl" />
+      </geometry>
+      <material name="left_mlink11_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink11.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_mlink12">
+    <inertial>
+      <origin xyz="-0.01929 0.0041666 3.625E-07" rpy="0 0 0" />
+      <mass value="0.017882" />
+      <inertia ixx="1.5415E-06" ixy="5.6128E-07" ixz="3.7314E-11" iyy="3.8397E-06" iyz="-4.1256E-11" izz="3.6781E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink12.stl" />
+      </geometry>
+      <material name="left_mlink12_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink12.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_mlink13">
+    <inertial>
+      <origin xyz="-0.014964 0.0066103 -7.1024E-06" rpy="0 0 0" />
+      <mass value="0.008177" />
+      <inertia ixx="8.9128E-07" ixy="7.0533E-07" ixz="-5.5686E-10" iyy="1.3449E-06" iyz="2.156E-10" izz="1.7346E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink13.stl" />
+      </geometry>
+      <material name="left_mlink13_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink13.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_mlink14">
+    <inertial>
+      <origin xyz="-0.010851 -0.0010084 -0.013249" rpy="0 0 0" />
+      <mass value="0.0045328" />
+      <inertia ixx="5.5586E-07" ixy="7.2503E-09" ixz="3.6798E-08" iyy="4.8338E-07" iyz="4.9856E-09" izz="1.2214E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink14.stl" />
+      </geometry>
+      <material name="left_mlink14_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_mlink14.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_slink21">
+    <inertial>
+      <origin xyz="-0.015711 -0.0026149 7.0798E-07" rpy="0 0 0" />
+      <mass value="0.010009" />
+      <inertia ixx="6.7801E-07" ixy="-1.9238E-07" ixz="-7.2488E-11" iyy="1.7185E-06" iyz="4.5525E-11" izz="1.5882E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink21.stl" />
+      </geometry>
+      <material name="left_slink21_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink21.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_slink22">
+    <inertial>
+      <origin xyz="-0.011656 -0.0014976 7.5639E-07" rpy="0 0 0" />
+      <mass value="0.0068868" />
+      <inertia ixx="3.3368E-07" ixy="-2.1814E-08" ixz="-2.7692E-11" iyy="5.0303E-07" iyz="1.263E-11" izz="4.7032E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink22.stl" />
+      </geometry>
+      <material name="left_slink22_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink22.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_slink23">
+    <inertial>
+      <origin xyz="-0.0086504 -0.0011498 5.3978E-05" rpy="0 0 0" />
+      <mass value="0.004283" />
+      <inertia ixx="1.3092E-07" ixy="-2.8965E-08" ixz="7.0665E-10" iyy="2.5219E-07" iyz="-7.0983E-10" izz="2.0641E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink23.stl" />
+      </geometry>
+      <material name="left_slink23_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink23.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_slink24">
+    <inertial>
+      <origin xyz="-0.00012915 -0.003682 -0.0030087" rpy="0 0 0" />
+      <mass value="0.0048744" />
+      <inertia ixx="1.4686E-07" ixy="-3.3917E-10" ixz="8.0914E-10" iyy="1.7236E-07" iyz="-2.6921E-08" izz="8.038E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink24.stl" />
+      </geometry>
+      <material name="left_slink24_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_slink24.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_zlink31">
+    <inertial>
+      <origin xyz="-0.018341 -0.0036727 3.469E-07" rpy="0 0 0" />
+      <mass value="0.011509" />
+      <inertia ixx="8.1042E-07" ixy="-3.2001E-07" ixz="-5.2564E-11" iyy="2.362E-06" iyz="7.0811E-11" izz="2.2653E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink31.stl" />
+      </geometry>
+      <material name="left_zlink31_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink31.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_zlink32">
+    <inertial>
+      <origin xyz="-0.014071 -0.001262 6.6456E-07" rpy="0 0 0" />
+      <mass value="0.0079401" />
+      <inertia ixx="4.111E-07" ixy="-2.4403E-08" ixz="-1.7985E-11" iyy="7.7617E-07" iyz="3.8451E-12" izz="7.4452E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink32.stl" />
+      </geometry>
+      <material name="left_zlink32_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink32.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_zlink33">
+    <inertial>
+      <origin xyz="-0.0013923 0.0086147 5.3876E-05" rpy="0 0 0" />
+      <mass value="0.0042829" />
+      <inertia ixx="2.5046E-07" ixy="3.2322E-08" ixz="-6.8879E-10" iyy="1.3264E-07" iyz="-7.274E-10" izz="2.0641E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink33.stl" />
+      </geometry>
+      <material name="left_zlink33_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink33.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_zlink34">
+    <inertial>
+      <origin xyz="-0.00015393 -0.0026511 -0.003753" rpy="0 0 0" />
+      <mass value="0.0048745" />
+      <inertia ixx="1.4686E-07" ixy="-1.8254E-10" ixz="6.4349E-10" iyy="1.7236E-07" iyz="-2.6925E-08" izz="8.0382E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink34.stl" />
+      </geometry>
+      <material name="left_zlink34_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_zlink34.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wlink41">
+    <inertial>
+      <origin xyz="-0.0026149 0.015711 7.1115E-07" rpy="0 0 0" />
+      <mass value="0.010009" />
+      <inertia ixx="1.7185E-06" ixy="1.9238E-07" ixz="4.4295E-11" iyy="6.78E-07" iyz="7.4426E-11" izz="1.5882E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlink41.stl" />
+      </geometry>
+      <material name="left_wlink41_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlink41.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wlink42">
+    <inertial>
+      <origin xyz="-0.0014976 0.011656 7.6297E-07" rpy="0 0 0" />
+      <mass value="0.0068868" />
+      <inertia ixx="5.0303E-07" ixy="2.1814E-08" ixz="1.2734E-11" iyy="3.3368E-07" iyz="2.8166E-11" izz="4.7032E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlink42.stl" />
+      </geometry>
+      <material name="left_wlink42_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlink42.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wlinkt43">
+    <inertial>
+      <origin xyz="-0.0011498 0.0086503 5.3949E-05" rpy="0 0 0" />
+      <mass value="0.0042829" />
+      <inertia ixx="2.5219E-07" ixy="2.8965E-08" ixz="-7.1096E-10" iyy="1.3092E-07" iyz="-7.0485E-10" izz="2.0642E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlinkt43.stl" />
+      </geometry>
+      <material name="left_wlinkt43_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlinkt43.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wlink44">
+    <inertial>
+      <origin xyz="-0.0015175 -0.0028335 -0.0012908" rpy="0 0 0" />
+      <mass value="0.0048745" />
+      <inertia ixx="1.5142E-07" ixy="9.7804E-09" ixz="-1.0984E-08" iyy="1.6779E-07" iyz="-2.4591E-08" izz="8.0382E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlink44.stl" />
+      </geometry>
+      <material name="left_wlink44_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_wlink44.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_xlink51">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-06" />
+      <inertia ixx="1e-08" ixy="0" ixz="0" iyy="1e-08" iyz="0" izz="1e-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink51.stl" />
+      </geometry>
+      <material name="left_xlink51_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink51.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_xlink52">
+    <inertial>
+      <origin xyz="-0.0021759 0.009657 -1.2368E-06" rpy="0 0 0" />
+      <mass value="0.0056949" />
+      <inertia ixx="3.1935E-07" ixy="1.6314E-08" ixz="-2.0571E-11" iyy="2.7546E-07" iyz="-6.0399E-11" izz="2.9611E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink52.stl" />
+      </geometry>
+      <material name="left_xlink52_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink52.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_xlink53">
+    <inertial>
+      <origin xyz="-0.0027638 0.0082772 5.386E-05" rpy="0 0 0" />
+      <mass value="0.0042829" />
+      <inertia ixx="2.371E-07" ixy="4.9398E-08" ixz="-5.6417E-10" iyy="1.46E-07" iyz="-8.2744E-10" izz="2.0641E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink53.stl" />
+      </geometry>
+      <material name="left_xlink53_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink53.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_xlink54">
+    <inertial>
+      <origin xyz="-0.00013757 -0.0021377 -0.00059984" rpy="0 0 0" />
+      <mass value="0.0048744" />
+      <inertia ixx="1.4686E-07" ixy="-3.8627E-10" ixz="8.6376E-10" iyy="1.7236E-07" iyz="-2.6916E-08" izz="8.0382E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink54.stl" />
+      </geometry>
+      <material name="left_xlink54_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/left_xlink54.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_mjoint11" type="revolute">
+    <origin xyz="0.01345 -0.022 0.038" rpy="0 0 1.5708" />
+    <parent link="left_H5" />
+    <child link="left_mlink11" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="2.27" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_mjoint12" type="revolute">
+    <origin xyz="-0.010466 -0.00084169 0.0107" rpy="1.5708 0 0.080247" />
+    <parent link="left_mlink11" />
+    <child link="left_mlink12" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.785" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_mjoint13" type="revolute">
+    <origin xyz="-0.040326 0.011783 0" rpy="0 0 0" />
+    <parent link="left_mlink12" />
+    <child link="left_mlink13" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.913" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_mjoint14" type="fixed">
+    <origin xyz="-0.022585 0.038219 0.00016628" rpy="-1.5742 -0.10528 0.73873" />
+    <parent link="left_mlink13" />
+    <child link="left_mlink14" />
+  </joint>
+  <link name="left_thumb_fingertip" />
+  <joint name="left_thumb_fingertip_fixed" type="fixed">
+    <parent link="left_mlink14" />
+    <child link="left_thumb_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="left_sjoint21" type="revolute">
+    <origin xyz="-0.006997 -0.029996 0.11429" rpy="3.1416 1.4695 1.5708" />
+    <parent link="left_H5" />
+    <child link="left_slink21" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_sjoint22" type="revolute">
+    <origin xyz="-0.035 -0.002 0" rpy="0 0 0" />
+    <parent link="left_slink21" />
+    <child link="left_slink22" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_sjoint23" type="revolute">
+    <origin xyz="-0.024967 -0.0016339 0" rpy="0 0 0" />
+    <parent link="left_slink22" />
+    <child link="left_slink23" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_sjoint24" type="fixed">
+    <origin xyz="-0.016908 -0.00045042 0" rpy="-1.5708 1.5626 1.4901" />
+    <parent link="left_slink23" />
+    <child link="left_slink24" />
+  </joint>
+  <link name="left_index_fingertip" />
+  <joint name="left_index_fingertip_fixed" type="fixed">
+    <parent link="left_slink24" />
+    <child link="left_index_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="left_zjoint31" type="revolute">
+    <origin xyz="-0.006997 -0.0099364 0.11514" rpy="3.1416 1.5319 1.5708" />
+    <parent link="left_H5" />
+    <child link="left_zlink31" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_zjoint32" type="revolute">
+    <origin xyz="-0.039841 -0.0040907 0" rpy="0 0 0" />
+    <parent link="left_zlink31" />
+    <child link="left_zlink32" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_zjoint33" type="revolute">
+    <origin xyz="-0.029996 -0.0011059 0" rpy="0 0 1.5708" />
+    <parent link="left_zlink32" />
+    <child link="left_zlink33" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_zjoint34" type="fixed">
+    <origin xyz="0.00014276 0.017578 0" rpy="-1.5708 1.5687 -0.052602" />
+    <parent link="left_zlink33" />
+    <child link="left_zlink34" />
+  </joint>
+  <link name="left_middle_fingertip" />
+  <joint name="left_middle_fingertip_fixed" type="fixed">
+    <parent link="left_zlink34" />
+    <child link="left_middle_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="left_wjoint41" type="revolute">
+    <origin xyz="-0.006997 0.0098789 0.11458" rpy="1.5327 0 0" />
+    <parent link="left_H5" />
+    <child link="left_wlink41" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_wjoint42" type="revolute">
+    <origin xyz="-0.002 0.035 0" rpy="0 0 0" />
+    <parent link="left_wlink41" />
+    <child link="left_wlink42" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_wjoint43" type="revolute">
+    <origin xyz="-0.0016339 0.024967 0" rpy="0 0 0" />
+    <parent link="left_wlink42" />
+    <child link="left_wlinkt43" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_wjoint44" type="fixed">
+    <origin xyz="-0.00011983 0.015157 0" rpy="1.5708 1.1287 3.0609" />
+    <parent link="left_wlinkt43" />
+    <child link="left_wlink44" />
+  </joint>
+  <link name="left_ring_fingertip" />
+  <joint name="left_ring_fingertip_fixed" type="fixed">
+    <parent link="left_wlink44" />
+    <child link="left_ring_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="left_xjoint51" type="revolute">
+    <origin xyz="-0.006997 0.029874 0.11265" rpy="1.4788 0 0" />
+    <parent link="left_H5" />
+    <child link="left_xlink51" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_xjoint52" type="revolute">
+    <origin xyz="-0.002 0.03 -1.5204E-05" rpy="0 0 0" />
+    <parent link="left_xlink51" />
+    <child link="left_xlink52" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_xjoint53" type="revolute">
+    <origin xyz="-0.0031282 0.019779 0" rpy="0 0 0" />
+    <parent link="left_xlink52" />
+    <child link="left_xlink53" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="left_xjoint54" type="fixed">
+    <origin xyz="-0.0018391 0.014292 0" rpy="-1.5708 1.5607 0.10943" />
+    <parent link="left_xlink53" />
+    <child link="left_xlink54" />
+  </joint>
+  <link name="left_pinky_fingertip" />
+  <joint name="left_pinky_fingertip_fixed" type="fixed">
+    <parent link="left_xlink54" />
+    <child link="left_pinky_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="right_tcp" />
+  <joint name="right_tcp_fixed" type="fixed">
+    <parent link="arm_r_end_link" />
+    <child link="right_tcp" />
+    <origin xyz="0 0 0.0005" rpy="0 0 -1.57079632679" />
+  </joint>
+  <link name="right_palm">
+    <visual>
+      <origin xyz="0.089383787138421 0.080279505252404 0.048636909993869" rpy="-0.03183739125436039 -0.3345624453382028 -0.4534107282347923" />
+      <geometry>
+        <box size="0.046 0.048 0.006" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.098132582903827 0.07555616308178401 0.03833406517341" rpy="-0.03183739125436039 -0.3345624453382028 -0.4534107282347923" />
+      <geometry>
+        <box size="0.026 0.066 0.02" />
+      </geometry>
+      <material name="mat_11_17_23_255">
+        <color rgba="0.04500000178813934 0.06499999761581421 0.09000000357627869 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0125 0.044 0.0255" rpy="2.271650734679347 -0.2569189990481229 -0.542297210974521" />
+      <geometry>
+        <cylinder radius="0.007" length="0.043289721643826724" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.018 0.06 0.03900000000000001" rpy="2.271650734679347 -0.2569189990481229 -0.542297210974521" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.006999999999999998 0.028 0.012" rpy="2.271650734679347 -0.2569189990481229 -0.542297210974521" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.047039518223388 0.073363541431092 0.0407195700362165" rpy="1.698769334194631 -1.136378620539997 -1.255703524175679" />
+      <geometry>
+        <cylinder radius="0.007" length="0.06402608153983655" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.07607903644677599 0.086727082862184 0.042439140072433" rpy="1.698769334194631 -1.136378620539997 -1.255703524175679" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.018 0.06 0.03899999999999999" rpy="1.698769334194631 -1.136378620539997 -1.255703524175679" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+      <material name="mat_24_33_46_255">
+        <color rgba="0.09300000220537186 0.1299999952316284 0.1800000071525574 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.09783836863706349 0.08484271208026001 0.0546230978922465" rpy="2.96099711109321 0.2849246896276703 2.01541781979173" />
+      <geometry>
+        <cylinder radius="0.003" length="0.0029999999999999025" />
+      </geometry>
+      <material name="mat_5_12_17_255">
+        <color rgba="0.01999999955296516 0.04600000008940697 0.06800000369548798 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0925016193953165 0.07032529356716699 0.0544952234087105" rpy="2.96099711109321 0.2849246896276703 2.01541781979173" />
+      <geometry>
+        <cylinder radius="0.003" length="0.0029999999999999025" />
+      </geometry>
+      <material name="mat_107_128_145_255">
+        <color rgba="0.4199999868869781 0.5 0.5699999928474426 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0849843510182965 0.090634062476972 0.0485489887465745" rpy="2.96099711109321 0.2849246896276703 2.01541781979173" />
+      <geometry>
+        <cylinder radius="0.003" length="0.0029999999999999025" />
+      </geometry>
+      <material name="mat_107_128_145_255">
+        <color rgba="0.4199999868869781 0.5 0.5699999928474426 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0782756170107035 0.077729187123525 0.0500973855970245" rpy="2.960997111093206 0.28492468962767 2.015417819791705" />
+      <geometry>
+        <cylinder radius="0.003" length="0.002999999999999905" />
+      </geometry>
+      <material name="mat_5_12_17_255">
+        <color rgba="0.01999999955296516 0.04600000008940697 0.06800000369548798 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="right_palm_fixed" type="fixed">
+    <parent link="right_tcp" />
+    <child link="right_palm" />
+    <origin xyz="8.71279265369e-19 5.08590345267e-19 -2.77555756156e-17" rpy="-1.57079632679 -1.57079632679 0" />
+  </joint>
+  <link name="right_H5">
+    <inertial>
+      <origin xyz="-0.00393310338025389 -0.0269168030645671 0.0587690852921504" rpy="0 0 0" />
+      <mass value="0.344709693712471" />
+      <inertia ixx="0.00047010360146418" ixy="4.93241459968859E-10" ixz="8.89022655725044E-06" iyy="0.000291216593943756" iyz="-5.22065429390797E-09" izz="0.000200209110324465" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_H5.stl" />
+      </geometry>
+      <material name="right_H5_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_H5.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_H5_fixed" type="fixed">
+    <parent link="right_palm" />
+    <child link="right_H5" />
+    <origin xyz="0.0166981781414 -0.00114397985455 -0.0036805429627" rpy="0.660681680798 1.54675233358 0.668188073744" />
+  </joint>
+  <link name="right_mlink11">
+    <inertial>
+      <origin xyz="0.005794 -0.00053048 0.0088241" rpy="0 0 0" />
+      <mass value="0.010539" />
+      <inertia ixx="8.1497E-07" ixy="2.4295E-08" ixz="1.4796E-07" iyy="1.078E-06" iyz="-1.3561E-08" izz="9.5388E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink11.stl" />
+      </geometry>
+      <material name="right_mlink11_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink11.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_mlink12">
+    <inertial>
+      <origin xyz="0.018484 0.0069151 -3.5947E-07" rpy="0 0 0" />
+      <mass value="0.017882" />
+      <inertia ixx="1.7504E-06" ixy="-8.6695E-07" ixz="2.9756E-11" iyy="3.6307E-06" iyz="4.5058E-11" izz="3.6781E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink12.stl" />
+      </geometry>
+      <material name="right_mlink12_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink12.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_mlink13">
+    <inertial>
+      <origin xyz="0.010277 0.012728 7.54E-06" rpy="0 0 0" />
+      <mass value="0.0081777" />
+      <inertia ixx="1.5605E-06" ixy="-5.9426E-07" ixz="-4.063E-10" iyy="6.7564E-07" iyz="-4.7515E-10" izz="1.7346E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink13.stl" />
+      </geometry>
+      <material name="right_mlink13_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink13.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_mlink14">
+    <inertial>
+      <origin xyz="-0.0042802 0.00016017 -0.012518" rpy="0 0 0" />
+      <mass value="0.0045324" />
+      <inertia ixx="5.0833E-07" ixy="-2.6754E-09" ixz="-1.4048E-07" iyy="4.8291E-07" iyz="1.3049E-08" izz="1.7006E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink14.stl" />
+      </geometry>
+      <material name="right_mlink14_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_mlink14.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_slink21">
+    <inertial>
+      <origin xyz="0.0157107447130145 -0.00261488153435941 -7.11166858078163E-07" rpy="0 0 0" />
+      <mass value="0.0100088214874475" />
+      <inertia ixx="6.78003055671928E-07" ixy="1.92379292222898E-07" ixz="-7.46573501957467E-11" iyy="1.71852012495973E-06" iyz="-4.41656439134545E-11" izz="1.58818292464178E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink21.stl" />
+      </geometry>
+      <material name="right_slink21_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink21.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_slink22">
+    <inertial>
+      <origin xyz="0.0116559265275982 -0.00149762117153951 -7.39556212917339E-07" rpy="0 0 0" />
+      <mass value="0.0068867728311622" />
+      <inertia ixx="3.33684113447917E-07" ixy="2.18141135240088E-08" ixz="-2.89515004473186E-11" iyy="5.03025966768155E-07" iyz="-1.28672287868607E-11" izz="4.70317792979974E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink22.stl" />
+      </geometry>
+      <material name="right_slink22_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink22.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_slink23">
+    <inertial>
+      <origin xyz="0.00865041916682746 -0.00114984668270366 -5.38333798889281E-05" rpy="0 0 0" />
+      <mass value="0.00428284743980848" />
+      <inertia ixx="1.30919847644486E-07" ixy="2.89643060885316E-08" ixz="7.06610288080194E-10" iyy="2.52181857470577E-07" iyz="7.09566364698642E-10" izz="2.06412938384743E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink23.stl" />
+      </geometry>
+      <material name="right_slink23_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink23.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_slink24">
+    <inertial>
+      <origin xyz="-0.000496492120739357 -0.000236565528130311 -0.00328578534091978" rpy="0 0 0" />
+      <mass value="0.00487446160031583" />
+      <inertia ixx="1.46265642314382E-07" ixy="-2.60346825679233E-09" ixz="-6.23802051633248E-09" iyy="1.72402832117957E-07" iyz="-2.67283243390489E-08" izz="8.09250641421444E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink24.stl" />
+      </geometry>
+      <material name="right_slink24_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_slink24.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_zlink31">
+    <inertial>
+      <origin xyz="0.0183410702091168 -0.00367271194948486 -3.68295931158641E-07" rpy="0 0 0" />
+      <mass value="0.0115087724069481" />
+      <inertia ixx="8.10417491844661E-07" ixy="3.20011394607723E-07" ixz="-5.72205744431874E-11" iyy="2.3620306184316E-06" iyz="-7.08986512677141E-11" izz="2.26528653067731E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink31.stl" />
+      </geometry>
+      <material name="right_zlink31_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink31.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_zlink32">
+    <inertial>
+      <origin xyz="0.0140705518580368 -0.00126197006862569 -5.95366921429807E-07" rpy="0 0 0" />
+      <mass value="0.00794011111453959" />
+      <inertia ixx="4.11097348364189E-07" ixy="2.44043708714963E-08" ixz="-1.87306118347363E-11" iyy="7.76170246205758E-07" iyz="-4.40499439510053E-12" izz="7.44515051320996E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink32.stl" />
+      </geometry>
+      <material name="right_zlink32_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink32.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_zlink33">
+    <inertial>
+      <origin xyz="0.00861464681566164 -0.00139221936484932 -5.39745899357826E-05" rpy="0 0 0" />
+      <mass value="0.00428295286566586" />
+      <inertia ixx="1.32645263197471E-07" ixy="3.23236057539292E-08" ixz="7.24522097827735E-10" iyy="2.5046439860948E-07" iyz="6.9131715185283E-10" izz="2.06414857402677E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink33.stl" />
+      </geometry>
+      <material name="right_zlink33_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink33.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_zlink34">
+    <inertial>
+      <origin xyz="-0.00016363158181593 0.000309322203945087 -0.0032351331888501" rpy="0 0 0" />
+      <mass value="0.00487459021026328" />
+      <inertia ixx="1.46861177936875E-07" ixy="-7.88594065859119E-11" ixz="5.3393334472198E-10" iyy="1.72366835861167E-07" iyz="-2.69287444404844E-08" izz="8.03835160650463E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink34.stl" />
+      </geometry>
+      <material name="right_zlink34_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_zlink34.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wlink41">
+    <inertial>
+      <origin xyz="-0.0157107201570514 0.00261489197288037 -7.08545307120945E-07" rpy="0 0 0" />
+      <mass value="0.0100088602036856" />
+      <inertia ixx="6.7800586755271E-07" ixy="1.92378396874354E-07" ixz="7.26628763452764E-11" iyy="1.71852442391828E-06" iyz="4.54005333133524E-11" izz="1.58819334913311E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink41.stl" />
+      </geometry>
+      <material name="right_wlink41_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink41.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wlink42">
+    <inertial>
+      <origin xyz="-0.0116559263071595 0.00149760966291236 -7.48035460546026E-07" rpy="0 0 0" />
+      <mass value="0.00688675954297352" />
+      <inertia ixx="3.33683663839767E-07" ixy="2.18139108039251E-08" ixz="2.86861718082208E-11" iyy="5.03026411949853E-07" iyz="1.28323804487647E-11" izz="4.7031778012325E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink42.stl" />
+      </geometry>
+      <material name="right_wlink42_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink42.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wlink43">
+    <inertial>
+      <origin xyz="-0.00865036617148518 0.00114977837265319 -5.39748161438314E-05" rpy="0 0 0" />
+      <mass value="0.00428295529076498" />
+      <inertia ixx="1.30924433212482E-07" ixy="2.89652310900205E-08" ixz="-7.06179819799032E-10" iyy="2.52186493431425E-07" iyz="-7.10264098900672E-10" izz="2.06414343101226E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink43.stl" />
+      </geometry>
+      <material name="right_wlink43_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink43.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wlink44">
+    <inertial>
+      <origin xyz="0.00038063392963459 -0.00118819206616915 -0.00335502162781853" rpy="0 0 0" />
+      <mass value="0.00487455469534183" />
+      <inertia ixx="1.51629489522664E-07" ixy="-9.94513249414945E-09" ixz="1.20514287725565E-08" iyy="1.67595460469502E-07" iyz="-2.40875336093141E-08" izz="8.03820956965094E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink44.stl" />
+      </geometry>
+      <material name="right_wlink44_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_wlink44.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_xlink51">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0" />
+      <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink51.stl" />
+      </geometry>
+      <material name="right_xlink51_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink51.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_xlink52">
+    <inertial>
+      <origin xyz="-0.00965697410423781 0.00217586852104573 1.18581166877463E-06" rpy="0 0 0" />
+      <mass value="0.00569495264272903" />
+      <inertia ixx="2.75460183006348E-07" ixy="1.63139976724091E-08" ixz="-6.06640785392838E-11" iyy="3.19351123721136E-07" iyz="-1.78359545255237E-11" izz="2.96111913292512E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink52.stl" />
+      </geometry>
+      <material name="right_xlink52_finish">
+        <color rgba=".48 .52 .57 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink52.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_xlink53">
+    <inertial>
+      <origin xyz="0.00276378472657221 0.00827725470045694 -5.38718213319925E-05" rpy="0 0 0" />
+      <mass value="0.00428288910136026" />
+      <inertia ixx="2.37101007487787E-07" ixy="-4.93975757617203E-08" ixz="-5.6239721014532E-10" iyy="1.46000839322499E-07" iyz="8.28899169637559E-10" izz="2.06408684635528E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink53.stl" />
+      </geometry>
+      <material name="right_xlink53_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink53.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_xlink54">
+    <inertial>
+      <origin xyz="-0.0001735501767074 -0.000940939648580604 -0.00356920939852859" rpy="0 0 0" />
+      <mass value="0.00487440004059837" />
+      <inertia ixx="1.46858030189578E-07" ixy="1.28001675846844E-10" ixz="3.18988146923435E-10" iyy="1.72362222091703E-07" iyz="-2.69305677550188E-08" izz="8.03806174981222E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink54.stl" />
+      </geometry>
+      <material name="right_xlink54_finish">
+        <color rgba=".035 .042 .05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/right_xlink54.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_mjoint11" type="revolute">
+    <origin xyz="0.01345 0.022 0.0377" rpy="0 0 1.5708" />
+    <parent link="right_H5" />
+    <child link="right_mlink11" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="2.27" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_mjoint12" type="revolute">
+    <origin xyz="0.010456 -0.00095682 0.011" rpy="1.5708 0 -0.091252" />
+    <parent link="right_mlink11" />
+    <child link="right_mlink12" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.785" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_mjoint13" type="revolute">
+    <origin xyz="0.038195 0.017497 0" rpy="0 0 0" />
+    <parent link="right_mlink12" />
+    <child link="right_mlink13" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.913" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_mjoint14" type="fixed">
+    <origin xyz="0.013938 0.04121 -0.00030333" rpy="-1.5708 0.091252 0" />
+    <parent link="right_mlink13" />
+    <child link="right_mlink14" />
+  </joint>
+  <link name="right_thumb_fingertip" />
+  <joint name="right_thumb_fingertip_fixed" type="fixed">
+    <parent link="right_mlink14" />
+    <child link="right_thumb_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="right_sjoint21" type="revolute">
+    <origin xyz="-0.006997 0.029966 0.11429" rpy="-3.1416 -1.4695 1.5708" />
+    <parent link="right_H5" />
+    <child link="right_slink21" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_sjoint22" type="revolute">
+    <origin xyz="0.035 -0.002 0" rpy="0 0 0" />
+    <parent link="right_slink21" />
+    <child link="right_slink22" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_sjoint23" type="revolute">
+    <origin xyz="0.024967 -0.0016339 0" rpy="0 0 0" />
+    <parent link="right_slink22" />
+    <child link="right_slink23" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_sjoint24" type="fixed">
+    <origin xyz="0.016939 0.0030036 0" rpy="-3.0605 -1.4705 -0.00082794" />
+    <parent link="right_slink23" />
+    <child link="right_slink24" />
+  </joint>
+  <link name="right_index_fingertip" />
+  <joint name="right_index_fingertip_fixed" type="fixed">
+    <parent link="right_slink24" />
+    <child link="right_index_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="right_zjoint31" type="revolute">
+    <origin xyz="-0.006997 0.0099064 0.11514" rpy="-3.1416 -1.5319 1.5708" />
+    <parent link="right_H5" />
+    <child link="right_zlink31" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_zjoint32" type="revolute">
+    <origin xyz="0.039841 -0.0040907 0" rpy="0 0 0" />
+    <parent link="right_zlink31" />
+    <child link="right_zlink32" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_zjoint33" type="revolute">
+    <origin xyz="0.029996 -0.0011059 0" rpy="0 0 0" />
+    <parent link="right_zlink32" />
+    <child link="right_zlink33" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_zjoint34" type="fixed">
+    <origin xyz="0.016905 0.0030713 0" rpy="-1.5708 -1.5687 -1.5182" />
+    <parent link="right_zlink33" />
+    <child link="right_zlink34" />
+  </joint>
+  <link name="right_middle_fingertip" />
+  <joint name="right_middle_fingertip_fixed" type="fixed">
+    <parent link="right_zlink34" />
+    <child link="right_middle_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="right_wjoint41" type="revolute">
+    <origin xyz="-0.006997 -0.009909 0.11458" rpy="0 1.5327 1.5708" />
+    <parent link="right_H5" />
+    <child link="right_wlink41" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_wjoint42" type="revolute">
+    <origin xyz="-0.035 0.002 0" rpy="0 0 0" />
+    <parent link="right_wlink41" />
+    <child link="right_wlink42" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_wjoint43" type="revolute">
+    <origin xyz="-0.024967 0.0016339 0" rpy="0 0 0" />
+    <parent link="right_wlink42" />
+    <child link="right_wlink43" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_wjoint44" type="fixed">
+    <origin xyz="-0.017056 -0.0020136 0" rpy="1.5708 -1.1287 -1.4901" />
+    <parent link="right_wlink43" />
+    <child link="right_wlink44" />
+  </joint>
+  <link name="right_ring_fingertip" />
+  <joint name="right_ring_fingertip_fixed" type="fixed">
+    <parent link="right_wlink44" />
+    <child link="right_ring_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="right_xjoint51" type="revolute">
+    <origin xyz="-0.006997 -0.029904 0.11265" rpy="0 1.4788 1.5708" />
+    <parent link="right_H5" />
+    <child link="right_xlink51" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.57" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_xjoint52" type="revolute">
+    <origin xyz="-0.03 0.002 1.5203E-05" rpy="0 0 0" />
+    <parent link="right_xlink51" />
+    <child link="right_xlink52" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.82" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_xjoint53" type="revolute">
+    <origin xyz="-0.019779 0.0031282 0" rpy="0 0 1.5708" />
+    <parent link="right_xlink52" />
+    <child link="right_xlink53" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.81" effort="5.0" velocity="6.0" />
+  </joint>
+  <joint name="right_xjoint54" type="fixed">
+    <origin xyz="0.0009769 0.017374 0" rpy="-1.5708 -1.5607 -0.10943" />
+    <parent link="right_xlink53" />
+    <child link="right_xlink54" />
+  </joint>
+  <link name="right_pinky_fingertip" />
+  <joint name="right_pinky_fingertip_fixed" type="fixed">
+    <parent link="right_xlink54" />
+    <child link="right_pinky_fingertip" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="head_fit_optical" />
+  <joint name="head_fit_optical_fixed" type="fixed">
+    <parent link="body_link2" />
+    <child link="head_fit_optical" />
+    <origin xyz="0.157742841124 -0.489723119351 -0.0161215858627" rpy="0.00290863629436 1.56956589823 0.414389275315" />
+  </joint>
+  <link name="right_wrist_fit_optical" />
+  <joint name="right_wrist_fit_optical_fixed" type="fixed">
+    <parent link="right_palm" />
+    <child link="right_wrist_fit_optical" />
+    <origin xyz="0.0937450343404 0.0822368095821 0.0238973256767" rpy="-2.87963288895 -0.346857345679 -1.29166335099" />
+  </joint>
+  <link name="left_wrist_fit_optical" />
+  <joint name="left_wrist_fit_optical_fixed" type="fixed">
+    <parent link="left_palm" />
+    <child link="left_wrist_fit_optical" />
+    <origin xyz="0.0944158751504 -0.0849093546092 0.0234292664649" rpy="2.88131092256 -0.348095454623 1.28673559303" />
+  </joint>
+</robot>

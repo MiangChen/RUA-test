@@ -1,0 +1,6687 @@
+{
+  "source": "/home/ubuntu/Downloads/episode_12181.rrd",
+  "bytes": 1325367421,
+  "sha256": "d0968747cdb09611b65603d8b534b15ecbdf6efe15d019c1850f92ce4b687a7d",
+  "header": "525246320017030001020000",
+  "application": "data_logger",
+  "recording": "b7113e7ed0d84b62abc194b1fa7bc3fb",
+  "entities": {
+    "/camera/hand_left_color": {
+      "static": false,
+      "components": [
+        "rerun.components.EncodedImageIndicator",
+        "rerun.components.Blob",
+        "rerun.components.MediaType"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/camera/hand_left_color:Blob": "list<item: list<item: uint8 not null>>",
+        "/camera/hand_left_color:MediaType": "list<item: string>"
+      },
+      "count": 1021,
+      "unique": 1021,
+      "start_ns": 1797582601607316992,
+      "end_ns": 1797582635618322688,
+      "seconds": 34.011005696,
+      "hz": 29.990292234138824,
+      "media": [
+        "image/jpeg"
+      ],
+      "frames": [
+        {
+          "file": "hand_left_color_0000_1797582601607316992.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_left_color_0204_1797582608411280640.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_left_color_0408_1797582615210262016.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_left_color_0612_1797582622013095936.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_left_color_0816_1797582628816100608.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_left_color_1020_1797582635618322688.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        }
+      ]
+    },
+    "/camera/hand_right_color": {
+      "static": false,
+      "components": [
+        "rerun.components.EncodedImageIndicator",
+        "rerun.components.Blob",
+        "rerun.components.MediaType"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/camera/hand_right_color:Blob": "list<item: list<item: uint8 not null>>",
+        "/camera/hand_right_color:MediaType": "list<item: string>"
+      },
+      "count": 1021,
+      "unique": 1021,
+      "start_ns": 1797582601601218048,
+      "end_ns": 1797582635612548352,
+      "seconds": 34.011330304,
+      "hz": 29.990006003382938,
+      "media": [
+        "image/jpeg"
+      ],
+      "frames": [
+        {
+          "file": "hand_right_color_0000_1797582601601218048.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_right_color_0204_1797582608400145920.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_right_color_0408_1797582615205700864.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_right_color_0612_1797582622006048512.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_right_color_0816_1797582628810778880.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "hand_right_color_1020_1797582635612548352.png",
+          "size": [
+            848,
+            480
+          ],
+          "mode": "RGB"
+        }
+      ]
+    },
+    "/camera/head_color": {
+      "static": false,
+      "components": [
+        "rerun.components.EncodedImageIndicator",
+        "rerun.components.Blob",
+        "rerun.components.MediaType"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/camera/head_color:Blob": "list<item: list<item: uint8 not null>>",
+        "/camera/head_color:MediaType": "list<item: string>"
+      },
+      "count": 1022,
+      "unique": 1022,
+      "start_ns": 1797582601592712704,
+      "end_ns": 1797582635630379008,
+      "seconds": 34.037666304,
+      "hz": 29.99618102137676,
+      "media": [
+        "image/jpeg"
+      ],
+      "frames": [
+        {
+          "file": "head_color_0000_1797582601592712704.png",
+          "size": [
+            1280,
+            800
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "head_color_0204_1797582608395751168.png",
+          "size": [
+            1280,
+            800
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "head_color_0408_1797582615189582080.png",
+          "size": [
+            1280,
+            800
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "head_color_0613_1797582622032402432.png",
+          "size": [
+            1280,
+            800
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "head_color_0817_1797582628829516800.png",
+          "size": [
+            1280,
+            800
+          ],
+          "mode": "RGB"
+        },
+        {
+          "file": "head_color_1021_1797582635630379008.png",
+          "size": [
+            1280,
+            800
+          ],
+          "mode": "RGB"
+        }
+      ]
+    },
+    "/control_mode": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/control_mode:Scalar": "list<item: double>"
+      },
+      "count": 681,
+      "unique": 681,
+      "start_ns": 1797582601591307776,
+      "end_ns": 1797582635591571200,
+      "seconds": 34.000263424,
+      "hz": 19.99984504590643,
+      "Scalar": {
+        "initial": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 1.0
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint1": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint1:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 1.1490126848220825,
+        "min": 1.1411951780319214,
+        "max": 1.1523631811141968,
+        "mean": 1.1446084252482478,
+        "std": 0.0025432815195869673,
+        "span": 0.01116800308227539,
+        "median": 1.144179105758667
+      },
+      "degrees_assuming_rad": {
+        "initial": 65.8335774473008,
+        "min": 65.38566730190969,
+        "max": 66.02554674411317,
+        "mean": 65.58123196183998,
+        "std": 0.14571929718595183,
+        "span": 0.6398794422034797,
+        "median": 65.55663376702428
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint2": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint2:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -0.7998905777931213,
+        "min": -0.8009899258613586,
+        "max": -0.7994019389152527,
+        "mean": -0.8003535260693404,
+        "std": 0.00034045056549378283,
+        "span": 0.001587986946105957,
+        "median": -0.8004140257835388
+      },
+      "degrees_assuming_rad": {
+        "initial": -45.830354179826706,
+        "min": -45.89334218435256,
+        "max": -45.80235723441882,
+        "mean": -45.856879162186914,
+        "std": 0.01950638053563577,
+        "span": 0.09098494993374118,
+        "median": -45.86034554047223
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint3": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint3:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -0.49987268447875977,
+        "min": -0.5022459030151367,
+        "max": -0.49907001852989197,
+        "mean": -0.500820508458166,
+        "std": 0.000676397520791646,
+        "span": 0.003175884485244751,
+        "median": -0.5009371638298035
+      },
+      "degrees_assuming_rad": {
+        "initial": -28.640595114507587,
+        "min": -28.7765705205042,
+        "max": -28.5946057432786,
+        "mean": -28.69490142824886,
+        "std": 0.03875472321447359,
+        "span": 0.1819647772256019,
+        "median": -28.701585288701217
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint4": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint4:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -1.3997693061828613,
+        "min": -1.4080231189727783,
+        "max": -1.396052360534668,
+        "mean": -1.4040539026861996,
+        "std": 0.0025971871896848433,
+        "span": 0.011970758438110352,
+        "median": -1.4045156240463257
+      },
+      "degrees_assuming_rad": {
+        "initial": -80.20087353623344,
+        "min": -80.67378217398678,
+        "max": -79.98790823791245,
+        "mean": -80.44636283279125,
+        "std": 0.14880786457438475,
+        "span": 0.68587393607433,
+        "median": -80.4728175180375
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint5": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint5:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.748988926410675,
+        "min": 0.7414155602455139,
+        "max": 0.7515192031860352,
+        "mean": 0.7443698585183822,
+        "std": 0.002378320779276363,
+        "span": 0.01010364294052124,
+        "median": 0.7437189817428589
+      },
+      "degrees_assuming_rad": {
+        "initial": 42.91390438536628,
+        "min": 42.47998246739537,
+        "max": 43.058878565594384,
+        "mean": 42.64925128985352,
+        "std": 0.13626774298080063,
+        "span": 0.5788960981990172,
+        "median": 42.61195879763294
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint6": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint6:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -1.1484718322753906,
+        "min": -1.1488207578659058,
+        "max": -1.1461683511734009,
+        "mean": -1.1470931529892612,
+        "std": 0.0005889689310753254,
+        "span": 0.002652406692504883,
+        "median": -1.146936058998108
+      },
+      "degrees_assuming_rad": {
+        "initial": -65.80258887903645,
+        "min": -65.82258084273707,
+        "max": -65.67060913370429,
+        "mean": -65.72359637463911,
+        "std": 0.03374543401494751,
+        "span": 0.1519717090327788,
+        "median": -65.71459555195916
+      }
+    },
+    "/hal/arm_joint_state/position/left_arm_joint7": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/left_arm_joint7:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.17996184527873993,
+        "min": 0.17579130828380585,
+        "max": 0.1875002533197403,
+        "mean": 0.18263067979477837,
+        "std": 0.002497839834070459,
+        "span": 0.011708945035934448,
+        "median": 0.18277129530906677
+      },
+      "degrees_assuming_rad": {
+        "initial": 10.311054207858119,
+        "min": 10.072100039745221,
+        "max": 10.742973172854922,
+        "mean": 10.46396716184596,
+        "std": 0.14311568039189515,
+        "span": 0.6708731331097013,
+        "median": 10.472023837348747
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint1": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint1:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -1.1497979164123535,
+        "min": -1.4256125688552856,
+        "max": -1.1122455596923828,
+        "mean": -1.3223795037568986,
+        "std": 0.08941929460586645,
+        "span": 0.31336700916290283,
+        "median": -1.3511708974838257
+      },
+      "degrees_assuming_rad": {
+        "initial": -65.87856790336366,
+        "min": -81.68158341621134,
+        "max": -63.72697635253961,
+        "mean": -75.76676447987448,
+        "std": 5.123348187953077,
+        "span": 17.95460706367173,
+        "median": -77.41638982672683
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint2": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint2:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.7998207211494446,
+        "min": 0.7997335195541382,
+        "max": 1.2085870504379272,
+        "mean": 1.0964367132574757,
+        "std": 0.11620798014004584,
+        "span": 0.40885353088378906,
+        "median": 1.136029839515686
+      },
+      "degrees_assuming_rad": {
+        "initial": 45.82635168897308,
+        "min": 45.82135540559521,
+        "max": 69.24693716425799,
+        "mean": 62.82119617284899,
+        "std": 6.6582268077647155,
+        "span": 23.425581758662773,
+        "median": 65.08971520517305
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint3": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint3:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.49980291724205017,
+        "min": 0.19205468893051147,
+        "max": 0.6487037539482117,
+        "mean": 0.3834937541650632,
+        "std": 0.1382040724864383,
+        "span": 0.4566490650177002,
+        "median": 0.3504658043384552
+      },
+      "degrees_assuming_rad": {
+        "initial": 28.636597746295838,
+        "min": 11.003923111416198,
+        "max": 37.167987255525546,
+        "mean": 21.97257358328566,
+        "std": 7.918510064993014,
+        "span": 26.164064144109346,
+        "median": 20.08021145225118
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint4": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint4:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 1.3996469974517822,
+        "min": 0.48245760798454285,
+        "max": 1.399699330329895,
+        "mean": 0.6493607988533784,
+        "std": 0.2226885519945896,
+        "span": 0.9172417223453522,
+        "median": 0.5892690420150757
+      },
+      "degrees_assuming_rad": {
+        "initial": 80.19386576214501,
+        "min": 27.642784731491474,
+        "max": 80.19686421519064,
+        "mean": 37.205633155542166,
+        "std": 12.759114175169573,
+        "span": 52.55407948369917,
+        "median": 33.76262910518102
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint5": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint5:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -0.7507164478302002,
+        "min": -1.2796084880828857,
+        "max": -0.7506117224693298,
+        "mean": -1.0944059746669206,
+        "std": 0.09937090031698523,
+        "span": 0.5289967656135559,
+        "median": -1.0832785367965698
+      },
+      "degrees_assuming_rad": {
+        "initial": -43.01288407172352,
+        "min": -73.31616579626565,
+        "max": -43.00688375053766,
+        "mean": -62.70484342231584,
+        "std": 5.693533194578468,
+        "span": 30.30928204572799,
+        "median": -62.0672881955507
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint6": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint6:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 1.15056574344635,
+        "min": 0.6595227122306824,
+        "max": 1.15056574344635,
+        "mean": 0.7880915415575441,
+        "std": 0.10367859195923285,
+        "span": 0.4910430312156677,
+        "median": 0.7623555660247803
+      },
+      "degrees_assuming_rad": {
+        "initial": 65.92256115180771,
+        "min": 37.78786790383922,
+        "max": 65.92256115180771,
+        "mean": 45.154319201206214,
+        "std": 5.940345745123035,
+        "span": 28.134693247968492,
+        "median": 43.67975642152688
+      }
+    },
+    "/hal/arm_joint_state/position/right_arm_joint7": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/position/right_arm_joint7:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -0.17997930943965912,
+        "min": -0.18125315010547638,
+        "max": 1.497593879699707,
+        "mean": 0.7250219637417677,
+        "std": 0.4154298525129961,
+        "span": 1.6788470298051834,
+        "median": 0.6382511854171753
+      },
+      "degrees_assuming_rad": {
+        "initial": -10.312054830571524,
+        "min": -10.385040524494988,
+        "max": 85.80580873141595,
+        "mean": 41.54069857669029,
+        "std": 23.80237723273693,
+        "span": 96.19084925591093,
+        "median": 36.5690991936259
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint1": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint1:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.02159999869763851,
+        "max": 0.015119999647140503,
+        "mean": -0.0001211934052841815,
+        "std": 0.003974748625288844,
+        "span": 0.036719998344779015,
+        "median": 0.0
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint2": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint2:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.00215999991632998,
+        "max": 0.00215999991632998,
+        "mean": 1.9237048386492324e-06,
+        "std": 8.319637318158943e-05,
+        "span": 0.00431999983265996,
+        "median": 0.0
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint3": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint3:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.02159999869763851,
+        "max": 0.015119999647140503,
+        "mean": -9.618526163165516e-06,
+        "std": 0.00205902859984999,
+        "span": 0.036719998344779015,
+        "median": 0.0
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint4": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint4:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.023760000243782997,
+        "max": 0.023760000243782997,
+        "mean": -0.0001814694896410043,
+        "std": 0.0049369364605801646,
+        "span": 0.047520000487565994,
+        "median": 0.0
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint5": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint5:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.010799999348819256,
+        "max": 0.00863999966531992,
+        "mean": -0.00010259758793862687,
+        "std": 0.0019606417969813966,
+        "span": 0.019439999014139175,
+        "median": 0.0
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint6": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint6:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.00215999991632998,
+        "max": 0.00431999983265996,
+        "mean": 4.488644623514876e-06,
+        "std": 0.00023825955742977313,
+        "span": 0.00647999974898994,
+        "median": 0.0
+      }
+    },
+    "/hal/arm_joint_state/velocity/left_arm_joint7": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/arm_joint_state/velocity/left_arm_joint7:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -0.04967999830842018,
+        "max": 0.05616000294685364,
+        "mean": 0.0001016357420857001,
+        "std": 0.009525535587659631,
+        "span": 0.10584000125527382,
+        "median": 0.0
+      }
+    },
+    "/hal/left_arm_data/force/x": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/force/x:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": -10.979000091552734,
+        "min": -11.82800006866455,
+        "max": -9.317000389099121,
+        "mean": -10.891943453610137,
+        "std": 0.2799680038784319,
+        "span": 2.5109996795654297,
+        "median": -10.88599967956543
+      }
+    },
+    "/hal/left_arm_data/force/y": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/force/y:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": 3.4619998931884766,
+        "min": 1.5299999713897705,
+        "max": 4.578000068664551,
+        "mean": 3.573749630590616,
+        "std": 0.27621790644836863,
+        "span": 3.0480000972747803,
+        "median": 3.575000047683716
+      }
+    },
+    "/hal/left_arm_data/force/z": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/force/z:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": 5.98799991607666,
+        "min": 0.09600000083446503,
+        "max": 10.579999923706055,
+        "mean": 6.696662811167111,
+        "std": 1.3616561422923685,
+        "span": 10.48399992287159,
+        "median": 6.855999946594238
+      }
+    },
+    "/hal/left_arm_data/force_coordinate": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/force_coordinate:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/hal/left_arm_data/force_state": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/force_state:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/hal/left_arm_data/torque/x": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/torque/x:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": -0.38999998569488525,
+        "min": -0.41999998688697815,
+        "max": -0.3569999933242798,
+        "mean": -0.3864029380494248,
+        "std": 0.008557204397863227,
+        "span": 0.06299999356269836,
+        "median": -0.38600000739097595
+      }
+    },
+    "/hal/left_arm_data/torque/y": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/torque/y:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": -0.004999999888241291,
+        "min": -0.03799999877810478,
+        "max": 0.03200000151991844,
+        "mean": -0.009258533712184434,
+        "std": 0.008476493397627426,
+        "span": 0.07000000029802322,
+        "median": -0.008999999612569809
+      }
+    },
+    "/hal/left_arm_data/torque/z": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/left_arm_data/torque/z:Scalar": "list<item: double>"
+      },
+      "count": 6738,
+      "unique": 6738,
+      "start_ns": 1797582601581651968,
+      "end_ns": 1797582635640066816,
+      "seconds": 34.058414848,
+      "hz": 197.80720946839998,
+      "Scalar": {
+        "initial": -0.20999999344348907,
+        "min": -0.3179999887943268,
+        "max": -0.1599999964237213,
+        "mean": -0.22726580549919417,
+        "std": 0.01745083791038209,
+        "span": 0.15799999237060547,
+        "median": -0.22699999809265137
+      }
+    },
+    "/hal/right_arm_data/force/x": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/force/x:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -0.7990000247955322,
+        "min": -8.675000190734863,
+        "max": -0.2370000034570694,
+        "mean": -3.7415468307941624,
+        "std": 2.050680516607829,
+        "span": 8.438000187277794,
+        "median": -3.309999942779541
+      }
+    },
+    "/hal/right_arm_data/force/y": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/force/y:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -1.656000018119812,
+        "min": -1.9600000381469727,
+        "max": 7.572000026702881,
+        "mean": 1.656550244625745,
+        "std": 1.3360170199619337,
+        "span": 9.532000064849854,
+        "median": 1.6059999465942383
+      }
+    },
+    "/hal/right_arm_data/force/z": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/force/z:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 9.180000305175781,
+        "min": 6.683000087738037,
+        "max": 10.173999786376953,
+        "mean": 8.760098415081448,
+        "std": 0.6398805417442867,
+        "span": 3.490999698638916,
+        "median": 9.041000366210938
+      }
+    },
+    "/hal/right_arm_data/force_coordinate": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/force_coordinate:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/hal/right_arm_data/force_state": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/force_state:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/hal/right_arm_data/torque/x": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/torque/x:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.5260000228881836,
+        "min": -0.07999999821186066,
+        "max": 0.6830000281333923,
+        "mean": 0.4414455988449572,
+        "std": 0.1534085636360807,
+        "span": 0.763000026345253,
+        "median": 0.5239999890327454
+      }
+    },
+    "/hal/right_arm_data/torque/y": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/torque/y:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": -0.125,
+        "min": -0.3319999873638153,
+        "max": 0.04800000041723251,
+        "mean": -0.1519833755225414,
+        "std": 0.06807727285596536,
+        "span": 0.3799999877810478,
+        "median": -0.1379999965429306
+      }
+    },
+    "/hal/right_arm_data/torque/z": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/right_arm_data/torque/z:Scalar": "list<item: double>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601586734592,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.053408768,
+      "hz": 197.8069228220648,
+      "Scalar": {
+        "initial": 0.14399999380111694,
+        "min": -0.04699999839067459,
+        "max": 0.2329999953508377,
+        "mean": 0.10810345873526683,
+        "std": 0.030313465329202906,
+        "span": 0.2799999937415123,
+        "median": 0.11599999666213989
+      }
+    },
+    "/hal/tracker/htc/left/calib_target_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/tracker/htc/left/calib_target_pose:AxisLength": "list<item: float>",
+        "/hal/tracker/htc/left/calib_target_pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/hal/tracker/htc/left/calib_target_pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635188992,
+      "end_ns": 1797582635625396736,
+      "seconds": 33.990207744,
+      "hz": 99.9993888122086,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5657723546028137,
+          -0.5194727778434753,
+          0.46434423327445984,
+          -0.4409467875957489
+        ],
+        "min": [
+          0.5656247735023499,
+          -0.5198521018028259,
+          0.46412137150764465,
+          -0.4410170614719391
+        ],
+        "max": [
+          0.5672395825386047,
+          -0.517841100692749,
+          0.4650566875934601,
+          -0.44021445512771606
+        ],
+        "mean": [
+          0.5668352000502979,
+          -0.5184229849541888,
+          0.4646316904881421,
+          -0.4405137397261227
+        ],
+        "std": [
+          0.00039591229182840015,
+          0.0005467883840192012,
+          0.00017505577164306552,
+          0.00012362655217863162
+        ],
+        "span": [
+          0.0016148090362548828,
+          0.0020110011100769043,
+          0.0009353160858154297,
+          0.0008026063442230225
+        ],
+        "median": [
+          0.5669999718666077,
+          -0.5181617736816406,
+          0.46466435492038727,
+          -0.4405045509338379
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7548330426216125,
+          0.385018527507782,
+          1.0446443557739258
+        ],
+        "min": [
+          0.7541443109512329,
+          0.3828551173210144,
+          1.0427967309951782
+        ],
+        "max": [
+          0.7561275959014893,
+          0.38610056042671204,
+          1.0478562116622925
+        ],
+        "mean": [
+          0.7554234568336431,
+          0.38405856434036706,
+          1.045956264839453
+        ],
+        "std": [
+          0.0003795239560297514,
+          0.0006080667531764668,
+          0.0009581356251545499
+        ],
+        "span": [
+          0.0019832849502563477,
+          0.003245443105697632,
+          0.005059480667114258
+        ],
+        "median": [
+          0.7554773688316345,
+          0.38400085270404816,
+          1.0460644364356995
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          -100.38779219505373,
+          -3.8592993261622217,
+          -88.33068318280483
+        ],
+        "min": [
+          -100.46491796090947,
+          -4.095567059506857,
+          -88.37044736706527
+        ],
+        "max": [
+          -100.36692851314233,
+          -3.8302226733651583,
+          -88.18123912823917
+        ],
+        "mean": [
+          -100.40313423935079,
+          -4.013667662607324,
+          -88.23587452159967
+        ],
+        "std": [
+          0.018388673047978834,
+          0.05930895701307359,
+          0.051356090571254474
+        ],
+        "span": [
+          0.09798944776714791,
+          0.26534438614169886,
+          0.18920823882609739
+        ],
+        "median": [
+          -100.39846528482164,
+          -4.037007093087674,
+          -88.21354030177406
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.26251618533574117,
+        "mean": 0.18881765667213618,
+        "std": 0.06154511136530114,
+        "span": 0.26251618533574117,
+        "median": 0.21605288258453903
+      }
+    },
+    "/hal/tracker/htc/left/pose_raw": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/tracker/htc/left/pose_raw:AxisLength": "list<item: float>",
+        "/hal/tracker/htc/left/pose_raw:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/hal/tracker/htc/left/pose_raw:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601585179392,
+      "end_ns": 1797582635625396736,
+      "seconds": 34.040217344,
+      "hz": 99.99936150818955,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.26167112588882446,
+          0.6826556921005249,
+          -0.6531448364257812,
+          -0.19725936651229858
+        ],
+        "min": [
+          0.2614463269710541,
+          0.6822776198387146,
+          -0.6531972289085388,
+          -0.19928736984729767
+        ],
+        "max": [
+          0.2626458406448364,
+          0.6830000281333923,
+          -0.6523393988609314,
+          -0.19683870673179626
+        ],
+        "mean": [
+          0.2622031329136763,
+          0.6825964963733713,
+          -0.6525817564055433,
+          -0.19861542025414158
+        ],
+        "std": [
+          0.0001813884126492398,
+          0.0001461772735245219,
+          0.00014417287138293207,
+          0.0006559254570834736
+        ],
+        "span": [
+          0.0011995136737823486,
+          0.0007224082946777344,
+          0.0008578300476074219,
+          0.002448663115501404
+        ],
+        "median": [
+          0.262224018573761,
+          0.6825598478317261,
+          -0.6525465846061707,
+          -0.1989210695028305
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.5883134007453918,
+          -1.107340693473816,
+          -0.506331205368042
+        ],
+        "min": [
+          0.5863678455352783,
+          -1.1093195676803589,
+          -0.5072751045227051
+        ],
+        "max": [
+          0.5894333124160767,
+          -1.1039440631866455,
+          -0.5046156644821167
+        ],
+        "mean": [
+          0.5874804410465313,
+          -1.105983638938478,
+          -0.5055808072573288
+        ],
+        "std": [
+          0.0005669158616850499,
+          0.00099457390420137,
+          0.0004897657167387333
+        ],
+        "span": [
+          0.00306546688079834,
+          0.005375504493713379,
+          0.002659440040588379
+        ],
+        "median": [
+          0.5874103307723999,
+          -1.105847954750061,
+          -0.5055141448974609
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          -93.96592185805363,
+          4.157467027495938,
+          141.9344302311013
+        ],
+        "min": [
+          -94.05190586956816,
+          4.019246774750348,
+          141.68971727358849
+        ],
+        "max": [
+          -93.95367685942357,
+          4.194594479808547,
+          141.9720414031871
+        ],
+        "mean": [
+          -93.98831004406713,
+          4.075431260405038,
+          141.77520437656852
+        ],
+        "std": [
+          0.018047425278184696,
+          0.044990685989142506,
+          0.06465294871551332
+        ],
+        "span": [
+          0.09822901014459262,
+          0.17534770505819885,
+          0.28232412959860653
+        ],
+        "median": [
+          -93.98424236354728,
+          4.057092202573146,
+          141.74888427537576
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.26161649113386853,
+        "mean": 0.18693252742009334,
+        "std": 0.0613520544424183,
+        "span": 0.26161649113386853,
+        "median": 0.21416062856886292
+      }
+    },
+    "/hal/tracker/htc/right/calib_target_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/tracker/htc/right/calib_target_pose:AxisLength": "list<item: float>",
+        "/hal/tracker/htc/right/calib_target_pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/hal/tracker/htc/right/calib_target_pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635258112,
+      "end_ns": 1797582635625454080,
+      "seconds": 33.990195968,
+      "hz": 99.99942345728107,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5649374127388,
+          0.5196195244789124,
+          0.4647701382637024,
+          0.4413955509662628
+        ],
+        "min": [
+          0.473056435585022,
+          0.1822546124458313,
+          0.43216583132743835,
+          0.012105845846235752
+        ],
+        "max": [
+          0.7701252102851868,
+          0.6856814026832581,
+          0.6423730850219727,
+          0.4415285289287567
+        ],
+        "mean": [
+          0.5613755689999637,
+          0.5379045554206652,
+          0.5124948510615265,
+          0.263640088894514
+        ],
+        "std": [
+          0.10872090317607891,
+          0.17734315881826226,
+          0.06530518706511783,
+          0.1257914617861674
+        ],
+        "span": [
+          0.2970687747001648,
+          0.5034267902374268,
+          0.2102072536945343,
+          0.42942268308252096
+        ],
+        "median": [
+          0.4928656965494156,
+          0.6397528648376465,
+          0.49661965668201447,
+          0.3080935627222061
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7547018527984619,
+          -0.38488098978996277,
+          1.044668197631836
+        ],
+        "min": [
+          0.7546783685684204,
+          -0.5110993981361389,
+          0.881268322467804
+        ],
+        "max": [
+          0.95722895860672,
+          -0.3507175147533417,
+          1.0519448518753052
+        ],
+        "mean": [
+          0.9203250334192725,
+          -0.3850736010425231,
+          0.9383449355118415
+        ],
+        "std": [
+          0.04896452820660803,
+          0.040440702965491314,
+          0.05176030459846323
+        ],
+        "span": [
+          0.20255059003829956,
+          0.16038188338279724,
+          0.17067652940750122
+        ],
+        "median": [
+          0.9419899880886078,
+          -0.3744659870862961,
+          0.9167578220367432
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          100.29474691916867,
+          -3.808193180419073,
+          88.39376189071723
+        ],
+        "min": [
+          98.66104642749806,
+          -70.17299390705661,
+          61.0167146075176
+        ],
+        "max": [
+          133.33112192860503,
+          3.603486554076783,
+          115.10678781984706
+        ],
+        "mean": [
+          112.37831130427014,
+          -18.227288187125666,
+          97.51709090764435
+        ],
+        "std": [
+          9.657848248204205,
+          25.883963601749944,
+          16.879239901715053
+        ],
+        "span": [
+          34.670075501106965,
+          73.77648046113339,
+          54.09007321232946
+        ],
+        "median": [
+          111.60934428950918,
+          -4.959285648699337,
+          106.91141999685308
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 69.33107137659142,
+        "mean": 30.82362356060775,
+        "std": 18.899870548339084,
+        "span": 69.33107137659142,
+        "median": 24.480678131293622
+      }
+    },
+    "/hal/tracker/htc/right/pose_raw": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/tracker/htc/right/pose_raw:AxisLength": "list<item: float>",
+        "/hal/tracker/htc/right/pose_raw:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/hal/tracker/htc/right/pose_raw:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601585213440,
+      "end_ns": 1797582635625454080,
+      "seconds": 34.04024064,
+      "hz": 99.99929307197753,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          -0.03160851448774338,
+          0.7224047780036926,
+          -0.6896223425865173,
+          0.03941082954406738
+        ],
+        "min": [
+          -0.46447888016700745,
+          0.6281436085700989,
+          -0.6912124156951904,
+          -0.15046541392803192
+        ],
+        "max": [
+          -0.030644414946436882,
+          0.792371928691864,
+          -0.4783667325973511,
+          0.38543078303337097
+        ],
+        "mean": [
+          -0.18911626663020703,
+          0.7365074035004547,
+          -0.5986144884042278,
+          0.011876997514038104
+        ],
+        "std": [
+          0.14134673171330595,
+          0.04881430522936379,
+          0.060527614179378464,
+          0.19309631604724609
+        ],
+        "span": [
+          0.43383446522057056,
+          0.16422832012176514,
+          0.21284568309783936,
+          0.5358961969614029
+        ],
+        "median": [
+          -0.12180767208337784,
+          0.7567741870880127,
+          -0.608837366104126,
+          -0.10590197145938873
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          -0.15389622747898102,
+          -0.8583606481552124,
+          -0.9713780879974365
+        ],
+        "min": [
+          -0.2609989643096924,
+          -1.006166934967041,
+          -0.9714478254318237
+        ],
+        "max": [
+          -0.11204126477241516,
+          -0.8524642586708069,
+          -0.7727450728416443
+        ],
+        "mean": [
+          -0.15291631890682397,
+          -0.9515566690027626,
+          -0.8025370151636009
+        ],
+        "std": [
+          0.03685174439983957,
+          0.04734543947148648,
+          0.04821400493207342
+        ],
+        "span": [
+          0.14895769953727722,
+          0.15370267629623413,
+          0.19870275259017944
+        ],
+        "median": [
+          -0.14407052099704742,
+          -0.9672237038612366,
+          -0.7811999320983887
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          -92.6216034495,
+          0.7646502414745748,
+          -174.2588501005815
+        ],
+        "min": [
+          -107.68273902586219,
+          -26.17751132885861,
+          -179.9961448026271
+        ],
+        "max": [
+          -92.55439540008554,
+          3.5825662693000964,
+          179.9985291233154
+        ],
+        "mean": [
+          -102.12799757622841,
+          -12.44928982644074,
+          -72.64190953588542
+        ],
+        "std": [
+          4.10385131389124,
+          9.167359078804095,
+          144.9128166402001
+        ],
+        "span": [
+          15.128343625776651,
+          29.760077598158706,
+          359.9946739259425
+        ],
+        "median": [
+          -103.27397621533503,
+          -16.886646710889302,
+          -155.00697372086634
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 69.30350864875548,
+        "mean": 30.77105431010351,
+        "std": 18.90612716223595,
+        "span": 69.30350864875548,
+        "median": 24.46209867010371
+      }
+    },
+    "/hal/waist_state/joint_body_pitch/position": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/waist_state/joint_body_pitch/position:Scalar": "list<item: double>"
+      },
+      "count": 674,
+      "unique": 674,
+      "start_ns": 1797582601611889152,
+      "end_ns": 1797582635635239680,
+      "seconds": 34.023350528,
+      "hz": 19.780532768110096,
+      "Scalar": {
+        "initial": 0.6456989340498995,
+        "min": 0.6456981417044648,
+        "max": 0.6457005187407691,
+        "mean": 0.6456996017831443,
+        "std": 3.7044973436033605e-07,
+        "span": 2.377036304235247e-06,
+        "median": 0.6456997263953342
+      },
+      "degrees_assuming_rad": {
+        "initial": 36.99582375715533,
+        "min": 36.995778359106005,
+        "max": 36.99591455325398,
+        "mean": 36.99586201545209,
+        "std": 2.1225206299771734e-05,
+        "span": 0.00013619414797716445,
+        "median": 36.99586915520465
+      }
+    },
+    "/hal/waist_state/joint_lift_body/position": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/hal/waist_state/joint_lift_body/position:Scalar": "list<item: double>"
+      },
+      "count": 674,
+      "unique": 674,
+      "start_ns": 1797582601611889152,
+      "end_ns": 1797582635635239680,
+      "seconds": 34.023350528,
+      "hz": 19.780532768110096,
+      "Scalar": {
+        "initial": 0.42,
+        "min": 0.4199998474121094,
+        "max": 0.42000015258789064,
+        "mean": 0.41999999932082543,
+        "std": 3.271729670855325e-08,
+        "span": 3.0517578125666134e-07,
+        "median": 0.42
+      }
+    },
+    "/metadata/device_upload_config": {
+      "static": true,
+      "components": [
+        "rerun.components.TextDocumentIndicator",
+        "rerun.components.MediaType",
+        "rerun.components.Text"
+      ],
+      "types": {
+        "/metadata/device_upload_config:MediaType": "list<item: string>",
+        "/metadata/device_upload_config:Text": "list<item: string>"
+      },
+      "data": {
+        "captured_at": "2026-12-18T16:30:01.656648+08:00",
+        "data_config_code": "a2d",
+        "data_config_id": "10002",
+        "device_id": "53",
+        "factory_id": "10001",
+        "job_id": "3741",
+        "machine_type_id": "10002",
+        "metadata_source": "device_upload_config",
+        "project_id": "11",
+        "provider_id": "2",
+        "task_id": "80048",
+        "episode_id": "1",
+        "omitted": "user_id, hostname, request URL and upload diagnostics"
+      }
+    },
+    "/mink_fk/left_tcp_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_fk/left_tcp_pose:AxisLength": "list<item: float>",
+        "/mink_fk/left_tcp_pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/mink_fk/left_tcp_pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601579372800,
+      "end_ns": 1797582635630717952,
+      "seconds": 34.051345152,
+      "hz": 197.81891052854226,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5657907724380493,
+          -0.519450306892395,
+          0.46435433626174927,
+          -0.4409390687942505
+        ],
+        "min": [
+          0.5654439926147461,
+          -0.5198032259941101,
+          0.46398094296455383,
+          -0.44136300683021545
+        ],
+        "max": [
+          0.5677872896194458,
+          -0.5173608064651489,
+          0.46520525217056274,
+          -0.44000715017318726
+        ],
+        "mean": [
+          0.5667926124919853,
+          -0.5183964180843721,
+          0.46456284208132814,
+          -0.4406721282159254
+        ],
+        "std": [
+          0.00052623115711842,
+          0.0005774813443504692,
+          0.0002145758518032744,
+          0.0002705006743417477
+        ],
+        "span": [
+          0.002343297004699707,
+          0.0024424195289611816,
+          0.0012243092060089111,
+          0.0013558566570281982
+        ],
+        "median": [
+          0.5668830871582031,
+          -0.5182304382324219,
+          0.464550256729126,
+          -0.4406629204750061
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.754825234413147,
+          0.38502374291419983,
+          1.0446313619613647
+        ],
+        "min": [
+          0.7543453574180603,
+          0.3836732506752014,
+          1.0436047315597534
+        ],
+        "max": [
+          0.7560531497001648,
+          0.38577157258987427,
+          1.0469489097595215
+        ],
+        "mean": [
+          0.7554896488836615,
+          0.38437845974749196,
+          1.0458172807818051
+        ],
+        "std": [
+          0.0003799784841012486,
+          0.0004550698174283502,
+          0.000747049215493528
+        ],
+        "span": [
+          0.0017077922821044922,
+          0.0020983219146728516,
+          0.0033441781997680664
+        ],
+        "median": [
+          0.7555508017539978,
+          0.3843073844909668,
+          1.0458849668502808
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          -100.38753490078457,
+          -3.8625363250943194,
+          -88.32906850082449
+        ],
+        "min": [
+          -100.48466979444213,
+          -4.143289660008046,
+          -88.38121922833639
+        ],
+        "max": [
+          -100.29770224016231,
+          -3.825489694816855,
+          -88.1334271691481
+        ],
+        "mean": [
+          -100.39411143901748,
+          -3.9988201984426324,
+          -88.22539275924103
+        ],
+        "std": [
+          0.034051412653093346,
+          0.07354289146081104,
+          0.054778083954492435
+        ],
+        "span": [
+          0.1869675542798177,
+          0.3177999651911909,
+          0.24779205918828495
+        ],
+        "median": [
+          -100.39765095792845,
+          -4.00999692290476,
+          -88.21311204412999
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.3320240581495485,
+        "mean": 0.1801152801997879,
+        "std": 0.08006275608582474,
+        "span": 0.3320240581495485,
+        "median": 0.19272082686546102
+      }
+    },
+    "/mink_fk/right_tcp_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_fk/right_tcp_pose:AxisLength": "list<item: float>",
+        "/mink_fk/right_tcp_pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/mink_fk/right_tcp_pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601579372800,
+      "end_ns": 1797582635630717952,
+      "seconds": 34.051345152,
+      "hz": 197.81891052854226,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5649795532226562,
+          0.5195456743240356,
+          0.46486014127731323,
+          0.44133368134498596
+        ],
+        "min": [
+          0.47746482491493225,
+          0.1758006066083908,
+          0.42141807079315186,
+          0.03887484595179558
+        ],
+        "max": [
+          0.7754181027412415,
+          0.6802730560302734,
+          0.6346063613891602,
+          0.4416307210922241
+        ],
+        "mean": [
+          0.5682236493315066,
+          0.5316557528287132,
+          0.5029677385717289,
+          0.2804241205712304
+        ],
+        "std": [
+          0.1083643812049612,
+          0.17846178362192155,
+          0.06739167361916111,
+          0.121312512963408
+        ],
+        "span": [
+          0.2979532778263092,
+          0.5044724494218826,
+          0.2131882905960083,
+          0.40275587514042854
+        ],
+        "median": [
+          0.5035976767539978,
+          0.6322745084762573,
+          0.48334771394729614,
+          0.3253173530101776
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7546938061714172,
+          -0.384910523891449,
+          1.0447213649749756
+        ],
+        "min": [
+          0.7546846866607666,
+          -0.4566161632537842,
+          0.9558079838752747
+        ],
+        "max": [
+          0.868301272392273,
+          -0.3092464506626129,
+          1.060651183128357
+        ],
+        "mean": [
+          0.8347406914543111,
+          -0.3409558842554456,
+          0.9918575199718767
+        ],
+        "std": [
+          0.02375530456651953,
+          0.03657729274801906,
+          0.03182940224517898
+        ],
+        "span": [
+          0.11361658573150635,
+          0.14736971259117126,
+          0.10484319925308228
+        ],
+        "median": [
+          0.8418735861778259,
+          -0.3272256851196289,
+          0.9772377014160156
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          100.29154004395934,
+          -3.823717984887707,
+          88.39453272720948
+        ],
+        "min": [
+          99.76942966204558,
+          -68.05860891349975,
+          59.03923892737728
+        ],
+        "max": [
+          132.14972799256333,
+          4.910302474100679,
+          112.1267128484004
+        ],
+        "mean": [
+          112.18748425525601,
+          -17.03076577608424,
+          95.53728362987565
+        ],
+        "std": [
+          9.200225156267479,
+          25.71900680391805,
+          16.6807961039448
+        ],
+        "span": [
+          32.380298330517746,
+          72.96891138760043,
+          53.08747392102312
+        ],
+        "median": [
+          111.81018363929773,
+          -4.411938610449684,
+          104.88123872423768
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 67.78050206110873,
+        "mean": 29.16540157420017,
+        "std": 18.95096608349976,
+        "span": 67.78050206110873,
+        "median": 22.841638349908735
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint1_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint1_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 1.1489603519439697,
+        "min": 1.1400983901442263,
+        "max": 1.153979949728713,
+        "mean": 1.1447756852483382,
+        "std": 0.0028514347593471506,
+        "span": 0.01388155958448678,
+        "median": 1.1444280980612092
+      },
+      "degrees_assuming_rad": {
+        "initial": 65.83057899425516,
+        "min": 65.3228259849237,
+        "max": 66.11818076217416,
+        "mean": 65.59081525392652,
+        "std": 0.1633751772674933,
+        "span": 0.7953547772504663,
+        "median": 65.5708999750912
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint1_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint1_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -1.1497979164123535,
+        "min": -1.426992249787428,
+        "max": -1.1089884017374672,
+        "mean": -1.3229513722751167,
+        "std": 0.08961176420993651,
+        "span": 0.31800384804996074,
+        "median": -1.3528621923704724
+      },
+      "degrees_assuming_rad": {
+        "initial": -65.87856790336366,
+        "min": -81.76063331069777,
+        "max": -63.54035494851548,
+        "mean": -75.7995301324048,
+        "std": 5.1343758839508435,
+        "span": 18.22027836218229,
+        "median": -77.51329388564375
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint2_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint2_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -0.7998905777931213,
+        "min": -0.8011588628110464,
+        "max": -0.7995010851623968,
+        "mean": -0.8005350819790551,
+        "std": 0.00034218289440305884,
+        "span": 0.0016577776486496054,
+        "median": -0.8006065450791872
+      },
+      "degrees_assuming_rad": {
+        "initial": -45.830354179826706,
+        "min": -45.903021558573485,
+        "max": -45.80803789593474,
+        "mean": -45.86728154955922,
+        "std": 0.019605635670865932,
+        "span": 0.09498366263874658,
+        "median": -45.87137608358771
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint2_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint2_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 0.7998905777931213,
+        "min": 0.7998905777931213,
+        "max": 1.2102484237530369,
+        "mean": 1.0977970001440012,
+        "std": 0.11476311897742933,
+        "span": 0.41035784595991553,
+        "median": 1.1362782721784759
+      },
+      "degrees_assuming_rad": {
+        "initial": 45.830354179826706,
+        "min": 45.830354179826706,
+        "max": 69.34212684340942,
+        "mean": 62.8991348703739,
+        "std": 6.575442361164424,
+        "span": 23.51177266358271,
+        "median": 65.1039493482441
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint3_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint3_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -0.49990761280059814,
+        "min": -0.5032070390446268,
+        "max": -0.4980951447389881,
+        "mean": -0.5009628566430573,
+        "std": 0.0009323557433453955,
+        "span": 0.005111894305638742,
+        "median": -0.5010303359285709
+      },
+      "degrees_assuming_rad": {
+        "initial": -28.6425963599344,
+        "min": -28.831639558531947,
+        "max": -28.538749589501887,
+        "mean": -28.703057378464482,
+        "std": 0.05342004909847378,
+        "span": 0.29288996903006037,
+        "median": -28.706923656728968
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint3_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint3_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 0.499785453081131,
+        "min": 0.18779909244014628,
+        "max": 0.6503132486234083,
+        "mean": 0.38300289559094586,
+        "std": 0.13830145050397424,
+        "span": 0.4625141561832621,
+        "median": 0.3506066430533873
+      },
+      "degrees_assuming_rad": {
+        "initial": 28.635597123582432,
+        "min": 10.760095393207587,
+        "max": 37.26020450756309,
+        "mean": 21.944449458650922,
+        "std": 7.924089414415176,
+        "span": 26.500109114355503,
+        "median": 20.088280916208834
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint4_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint4_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -1.3997516632080078,
+        "min": -1.4092059835771031,
+        "max": -1.3950175068172723,
+        "mean": -1.4043691764828912,
+        "std": 0.002863835696631028,
+        "span": 0.014188476759830815,
+        "median": -1.4047402781721743
+      },
+      "degrees_assuming_rad": {
+        "initial": -80.19986266823628,
+        "min": -80.74155532355002,
+        "max": -79.92861548749225,
+        "mean": -80.46442669073272,
+        "std": 0.16408569863586586,
+        "span": 0.8129398360577653,
+        "median": -80.48568925129882
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint4_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint4_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 1.3996469974517822,
+        "min": 0.48125482039950307,
+        "max": 1.3996570162897082,
+        "mean": 0.6457740012138425,
+        "std": 0.21673218613435744,
+        "span": 0.9184021958902051,
+        "median": 0.5884975505194006
+      },
+      "degrees_assuming_rad": {
+        "initial": 80.19386576214501,
+        "min": 27.57387007921796,
+        "max": 80.1944397992738,
+        "mean": 37.000124788829275,
+        "std": 12.417839550142464,
+        "span": 52.62056972005583,
+        "median": 33.7184258985486
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint5_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint5_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 0.7488493323326111,
+        "min": 0.7404257095230367,
+        "max": 0.7524832164239829,
+        "mean": 0.7444797869622064,
+        "std": 0.002516184522754799,
+        "span": 0.012057506900946202,
+        "median": 0.743866687904648
+      },
+      "degrees_assuming_rad": {
+        "initial": 42.90590623384819,
+        "min": 42.423268198649446,
+        "max": 43.11411245552353,
+        "mean": 42.655549725733074,
+        "std": 0.1441667536299892,
+        "span": 0.6908442568740867,
+        "median": 42.62042173731154
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint5_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint5_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -0.750786304473877,
+        "min": -1.2931699580100595,
+        "max": -0.7501496822638442,
+        "mean": -1.0971482374949082,
+        "std": 0.09657049740671654,
+        "span": 0.5430202757462154,
+        "median": -1.0833239925169926
+      },
+      "degrees_assuming_rad": {
+        "initial": -43.01688656257715,
+        "min": -74.0931807870863,
+        "max": -42.980410796797976,
+        "mean": -62.86196350867514,
+        "std": 5.533081926883919,
+        "span": 31.11276999028832,
+        "median": -62.06989261648565
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint6_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint6_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -1.1482973098754883,
+        "min": -1.1496026326893078,
+        "max": -1.1451723531740894,
+        "mean": -1.1473168345731521,
+        "std": 0.0007998793827715407,
+        "span": 0.00443027951521846,
+        "median": -1.1472948912839802
+      },
+      "degrees_assuming_rad": {
+        "initial": -65.79258948209154,
+        "min": -65.86737897022554,
+        "max": -65.61354265194026,
+        "mean": -65.73641238535086,
+        "std": 0.04582971275233852,
+        "span": 0.2538363182852805,
+        "median": -65.73515512749269
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint6_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint6_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 1.1506705284118652,
+        "min": 0.6544477325363444,
+        "max": 1.1506705284118652,
+        "mean": 0.7854031517603329,
+        "std": 0.0993738446710734,
+        "span": 0.4962227958755209,
+        "median": 0.7612615571357418
+      },
+      "degrees_assuming_rad": {
+        "initial": 65.92856488808816,
+        "min": 37.49709298623906,
+        "max": 65.92856488808816,
+        "mean": 45.00028581213997,
+        "std": 5.693701893641112,
+        "span": 28.4314719018491,
+        "median": 43.617074329435184
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint7_l": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint7_l:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": 0.17996184527873993,
+        "min": 0.17505645492093594,
+        "max": 0.18827303226196032,
+        "mean": 0.18264419044219188,
+        "std": 0.0025778042401894416,
+        "span": 0.013216577341024383,
+        "median": 0.18280006082608502
+      },
+      "degrees_assuming_rad": {
+        "initial": 10.311054207858119,
+        "min": 10.029996043491781,
+        "max": 10.787250144740714,
+        "mean": 10.464741264921242,
+        "std": 0.14769730337378295,
+        "span": 0.7572541012489324,
+        "median": 10.473671980069405
+      }
+    },
+    "/mink_ik/target_arm_joints/position/joint7_r": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_arm_joints/position/joint7_r:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584858624,
+      "end_ns": 1797582635625200384,
+      "seconds": 34.04034176,
+      "hz": 99.99899601478033,
+      "Scalar": {
+        "initial": -0.18001419305801392,
+        "min": -0.18199799885895224,
+        "max": 1.501187725334548,
+        "mean": 0.7278620303992686,
+        "std": 0.41149801878568854,
+        "span": 1.6831857241935002,
+        "median": 0.6398040433484128
+      },
+      "degrees_assuming_rad": {
+        "initial": -10.3140535146774,
+        "min": -10.427717214444735,
+        "max": 86.01172091851384,
+        "mean": 41.70342240970092,
+        "std": 23.577099754415013,
+        "span": 96.43943813295859,
+        "median": 36.658071399269225
+      }
+    },
+    "/mink_ik/target_waist_joints/position/joint_body_pitch": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_waist_joints/position/joint_body_pitch:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584870912,
+      "end_ns": 1797582635625204480,
+      "seconds": 34.040333568,
+      "hz": 99.99902008010781,
+      "Scalar": {
+        "initial": 0.6456989340498995,
+        "min": 0.6456989340498995,
+        "max": 0.6456989340498995,
+        "mean": 0.6456989340498998,
+        "std": 2.220446049250313e-16,
+        "span": 0.0,
+        "median": 0.6456989340498995
+      },
+      "degrees_assuming_rad": {
+        "initial": 36.99582375715533,
+        "min": 36.99582375715533,
+        "max": 36.99582375715533,
+        "mean": 36.99582375715533,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 36.99582375715533
+      }
+    },
+    "/mink_ik/target_waist_joints/position/joint_lift_body": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/mink_ik/target_waist_joints/position/joint_lift_body:Scalar": "list<item: double>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601584870912,
+      "end_ns": 1797582635625204480,
+      "seconds": 34.040333568,
+      "hz": 99.99902008010781,
+      "Scalar": {
+        "initial": 0.42,
+        "min": 0.42,
+        "max": 0.42,
+        "mean": 0.42,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.42
+      }
+    },
+    "/ry_hand/left/joint_states/effort/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/effort/index:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 12.0,
+        "min": 4.0,
+        "max": 20.0,
+        "mean": 11.72463295269168,
+        "std": 3.2137343014856476,
+        "span": 16.0,
+        "median": 12.0
+      }
+    },
+    "/ry_hand/left/joint_states/effort/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/effort/middle:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 12.0,
+        "mean": 3.3370309951060357,
+        "std": 3.1772461313948352,
+        "span": 12.0,
+        "median": 4.0
+      }
+    },
+    "/ry_hand/left/joint_states/effort/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/effort/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 4.0,
+        "min": 0.0,
+        "max": 12.0,
+        "mean": 4.288417618270799,
+        "std": 2.8491742786802607,
+        "span": 12.0,
+        "median": 4.0
+      }
+    },
+    "/ry_hand/left/joint_states/effort/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/effort/ring:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 8.0,
+        "min": 0.0,
+        "max": 16.0,
+        "mean": 7.994779771615008,
+        "std": 1.7873870651961807,
+        "span": 16.0,
+        "median": 8.0
+      }
+    },
+    "/ry_hand/left/joint_states/effort/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/effort/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 8.0,
+        "mean": 0.9435562805872757,
+        "std": 1.71959584353513,
+        "span": 8.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/effort/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/effort/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 12.0,
+        "min": 4.0,
+        "max": 20.0,
+        "mean": 10.5605220228385,
+        "std": 2.5070877123943975,
+        "span": 16.0,
+        "median": 12.0
+      }
+    },
+    "/ry_hand/left/joint_states/position/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/position/index:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/position/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/position/middle:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/position/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/position/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/position/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/position/ring:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/position/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/position/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/position/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/position/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/velocity/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/velocity/index:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/velocity/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/velocity/middle:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/velocity/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/velocity/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/velocity/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/velocity/ring:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/velocity/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/velocity/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/left/joint_states/velocity/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/left/joint_states/velocity/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601581224704,
+      "end_ns": 1797582635625848576,
+      "seconds": 34.044623872,
+      "hz": 89.99952566725187,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/effort/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/effort/index:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": -12.0,
+        "min": -748.0,
+        "max": 392.0,
+        "mean": 29.42642740619902,
+        "std": 90.70817927687652,
+        "span": 1140.0,
+        "median": -4.0
+      }
+    },
+    "/ry_hand/right/joint_states/effort/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/effort/middle:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": -20.0,
+        "min": -580.0,
+        "max": 1204.0,
+        "mean": 114.49918433931485,
+        "std": 187.97547326036627,
+        "span": 1784.0,
+        "median": 32.0
+      }
+    },
+    "/ry_hand/right/joint_states/effort/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/effort/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -948.0,
+        "max": 1000.0,
+        "mean": 31.100815660685154,
+        "std": 116.1809269232159,
+        "span": 1948.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/effort/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/effort/ring:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": -16.0,
+        "min": -656.0,
+        "max": 568.0,
+        "mean": 31.434910277324633,
+        "std": 88.50956808509586,
+        "span": 1224.0,
+        "median": 12.0
+      }
+    },
+    "/ry_hand/right/joint_states/effort/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/effort/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": -4.0,
+        "min": -492.0,
+        "max": 1380.0,
+        "mean": -14.80326264274062,
+        "std": 130.26532638627668,
+        "span": 1872.0,
+        "median": -4.0
+      }
+    },
+    "/ry_hand/right/joint_states/effort/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/effort/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": -4.0,
+        "min": -16.0,
+        "max": 0.0,
+        "mean": -5.476019575856443,
+        "std": 3.2821872028958565,
+        "span": 16.0,
+        "median": -4.0
+      }
+    },
+    "/ry_hand/right/joint_states/position/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/position/index:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0007326007326007326,
+        "min": 0.0007326007326007326,
+        "max": 0.7575091575091575,
+        "mean": 0.36557517523259775,
+        "std": 0.34550607891286883,
+        "span": 0.7567765567765568,
+        "median": 0.398046398046398
+      }
+    },
+    "/ry_hand/right/joint_states/position/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/position/middle:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0007326007326007326,
+        "min": 0.0,
+        "max": 0.6468864468864469,
+        "mean": 0.3217015140016771,
+        "std": 0.300153228526179,
+        "span": 0.6468864468864469,
+        "median": 0.3851037851037851
+      }
+    },
+    "/ry_hand/right/joint_states/position/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/position/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0014652014652014652,
+        "min": 0.0007326007326007326,
+        "max": 0.778021978021978,
+        "mean": 0.2891202616488098,
+        "std": 0.30766199684276624,
+        "span": 0.7772893772893773,
+        "median": 0.17875457875457876
+      }
+    },
+    "/ry_hand/right/joint_states/position/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/position/ring:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0014652014652014652,
+        "min": 0.0,
+        "max": 0.7242979242979243,
+        "mean": 0.31012132330239994,
+        "std": 0.28944478255224715,
+        "span": 0.7242979242979243,
+        "median": 0.2656898656898657
+      }
+    },
+    "/ry_hand/right/joint_states/position/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/position/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.002442002442002442,
+        "min": 0.002442002442002442,
+        "max": 0.1960927960927961,
+        "mean": 0.08225182104464322,
+        "std": 0.0705740587336088,
+        "span": 0.19365079365079366,
+        "median": 0.1072039072039072
+      }
+    },
+    "/ry_hand/right/joint_states/position/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/position/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.7506715506715507,
+        "min": 0.7506715506715507,
+        "max": 0.7506715506715507,
+        "mean": 0.7506715506715507,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.7506715506715507
+      }
+    },
+    "/ry_hand/right/joint_states/velocity/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/velocity/index:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -1416.0,
+        "max": 463.0,
+        "mean": -3.831973898858075,
+        "std": 147.94983769921078,
+        "span": 1879.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/velocity/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/velocity/middle:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -1422.0,
+        "max": 1145.0,
+        "mean": -1.8773246329526916,
+        "std": 145.0452186611608,
+        "span": 2567.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/velocity/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/velocity/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -1649.0,
+        "max": 1707.0,
+        "mean": -0.6094616639477978,
+        "std": 264.2574375867945,
+        "span": 3356.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/velocity/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/velocity/ring:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -1675.0,
+        "max": 1159.0,
+        "mean": -1.4378466557911909,
+        "std": 151.44114487841193,
+        "span": 2834.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/velocity/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/velocity/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": -305.0,
+        "max": 589.0,
+        "mean": 3.103752039151713,
+        "std": 64.20023480528977,
+        "span": 894.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/joint_states/velocity/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/joint_states/velocity/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3065,
+      "unique": 3065,
+      "start_ns": 1797582601586302976,
+      "end_ns": 1797582635630935552,
+      "seconds": 34.044632576,
+      "hz": 89.99950265757863,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.0
+      }
+    },
+    "/ry_hand/right/set_angles/position/index": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/set_angles/position/index:Scalar": "list<item: double>"
+      },
+      "count": 3406,
+      "unique": 3406,
+      "start_ns": 1797582601579394304,
+      "end_ns": 1797582635629627904,
+      "seconds": 34.0502336,
+      "hz": 99.99931395478004,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.7614035087719296,
+        "mean": 0.3659846916174758,
+        "std": 0.34682719046343263,
+        "span": 0.7614035087719296,
+        "median": 0.3999999999999999
+      }
+    },
+    "/ry_hand/right/set_angles/position/middle": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/set_angles/position/middle:Scalar": "list<item: double>"
+      },
+      "count": 3406,
+      "unique": 3406,
+      "start_ns": 1797582601579394304,
+      "end_ns": 1797582635629627904,
+      "seconds": 34.0502336,
+      "hz": 99.99931395478004,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.65,
+        "mean": 0.3266838190602755,
+        "std": 0.3055492025506679,
+        "span": 0.65,
+        "median": 0.3855263157894736
+      }
+    },
+    "/ry_hand/right/set_angles/position/pinky": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/set_angles/position/pinky:Scalar": "list<item: double>"
+      },
+      "count": 3406,
+      "unique": 3406,
+      "start_ns": 1797582601579394304,
+      "end_ns": 1797582635629627904,
+      "seconds": 34.0502336,
+      "hz": 99.99931395478004,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.7815789473684209,
+        "mean": 0.2900590804668747,
+        "std": 0.30914206281476964,
+        "span": 0.7815789473684209,
+        "median": 0.18245614035087715
+      }
+    },
+    "/ry_hand/right/set_angles/position/ring": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/set_angles/position/ring:Scalar": "list<item: double>"
+      },
+      "count": 3406,
+      "unique": 3406,
+      "start_ns": 1797582601579394304,
+      "end_ns": 1797582635629627904,
+      "seconds": 34.0502336,
+      "hz": 99.99931395478004,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.7280701754385963,
+        "mean": 0.31060306373685237,
+        "std": 0.29053286288973246,
+        "span": 0.7280701754385963,
+        "median": 0.2662280701754386
+      }
+    },
+    "/ry_hand/right/set_angles/position/thumb_bend": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/set_angles/position/thumb_bend:Scalar": "list<item: double>"
+      },
+      "count": 3406,
+      "unique": 3406,
+      "start_ns": 1797582601579394304,
+      "end_ns": 1797582635629627904,
+      "seconds": 34.0502336,
+      "hz": 99.99931395478004,
+      "Scalar": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.2327272727272727,
+        "mean": 0.081417818822399,
+        "std": 0.07266873511806439,
+        "span": 0.2327272727272727,
+        "median": 0.10545454545454548
+      }
+    },
+    "/ry_hand/right/set_angles/position/thumb_rotation": {
+      "static": false,
+      "components": [
+        "rerun.components.ScalarsIndicator",
+        "rerun.components.Scalar"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/ry_hand/right/set_angles/position/thumb_rotation:Scalar": "list<item: double>"
+      },
+      "count": 3406,
+      "unique": 3406,
+      "start_ns": 1797582601579394304,
+      "end_ns": 1797582635629627904,
+      "seconds": 34.0502336,
+      "hz": 99.99931395478004,
+      "Scalar": {
+        "initial": 0.75,
+        "min": 0.75,
+        "max": 0.75,
+        "mean": 0.75,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.75
+      }
+    },
+    "/tele/fk/left_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/tele/fk/left_pose:AxisLength": "list<item: float>",
+        "/tele/fk/left_pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/tele/fk/left_pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3399,
+      "unique": 3399,
+      "start_ns": 1797582601645070592,
+      "end_ns": 1797582635625176576,
+      "seconds": 33.980105984,
+      "hz": 99.99968809985452,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5657783150672913,
+          -0.5194666385650635,
+          0.46434295177459717,
+          -0.4409478008747101
+        ],
+        "min": [
+          0.5656588077545166,
+          -0.5198677778244019,
+          0.46414265036582947,
+          -0.4410172998905182
+        ],
+        "max": [
+          0.5672445893287659,
+          -0.5178588628768921,
+          0.4651022255420685,
+          -0.4402298033237457
+        ],
+        "mean": [
+          0.5667864070039667,
+          -0.5184181600186571,
+          0.4647044140158348,
+          -0.4405054989528151
+        ],
+        "std": [
+          0.0003807662301890683,
+          0.0005448554738825978,
+          0.00019168815921048442,
+          0.00012187308967898034
+        ],
+        "span": [
+          0.0015857815742492676,
+          0.0020089149475097656,
+          0.0009595751762390137,
+          0.0007874965667724609
+        ],
+        "median": [
+          0.5669428110122681,
+          -0.5181610584259033,
+          0.46475282311439514,
+          -0.440491646528244
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7548380494117737,
+          0.3850240409374237,
+          1.0446414947509766
+        ],
+        "min": [
+          0.7541133761405945,
+          0.3832782506942749,
+          1.0431634187698364
+        ],
+        "max": [
+          0.7561579346656799,
+          0.3858063817024231,
+          1.0471458435058594
+        ],
+        "mean": [
+          0.7554591602351813,
+          0.38419176581572984,
+          1.045772934878844
+        ],
+        "std": [
+          0.0004130251236734838,
+          0.0004969119199771309,
+          0.0008070961493154802
+        ],
+        "span": [
+          0.0020445585250854492,
+          0.0025281310081481934,
+          0.003982424736022949
+        ],
+        "median": [
+          0.755528450012207,
+          0.38413628935813904,
+          1.045881986618042
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          -100.38783615076186,
+          -3.8597841219446676,
+          -88.3298087190296
+        ],
+        "min": [
+          -100.46275061158117,
+          -4.092670647398442,
+          -88.3713271109211
+        ],
+        "max": [
+          -100.35463455553688,
+          -3.830466035973487,
+          -88.19107877359477
+        ],
+        "mean": [
+          -100.39612526768843,
+          -4.016533644522584,
+          -88.24306132426015
+        ],
+        "std": [
+          0.019654415345072913,
+          0.06042358689396037,
+          0.04838579789361747
+        ],
+        "span": [
+          0.1081160560442953,
+          0.26220461142495566,
+          0.18024833732633283
+        ],
+        "median": [
+          -100.39160623105214,
+          -4.041263750709563,
+          -88.22312712566841
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.2612032938654143,
+        "mean": 0.1865432414650119,
+        "std": 0.06120122102467307,
+        "span": 0.2612032938654143,
+        "median": 0.2137481228640561
+      }
+    },
+    "/tele/fk/right_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/tele/fk/right_pose:AxisLength": "list<item: float>",
+        "/tele/fk/right_pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/tele/fk/right_pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3399,
+      "unique": 3399,
+      "start_ns": 1797582601645070592,
+      "end_ns": 1797582635625176576,
+      "seconds": 33.980105984,
+      "hz": 99.99968809985452,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5649333596229553,
+          0.5196204781532288,
+          0.46478116512298584,
+          0.44138798117637634
+        ],
+        "min": [
+          0.47977572679519653,
+          0.1739150583744049,
+          0.41970252990722656,
+          0.039094794541597366
+        ],
+        "max": [
+          0.7767513990402222,
+          0.679943323135376,
+          0.6339426636695862,
+          0.44151073694229126
+        ],
+        "mean": [
+          0.5676724903897069,
+          0.5326381895727325,
+          0.5030458862376795,
+          0.27966345835802625
+        ],
+        "std": [
+          0.10848967725503701,
+          0.17890906275484883,
+          0.06709811723779813,
+          0.12040377232456047
+        ],
+        "span": [
+          0.29697567224502563,
+          0.5060282647609711,
+          0.21424013376235962,
+          0.4024159424006939
+        ],
+        "median": [
+          0.49907881021499634,
+          0.6367460489273071,
+          0.48564890027046204,
+          0.3248613178730011
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7547016739845276,
+          -0.3848925828933716,
+          1.044708251953125
+        ],
+        "min": [
+          0.7546715140342712,
+          -0.45616117119789124,
+          0.9536706209182739
+        ],
+        "max": [
+          0.8699958324432373,
+          -0.30735650658607483,
+          1.0612359046936035
+        ],
+        "mean": [
+          0.8351644835741459,
+          -0.34060916146764897,
+          0.9915167543424442
+        ],
+        "std": [
+          0.022960496037321608,
+          0.03732294080696473,
+          0.032185277435665176
+        ],
+        "span": [
+          0.11532431840896606,
+          0.1488046646118164,
+          0.10756528377532959
+        ],
+        "median": [
+          0.8416467905044556,
+          -0.326994925737381,
+          0.9775838255882263
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          100.29434041331382,
+          -3.809095730014766,
+          88.39505286767277
+        ],
+        "min": [
+          99.10836489528599,
+          -68.34096475501859,
+          59.30696030490711
+        ],
+        "max": [
+          132.09750821245078,
+          4.796621966777881,
+          113.39094725400075
+        ],
+        "mean": [
+          112.26253002315454,
+          -17.014973777094614,
+          95.66129377428942
+        ],
+        "std": [
+          9.213577737583236,
+          25.64912801297385,
+          16.791436593671452
+        ],
+        "span": [
+          32.98914331716479,
+          73.13758672179647,
+          54.08398694909364
+        ],
+        "median": [
+          111.78486898747481,
+          -4.497062310466918,
+          104.99494891371384
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 67.85715513007887,
+        "mean": 29.31057511102083,
+        "std": 18.80362098591932,
+        "span": 67.85715513007887,
+        "median": 22.79249571065343
+      }
+    },
+    "/trajectories/hal/tracker/htc/left/calib_target_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/hal/tracker/htc/left/calib_target_pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635188992,
+      "end_ns": 1797582635625396736,
+      "seconds": 33.990207744,
+      "hz": 99.9993888122086,
+      "Position3D": {
+        "initial": [
+          0.7548330426216125,
+          0.385018527507782,
+          1.0446443557739258
+        ],
+        "min": [
+          0.7541443109512329,
+          0.3828551173210144,
+          1.0427967309951782
+        ],
+        "max": [
+          0.7561275959014893,
+          0.38610056042671204,
+          1.0478562116622925
+        ],
+        "mean": [
+          0.7554234568336431,
+          0.38405856434036706,
+          1.045956264839453
+        ],
+        "std": [
+          0.0003795239560297514,
+          0.0006080667531764668,
+          0.0009581356251545499
+        ],
+        "span": [
+          0.0019832849502563477,
+          0.003245443105697632,
+          0.005059480667114258
+        ],
+        "median": [
+          0.7554773688316345,
+          0.38400085270404816,
+          1.0460644364356995
+        ]
+      },
+      "bbox_size": [
+        0.0019832849502563477,
+        0.003245443105697632,
+        0.005059480667114258
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/hal/tracker/htc/left/pose_raw": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/hal/tracker/htc/left/pose_raw:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601585179392,
+      "end_ns": 1797582635625396736,
+      "seconds": 34.040217344,
+      "hz": 99.99936150818955,
+      "Position3D": {
+        "initial": [
+          0.5883134007453918,
+          -1.107340693473816,
+          -0.506331205368042
+        ],
+        "min": [
+          0.5863678455352783,
+          -1.1093195676803589,
+          -0.5072751045227051
+        ],
+        "max": [
+          0.5894333124160767,
+          -1.1039440631866455,
+          -0.5046156644821167
+        ],
+        "mean": [
+          0.5874804410465313,
+          -1.105983638938478,
+          -0.5055808072573288
+        ],
+        "std": [
+          0.0005669158616850499,
+          0.00099457390420137,
+          0.0004897657167387333
+        ],
+        "span": [
+          0.00306546688079834,
+          0.005375504493713379,
+          0.002659440040588379
+        ],
+        "median": [
+          0.5874103307723999,
+          -1.105847954750061,
+          -0.5055141448974609
+        ]
+      },
+      "bbox_size": [
+        0.00306546688079834,
+        0.005375504493713379,
+        0.002659440040588379
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/hal/tracker/htc/right/calib_target_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/hal/tracker/htc/right/calib_target_pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635258112,
+      "end_ns": 1797582635625454080,
+      "seconds": 33.990195968,
+      "hz": 99.99942345728107,
+      "Position3D": {
+        "initial": [
+          0.7547018527984619,
+          -0.38488098978996277,
+          1.044668197631836
+        ],
+        "min": [
+          0.7546783685684204,
+          -0.5110993981361389,
+          0.881268322467804
+        ],
+        "max": [
+          0.95722895860672,
+          -0.3507175147533417,
+          1.0519448518753052
+        ],
+        "mean": [
+          0.9203250334192725,
+          -0.3850736010425231,
+          0.9383449355118415
+        ],
+        "std": [
+          0.04896452820660803,
+          0.040440702965491314,
+          0.05176030459846323
+        ],
+        "span": [
+          0.20255059003829956,
+          0.16038188338279724,
+          0.17067652940750122
+        ],
+        "median": [
+          0.9419899880886078,
+          -0.3744659870862961,
+          0.9167578220367432
+        ]
+      },
+      "bbox_size": [
+        0.20255059003829956,
+        0.16038188338279724,
+        0.17067652940750122
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/hal/tracker/htc/right/pose_raw": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/hal/tracker/htc/right/pose_raw:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3405,
+      "unique": 3405,
+      "start_ns": 1797582601585213440,
+      "end_ns": 1797582635625454080,
+      "seconds": 34.04024064,
+      "hz": 99.99929307197753,
+      "Position3D": {
+        "initial": [
+          -0.15389622747898102,
+          -0.8583606481552124,
+          -0.9713780879974365
+        ],
+        "min": [
+          -0.2609989643096924,
+          -1.006166934967041,
+          -0.9714478254318237
+        ],
+        "max": [
+          -0.11204126477241516,
+          -0.8524642586708069,
+          -0.7727450728416443
+        ],
+        "mean": [
+          -0.15291631890682397,
+          -0.9515566690027626,
+          -0.8025370151636009
+        ],
+        "std": [
+          0.03685174439983957,
+          0.04734543947148648,
+          0.04821400493207342
+        ],
+        "span": [
+          0.14895769953727722,
+          0.15370267629623413,
+          0.19870275259017944
+        ],
+        "median": [
+          -0.14407052099704742,
+          -0.9672237038612366,
+          -0.7811999320983887
+        ]
+      },
+      "bbox_size": [
+        0.14895769953727722,
+        0.15370267629623413,
+        0.19870275259017944
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/mink_fk/left_tcp_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/mink_fk/left_tcp_pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601579372800,
+      "end_ns": 1797582635630717952,
+      "seconds": 34.051345152,
+      "hz": 197.81891052854226,
+      "Position3D": {
+        "initial": [
+          0.754825234413147,
+          0.38502374291419983,
+          1.0446313619613647
+        ],
+        "min": [
+          0.7543453574180603,
+          0.3836732506752014,
+          1.0436047315597534
+        ],
+        "max": [
+          0.7560531497001648,
+          0.38577157258987427,
+          1.0469489097595215
+        ],
+        "mean": [
+          0.7554896488836615,
+          0.38437845974749196,
+          1.0458172807818051
+        ],
+        "std": [
+          0.0003799784841012486,
+          0.0004550698174283502,
+          0.000747049215493528
+        ],
+        "span": [
+          0.0017077922821044922,
+          0.0020983219146728516,
+          0.0033441781997680664
+        ],
+        "median": [
+          0.7555508017539978,
+          0.3843073844909668,
+          1.0458849668502808
+        ]
+      },
+      "bbox_size": [
+        0.0017077922821044922,
+        0.0020983219146728516,
+        0.0033441781997680664
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/mink_fk/right_tcp_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/mink_fk/right_tcp_pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 6737,
+      "unique": 6737,
+      "start_ns": 1797582601579372800,
+      "end_ns": 1797582635630717952,
+      "seconds": 34.051345152,
+      "hz": 197.81891052854226,
+      "Position3D": {
+        "initial": [
+          0.7546938061714172,
+          -0.384910523891449,
+          1.0447213649749756
+        ],
+        "min": [
+          0.7546846866607666,
+          -0.4566161632537842,
+          0.9558079838752747
+        ],
+        "max": [
+          0.868301272392273,
+          -0.3092464506626129,
+          1.060651183128357
+        ],
+        "mean": [
+          0.8347406914543111,
+          -0.3409558842554456,
+          0.9918575199718767
+        ],
+        "std": [
+          0.02375530456651953,
+          0.03657729274801906,
+          0.03182940224517898
+        ],
+        "span": [
+          0.11361658573150635,
+          0.14736971259117126,
+          0.10484319925308228
+        ],
+        "median": [
+          0.8418735861778259,
+          -0.3272256851196289,
+          0.9772377014160156
+        ]
+      },
+      "bbox_size": [
+        0.11361658573150635,
+        0.14736971259117126,
+        0.10484319925308228
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/tele/fk/left_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/tele/fk/left_pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3399,
+      "unique": 3399,
+      "start_ns": 1797582601645070592,
+      "end_ns": 1797582635625176576,
+      "seconds": 33.980105984,
+      "hz": 99.99968809985452,
+      "Position3D": {
+        "initial": [
+          0.7548380494117737,
+          0.3850240409374237,
+          1.0446414947509766
+        ],
+        "min": [
+          0.7541133761405945,
+          0.3832782506942749,
+          1.0431634187698364
+        ],
+        "max": [
+          0.7561579346656799,
+          0.3858063817024231,
+          1.0471458435058594
+        ],
+        "mean": [
+          0.7554591602351813,
+          0.38419176581572984,
+          1.045772934878844
+        ],
+        "std": [
+          0.0004130251236734838,
+          0.0004969119199771309,
+          0.0008070961493154802
+        ],
+        "span": [
+          0.0020445585250854492,
+          0.0025281310081481934,
+          0.003982424736022949
+        ],
+        "median": [
+          0.755528450012207,
+          0.38413628935813904,
+          1.045881986618042
+        ]
+      },
+      "bbox_size": [
+        0.0020445585250854492,
+        0.0025281310081481934,
+        0.003982424736022949
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/tele/fk/right_pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/tele/fk/right_pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3399,
+      "unique": 3399,
+      "start_ns": 1797582601645070592,
+      "end_ns": 1797582635625176576,
+      "seconds": 33.980105984,
+      "hz": 99.99968809985452,
+      "Position3D": {
+        "initial": [
+          0.7547016739845276,
+          -0.3848925828933716,
+          1.044708251953125
+        ],
+        "min": [
+          0.7546715140342712,
+          -0.45616117119789124,
+          0.9536706209182739
+        ],
+        "max": [
+          0.8699958324432373,
+          -0.30735650658607483,
+          1.0612359046936035
+        ],
+        "mean": [
+          0.8351644835741459,
+          -0.34060916146764897,
+          0.9915167543424442
+        ],
+        "std": [
+          0.022960496037321608,
+          0.03732294080696473,
+          0.032185277435665176
+        ],
+        "span": [
+          0.11532431840896606,
+          0.1488046646118164,
+          0.10756528377532959
+        ],
+        "median": [
+          0.8416467905044556,
+          -0.326994925737381,
+          0.9775838255882263
+        ]
+      },
+      "bbox_size": [
+        0.11532431840896606,
+        0.1488046646118164,
+        0.10756528377532959
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/vive_tracker/left/pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/vive_tracker/left/pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635188992,
+      "end_ns": 1797582635625396736,
+      "seconds": 33.990207744,
+      "hz": 99.9993888122086,
+      "Position3D": {
+        "initial": [
+          0.7548330426216125,
+          0.385018527507782,
+          1.0446443557739258
+        ],
+        "min": [
+          0.7541443109512329,
+          0.3828551173210144,
+          1.0427967309951782
+        ],
+        "max": [
+          0.7561275959014893,
+          0.38610056042671204,
+          1.0478562116622925
+        ],
+        "mean": [
+          0.7554234568336431,
+          0.38405856434036706,
+          1.045956264839453
+        ],
+        "std": [
+          0.0003795239560297514,
+          0.0006080667531764668,
+          0.0009581356251545499
+        ],
+        "span": [
+          0.0019832849502563477,
+          0.003245443105697632,
+          0.005059480667114258
+        ],
+        "median": [
+          0.7554773688316345,
+          0.38400085270404816,
+          1.0460644364356995
+        ]
+      },
+      "bbox_size": [
+        0.0019832849502563477,
+        0.003245443105697632,
+        0.005059480667114258
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/trajectories/vive_tracker/right/pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Points3DIndicator",
+        "rerun.components.Position3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/trajectories/vive_tracker/right/pose:Position3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635258112,
+      "end_ns": 1797582635625454080,
+      "seconds": 33.990195968,
+      "hz": 99.99942345728107,
+      "Position3D": {
+        "initial": [
+          0.7547018527984619,
+          -0.38488098978996277,
+          1.044668197631836
+        ],
+        "min": [
+          0.7546783685684204,
+          -0.5110993981361389,
+          0.881268322467804
+        ],
+        "max": [
+          0.95722895860672,
+          -0.3507175147533417,
+          1.0519448518753052
+        ],
+        "mean": [
+          0.9203250334192725,
+          -0.3850736010425231,
+          0.9383449355118415
+        ],
+        "std": [
+          0.04896452820660803,
+          0.040440702965491314,
+          0.05176030459846323
+        ],
+        "span": [
+          0.20255059003829956,
+          0.16038188338279724,
+          0.17067652940750122
+        ],
+        "median": [
+          0.9419899880886078,
+          -0.3744659870862961,
+          0.9167578220367432
+        ]
+      },
+      "bbox_size": [
+        0.20255059003829956,
+        0.16038188338279724,
+        0.17067652940750122
+      ],
+      "points_per_row": 1,
+      "same_samples_as_translation": true
+    },
+    "/version_info/branch_name": {
+      "static": true,
+      "components": [
+        "rerun.components.TextDocumentIndicator",
+        "rerun.components.Text"
+      ],
+      "types": {
+        "/version_info/branch_name:Text": "list<item: string>"
+      },
+      "data": {
+        "/version_info/branch_name:Text": [
+          [
+            "release/2.1.0rc3"
+          ]
+        ]
+      }
+    },
+    "/version_info/build_number": {
+      "static": true,
+      "components": [
+        "rerun.components.TextDocumentIndicator",
+        "rerun.components.Text"
+      ],
+      "types": {
+        "/version_info/build_number:Text": "list<item: string>"
+      },
+      "data": {
+        "/version_info/build_number:Text": [
+          [
+            "39"
+          ]
+        ]
+      }
+    },
+    "/version_info/build_time": {
+      "static": true,
+      "components": [
+        "rerun.components.TextDocumentIndicator",
+        "rerun.components.Text"
+      ],
+      "types": {
+        "/version_info/build_time:Text": "list<item: string>"
+      },
+      "data": {
+        "/version_info/build_time:Text": [
+          [
+            "2026-08-14 15:59:38 UTC+8"
+          ]
+        ]
+      }
+    },
+    "/version_info/commit_id": {
+      "static": true,
+      "components": [
+        "rerun.components.TextDocumentIndicator",
+        "rerun.components.Text"
+      ],
+      "types": {
+        "/version_info/commit_id:Text": "list<item: string>"
+      },
+      "data": {
+        "/version_info/commit_id:Text": [
+          [
+            ""
+          ]
+        ]
+      }
+    },
+    "/vive_tracker/left/pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/vive_tracker/left/pose:AxisLength": "list<item: float>",
+        "/vive_tracker/left/pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/vive_tracker/left/pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635188992,
+      "end_ns": 1797582635625396736,
+      "seconds": 33.990207744,
+      "hz": 99.9993888122086,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5657723546028137,
+          -0.5194727778434753,
+          0.46434423327445984,
+          -0.4409467875957489
+        ],
+        "min": [
+          0.5656247735023499,
+          -0.5198521018028259,
+          0.46412137150764465,
+          -0.4410170614719391
+        ],
+        "max": [
+          0.5672395825386047,
+          -0.517841100692749,
+          0.4650566875934601,
+          -0.44021445512771606
+        ],
+        "mean": [
+          0.5668352000502979,
+          -0.5184229849541888,
+          0.4646316904881421,
+          -0.4405137397261227
+        ],
+        "std": [
+          0.00039591229182840015,
+          0.0005467883840192012,
+          0.00017505577164306552,
+          0.00012362655217863162
+        ],
+        "span": [
+          0.0016148090362548828,
+          0.0020110011100769043,
+          0.0009353160858154297,
+          0.0008026063442230225
+        ],
+        "median": [
+          0.5669999718666077,
+          -0.5181617736816406,
+          0.46466435492038727,
+          -0.4405045509338379
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7548330426216125,
+          0.385018527507782,
+          1.0446443557739258
+        ],
+        "min": [
+          0.7541443109512329,
+          0.3828551173210144,
+          1.0427967309951782
+        ],
+        "max": [
+          0.7561275959014893,
+          0.38610056042671204,
+          1.0478562116622925
+        ],
+        "mean": [
+          0.7554234568336431,
+          0.38405856434036706,
+          1.045956264839453
+        ],
+        "std": [
+          0.0003795239560297514,
+          0.0006080667531764668,
+          0.0009581356251545499
+        ],
+        "span": [
+          0.0019832849502563477,
+          0.003245443105697632,
+          0.005059480667114258
+        ],
+        "median": [
+          0.7554773688316345,
+          0.38400085270404816,
+          1.0460644364356995
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          -100.38779219505373,
+          -3.8592993261622217,
+          -88.33068318280483
+        ],
+        "min": [
+          -100.46491796090947,
+          -4.095567059506857,
+          -88.37044736706527
+        ],
+        "max": [
+          -100.36692851314233,
+          -3.8302226733651583,
+          -88.18123912823917
+        ],
+        "mean": [
+          -100.40313423935079,
+          -4.013667662607324,
+          -88.23587452159967
+        ],
+        "std": [
+          0.018388673047978834,
+          0.05930895701307359,
+          0.051356090571254474
+        ],
+        "span": [
+          0.09798944776714791,
+          0.26534438614169886,
+          0.18920823882609739
+        ],
+        "median": [
+          -100.39846528482164,
+          -4.037007093087674,
+          -88.21354030177406
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 0.26251618533574117,
+        "mean": 0.18881765667213618,
+        "std": 0.06154511136530114,
+        "span": 0.26251618533574117,
+        "median": 0.21605288258453903
+      }
+    },
+    "/vive_tracker/right/pose": {
+      "static": false,
+      "components": [
+        "rerun.components.Transform3DIndicator",
+        "rerun.components.AxisLength",
+        "rerun.components.RotationQuat",
+        "rerun.components.Translation3D"
+      ],
+      "types": {
+        "log_tick": "int64",
+        "log_time": "timestamp[ns]",
+        "timestamp": "timestamp[ns]",
+        "/vive_tracker/right/pose:AxisLength": "list<item: float>",
+        "/vive_tracker/right/pose:RotationQuat": "list<item: fixed_size_list<item: float not null>[4]>",
+        "/vive_tracker/right/pose:Translation3D": "list<item: fixed_size_list<item: float not null>[3]>"
+      },
+      "count": 3400,
+      "unique": 3400,
+      "start_ns": 1797582601635258112,
+      "end_ns": 1797582635625454080,
+      "seconds": 33.990195968,
+      "hz": 99.99942345728107,
+      "AxisLength": {
+        "initial": 0.10000000149011612,
+        "min": 0.10000000149011612,
+        "max": 0.10000000149011612,
+        "mean": 0.10000000149011612,
+        "std": 0.0,
+        "span": 0.0,
+        "median": 0.10000000149011612
+      },
+      "RotationQuat": {
+        "initial": [
+          0.5649374127388,
+          0.5196195244789124,
+          0.4647701382637024,
+          0.4413955509662628
+        ],
+        "min": [
+          0.473056435585022,
+          0.1822546124458313,
+          0.43216583132743835,
+          0.012105845846235752
+        ],
+        "max": [
+          0.7701252102851868,
+          0.6856814026832581,
+          0.6423730850219727,
+          0.4415285289287567
+        ],
+        "mean": [
+          0.5613755689999637,
+          0.5379045554206652,
+          0.5124948510615265,
+          0.263640088894514
+        ],
+        "std": [
+          0.10872090317607891,
+          0.17734315881826226,
+          0.06530518706511783,
+          0.1257914617861674
+        ],
+        "span": [
+          0.2970687747001648,
+          0.5034267902374268,
+          0.2102072536945343,
+          0.42942268308252096
+        ],
+        "median": [
+          0.4928656965494156,
+          0.6397528648376465,
+          0.49661965668201447,
+          0.3080935627222061
+        ]
+      },
+      "Translation3D": {
+        "initial": [
+          0.7547018527984619,
+          -0.38488098978996277,
+          1.044668197631836
+        ],
+        "min": [
+          0.7546783685684204,
+          -0.5110993981361389,
+          0.881268322467804
+        ],
+        "max": [
+          0.95722895860672,
+          -0.3507175147533417,
+          1.0519448518753052
+        ],
+        "mean": [
+          0.9203250334192725,
+          -0.3850736010425231,
+          0.9383449355118415
+        ],
+        "std": [
+          0.04896452820660803,
+          0.040440702965491314,
+          0.05176030459846323
+        ],
+        "span": [
+          0.20255059003829956,
+          0.16038188338279724,
+          0.17067652940750122
+        ],
+        "median": [
+          0.9419899880886078,
+          -0.3744659870862961,
+          0.9167578220367432
+        ]
+      },
+      "xyz_euler_deg": {
+        "initial": [
+          100.29474691916867,
+          -3.808193180419073,
+          88.39376189071723
+        ],
+        "min": [
+          98.66104642749806,
+          -70.17299390705661,
+          61.0167146075176
+        ],
+        "max": [
+          133.33112192860503,
+          3.603486554076783,
+          115.10678781984706
+        ],
+        "mean": [
+          112.37831130427014,
+          -18.227288187125666,
+          97.51709090764435
+        ],
+        "std": [
+          9.657848248204205,
+          25.883963601749944,
+          16.879239901715053
+        ],
+        "span": [
+          34.670075501106965,
+          73.77648046113339,
+          54.09007321232946
+        ],
+        "median": [
+          111.60934428950918,
+          -4.959285648699337,
+          106.91141999685308
+        ]
+      },
+      "relative_to_start_deg": {
+        "initial": 0.0,
+        "min": 0.0,
+        "max": 69.33107137659142,
+        "mean": 30.82362356060775,
+        "std": 18.899870548339084,
+        "span": 69.33107137659142,
+        "median": 24.480678131293622
+      }
+    },
+    "/__properties/recording": {
+      "static": true,
+      "components": [
+        "rerun.components.RecordingPropertiesIndicator",
+        "rerun.components.Timestamp"
+      ],
+      "types": {
+        "/__properties/recording:Timestamp": "list<item: int64>"
+      },
+      "data": {
+        "/__properties/recording:Timestamp": [
+          [
+            1797582601577081849
+          ]
+        ]
+      }
+    }
+  },
+  "timelines": {
+    "timestamp": {
+      "count": 51180,
+      "unique": 51180,
+      "start_ns": 1797582601579372800,
+      "end_ns": 1797582635640143360,
+      "seconds": 34.06077056,
+      "hz": 1502.5790420638093
+    },
+    "log_time": {
+      "count": 520990,
+      "unique": 520990,
+      "start_ns": 1797582601577364102,
+      "end_ns": 1797582635632253391,
+      "seconds": 34.054889289,
+      "hz": 15298.508110795226
+    },
+    "log_tick": {
+      "first": 0,
+      "last": 520994,
+      "count": 520990
+    }
+  },
+  "transforms": "parent_from_entity; homogeneous column vectors; no inferred edges",
+  "tree": {
+    "camera": {
+      "hand_left_color": {},
+      "hand_right_color": {},
+      "head_color": {}
+    },
+    "control_mode": {},
+    "hal": {
+      "arm_joint_state": {
+        "position": {
+          "left_arm_joint1": {},
+          "left_arm_joint2": {},
+          "left_arm_joint3": {},
+          "left_arm_joint4": {},
+          "left_arm_joint5": {},
+          "left_arm_joint6": {},
+          "left_arm_joint7": {},
+          "right_arm_joint1": {},
+          "right_arm_joint2": {},
+          "right_arm_joint3": {},
+          "right_arm_joint4": {},
+          "right_arm_joint5": {},
+          "right_arm_joint6": {},
+          "right_arm_joint7": {}
+        },
+        "velocity": {
+          "left_arm_joint1": {},
+          "left_arm_joint2": {},
+          "left_arm_joint3": {},
+          "left_arm_joint4": {},
+          "left_arm_joint5": {},
+          "left_arm_joint6": {},
+          "left_arm_joint7": {}
+        }
+      },
+      "left_arm_data": {
+        "force": {
+          "x": {},
+          "y": {},
+          "z": {}
+        },
+        "force_coordinate": {},
+        "force_state": {},
+        "torque": {
+          "x": {},
+          "y": {},
+          "z": {}
+        }
+      },
+      "right_arm_data": {
+        "force": {
+          "x": {},
+          "y": {},
+          "z": {}
+        },
+        "force_coordinate": {},
+        "force_state": {},
+        "torque": {
+          "x": {},
+          "y": {},
+          "z": {}
+        }
+      },
+      "tracker": {
+        "htc": {
+          "left": {
+            "calib_target_pose": {},
+            "pose_raw": {}
+          },
+          "right": {
+            "calib_target_pose": {},
+            "pose_raw": {}
+          }
+        }
+      },
+      "waist_state": {
+        "joint_body_pitch": {
+          "position": {}
+        },
+        "joint_lift_body": {
+          "position": {}
+        }
+      }
+    },
+    "metadata": {
+      "device_upload_config": {}
+    },
+    "mink_fk": {
+      "left_tcp_pose": {},
+      "right_tcp_pose": {}
+    },
+    "mink_ik": {
+      "target_arm_joints": {
+        "position": {
+          "joint1_l": {},
+          "joint1_r": {},
+          "joint2_l": {},
+          "joint2_r": {},
+          "joint3_l": {},
+          "joint3_r": {},
+          "joint4_l": {},
+          "joint4_r": {},
+          "joint5_l": {},
+          "joint5_r": {},
+          "joint6_l": {},
+          "joint6_r": {},
+          "joint7_l": {},
+          "joint7_r": {}
+        }
+      },
+      "target_waist_joints": {
+        "position": {
+          "joint_body_pitch": {},
+          "joint_lift_body": {}
+        }
+      }
+    },
+    "ry_hand": {
+      "left": {
+        "joint_states": {
+          "effort": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          },
+          "position": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          },
+          "velocity": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          }
+        }
+      },
+      "right": {
+        "joint_states": {
+          "effort": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          },
+          "position": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          },
+          "velocity": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          }
+        },
+        "set_angles": {
+          "position": {
+            "index": {},
+            "middle": {},
+            "pinky": {},
+            "ring": {},
+            "thumb_bend": {},
+            "thumb_rotation": {}
+          }
+        }
+      }
+    },
+    "tele": {
+      "fk": {
+        "left_pose": {},
+        "right_pose": {}
+      }
+    },
+    "trajectories": {
+      "hal": {
+        "tracker": {
+          "htc": {
+            "left": {
+              "calib_target_pose": {},
+              "pose_raw": {}
+            },
+            "right": {
+              "calib_target_pose": {},
+              "pose_raw": {}
+            }
+          }
+        }
+      },
+      "mink_fk": {
+        "left_tcp_pose": {},
+        "right_tcp_pose": {}
+      },
+      "tele": {
+        "fk": {
+          "left_pose": {},
+          "right_pose": {}
+        }
+      },
+      "vive_tracker": {
+        "left": {
+          "pose": {}
+        },
+        "right": {
+          "pose": {}
+        }
+      }
+    },
+    "version_info": {
+      "branch_name": {},
+      "build_number": {},
+      "build_time": {},
+      "commit_id": {}
+    },
+    "vive_tracker": {
+      "left": {
+        "pose": {}
+      },
+      "right": {
+        "pose": {}
+      }
+    },
+    "__properties": {
+      "recording": {}
+    }
+  },
+  "entity_count": 127,
+  "component_columns": 278,
+  "fits": {
+    "right": {
+      "test_count": 1384,
+      "train_count": 893,
+      "q_minus_fk_ms_percentiles_0_50_100": [
+        -2.294016,
+        7.585024,
+        12.395008
+      ],
+      "POE": {
+        "parameters": {
+          "q_ref": [
+            -1.1497979164123535,
+            0.7998207211494446,
+            0.49980291724205017,
+            1.3996469974517822,
+            -0.7507164478302002,
+            1.15056574344635,
+            -0.17997930943965912
+          ],
+          "tcp_ref": [
+            [
+              0.02795465596058419,
+              0.17674849585523855,
+              0.9838589870621888,
+              0.7546938061714172
+            ],
+            [
+              0.9973822682593072,
+              -0.07059372245057896,
+              -0.015656861514688147,
+              -0.384910523891449
+            ],
+            [
+              0.06668694154064103,
+              0.9817211903404558,
+              -0.17825923893160148,
+              1.0447213649749756
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axes": [
+            [
+              -3.2987439751826906e-07,
+              -0.9999999999980039,
+              1.9705212536755972e-06
+            ],
+            [
+              0.22281507253253827,
+              3.899621418712685e-06,
+              0.9748607302774651
+            ],
+            [
+              0.6992008130335704,
+              -0.6968353227702736,
+              -0.1598084978743076
+            ],
+            [
+              0.7030061544149795,
+              0.6294979364223552,
+              0.3309300453187333
+            ],
+            [
+              0.2471899590511633,
+              0.22003002847196315,
+              -0.9436545505188386
+            ],
+            [
+              -0.059141987462391084,
+              -0.9686353500116129,
+              -0.2413457768987856
+            ],
+            [
+              0.9838589796201999,
+              -0.01565667736412497,
+              -0.17825929618007322
+            ]
+          ],
+          "nearest_origin_points": [
+            [
+              0.3145363263970949,
+              2.4817584044212193e-06,
+              1.3120974352823476
+            ],
+            [
+              0.013914772443044964,
+              -0.21300445522753156,
+              -0.003179521236384602
+            ],
+            [
+              0.20359744011853922,
+              -0.10243626079734454,
+              1.3374551626575053
+            ],
+            [
+              0.16134988225792882,
+              -0.7536610284322123,
+              1.0908592526583059
+            ],
+            [
+              0.8133830410083511,
+              -0.1713215268549596,
+              0.17311869060366028
+            ],
+            [
+              0.5811153008337048,
+              -0.3083979450571557,
+              1.0953447829669491
+            ],
+            [
+              0.2014625950849574,
+              -0.37610650893795516,
+              1.1449577434140426
+            ]
+          ],
+          "adjacent_angle_deg": [
+            90.0001175788818,
+            90.0000725631199,
+            89.99996312554778,
+            89.99995025418968,
+            90.00006465725555,
+            89.99997914163363
+          ],
+          "adjacent_gap": [
+            4.551393683916808e-07,
+            2.823760542047755e-07,
+            5.9344176949707e-07,
+            1.2968014250857682e-06,
+            1.7890846376974976e-06,
+            1.0290619625349745e-06
+          ],
+          "closest_midpoints": [
+            [
+              0.31453603428454696,
+              -0.21299919387696603,
+              1.3120979057126323
+            ],
+            [
+              0.3145359913283936,
+              -0.21299929513643528,
+              1.312099180663283
+            ],
+            [
+              0.5277926696281898,
+              -0.42553455386412853,
+              1.2633572233166026
+            ],
+            [
+              0.5277955620240353,
+              -0.4255310260966235,
+              1.2633584936927464
+            ],
+            [
+              0.5766159415314001,
+              -0.3820747780552576,
+              1.0769871898634402
+            ],
+            [
+              0.5766166032397642,
+              -0.38207666275984903,
+              1.076986425933431
+            ]
+          ],
+          "midpoint_distances": [
+            1.2796866306693902e-06,
+            0.3050006974547696,
+            4.735499217957423e-06,
+            0.19749971605071084,
+            2.1385879489008048e-06
+          ],
+          "rank": 14,
+          "condition": 60.76209112072027
+        },
+        "train_rmse_mm_deg": [
+          0.00019851675858166112,
+          1.63876907977691e-05
+        ],
+        "test_rmse_mm_deg": [
+          0.0002948363443268453,
+          2.421513374580552e-05
+        ],
+        "all_rmse_mm_deg": [
+          0.000225748835056418,
+          1.8443929126327443e-05
+        ],
+        "lag_minus1_plus1_rmse": [
+          [
+            0.16796374892376928,
+            0.07093604879779096
+          ],
+          [
+            0.167976949683167,
+            0.070937611310608
+          ]
+        ]
+      },
+      "iiwa14": {
+        "parameters": {
+          "base_rotation": [
+            [
+              0.009772267104198776,
+              -0.9781620850679633,
+              0.2076136752026203
+            ],
+            [
+              -0.4429730221768527,
+              -0.19037435438819955,
+              -0.8760893258194521
+            ],
+            [
+              0.8964816810282015,
+              -0.08340587825070311,
+              -0.43515980404223825
+            ]
+          ],
+          "tool_rotation": [
+            [
+              0.790505867964505,
+              0.5808867872971981,
+              0.19409021886026223
+            ],
+            [
+              -0.5973024975003829,
+              0.8012670887536368,
+              0.03465225764761528
+            ],
+            [
+              -0.13538906600420053,
+              -0.14332338547428833,
+              0.9803714642841758
+            ]
+          ],
+          "base_xyz": [
+            0.5034676474973278,
+            0.25744610985939864,
+            1.1030396505777884
+          ],
+          "tool_xyz": [
+            0.09522185621446233,
+            -0.1180835657417194,
+            -0.5079668528501268
+          ]
+        },
+        "train_rmse_mm_deg": [
+          115.48027432615238,
+          10.363238506228974
+        ],
+        "test_rmse_mm_deg": [
+          77.56962093844388,
+          9.573783988252977
+        ],
+        "all_rmse_mm_deg": [
+          108.61453267932376,
+          10.206497158261923
+        ],
+        "lag_minus1_plus1_rmse": [
+          [
+            108.51651319934841,
+            10.19685118081962
+          ],
+          [
+            108.63995748967126,
+            10.215744518686728
+          ]
+        ]
+      },
+      "symmetric": {
+        "parameters": {
+          "axes_at_zero": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              -0.7986809426648482,
+              0.0,
+              0.6017547272967528
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.6017547272967528,
+              0.0,
+              0.7986809426648482
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              -0.6017547272967528,
+              -0.0,
+              -0.7986809426648482
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "points_at_zero": [
+            [
+              0.31454,
+              -0.213,
+              1.3121
+            ],
+            [
+              0.31454,
+              -0.213,
+              1.3121
+            ],
+            [
+              0.31454,
+              -0.213,
+              1.3121
+            ],
+            [
+              0.31454,
+              -0.518,
+              1.3121
+            ],
+            [
+              0.31454,
+              -0.518,
+              1.3121
+            ],
+            [
+              0.31454,
+              -0.7155,
+              1.3121
+            ],
+            [
+              0.31454,
+              -0.7155,
+              1.3121
+            ]
+          ],
+          "tcp_at_zero": [
+            [
+              0.6017547272967528,
+              -0.7986809426648482,
+              0.0,
+              0.31454
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              -0.8965000000000001
+            ],
+            [
+              0.7986809426648482,
+              0.6017547272967528,
+              0.0,
+              1.3121
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "lengths_m": [
+            0.305,
+            0.1975,
+            0.181
+          ],
+          "tilt_rad": 0.9251,
+          "shoulder": [
+            0.31454,
+            -0.213,
+            1.3121
+          ]
+        },
+        "train_rmse_mm_deg": [
+          0.004167809274481917,
+          0.00019337426198588235
+        ],
+        "test_rmse_mm_deg": [
+          0.004182923809949735,
+          0.00019605689829804246
+        ],
+        "all_rmse_mm_deg": [
+          0.004171664793423687,
+          0.00019393364136152647
+        ],
+        "lag_minus1_plus1_rmse": [
+          [
+            0.168221986283095,
+            0.07093656793496868
+          ],
+          [
+            0.16782131181502402,
+            0.07093760381710949
+          ]
+        ]
+      }
+    },
+    "left": {
+      "test_count": 1384,
+      "train_count": 893,
+      "q_minus_fk_ms_percentiles_0_50_100": [
+        -2.294016,
+        7.585024,
+        12.395008
+      ],
+      "POE": {
+        "parameters": {
+          "q_ref": [
+            1.1490126848220825,
+            -0.7998905777931213,
+            -0.49987268447875977,
+            -1.3997693061828613,
+            0.748988926410675,
+            -1.1484718322753906,
+            0.17996184527873993
+          ],
+          "tcp_ref": [
+            [
+              0.02909288871304061,
+              -0.1782964378995096,
+              0.9835466354264435,
+              0.754825234413147
+            ],
+            [
+              -0.9973042865873551,
+              -0.071488261809447,
+              0.016540507185425712,
+              0.38502374291419983
+            ],
+            [
+              0.06736292586295362,
+              -0.9813764867041652,
+              -0.17989560184554798,
+              1.0446313619613647
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axes": [
+            [
+              8.832895702036919e-05,
+              0.9999999952842017,
+              4.0368202862385815e-05
+            ],
+            [
+              0.22183642351800498,
+              0.0008781101554479604,
+              0.9750834990518994
+            ],
+            [
+              0.6993272623725313,
+              0.696835757933506,
+              -0.15925233614542914
+            ],
+            [
+              0.7026108706409621,
+              -0.6296636959165693,
+              0.3314537592211553
+            ],
+            [
+              0.24791521777054076,
+              -0.22035554081634745,
+              -0.9433882978017696
+            ],
+            [
+              -0.060508334287120116,
+              0.9684198308691943,
+              -0.2418713969469711
+            ],
+            [
+              0.9835425339961764,
+              0.016408523536267053,
+              -0.17993010914168725
+            ]
+          ],
+          "nearest_origin_points": [
+            [
+              0.3144302281964832,
+              -8.073889572757231e-05,
+              1.3120624029330568
+            ],
+            [
+              0.015144902528960235,
+              0.2118934827460618,
+              -0.0036363622541702887
+            ],
+            [
+              0.2030391970828313,
+              0.10190485939437537,
+              1.3375112788856116
+            ],
+            [
+              0.16118400850416276,
+              0.753941160032619,
+              1.090588749485444
+            ],
+            [
+              0.8141060642186239,
+              0.17103554965582685,
+              0.17399055249919723
+            ],
+            [
+              0.5811112226282733,
+              0.30984593364011154,
+              1.095205459918722
+            ],
+            [
+              0.20329663769790982,
+              0.37574381113083255,
+              1.1455352989337895
+            ]
+          ],
+          "adjacent_angle_deg": [
+            89.94631000220784,
+            89.9734243745524,
+            90.01157532826586,
+            89.98577841174433,
+            90.01254588433336,
+            90.00585757638436
+          ],
+          "adjacent_gap": [
+            2.5275819940409366e-05,
+            8.678753426337766e-05,
+            5.7817286175596606e-05,
+            9.366528194547436e-05,
+            0.00014603008092191482,
+            4.824778622196935e-05
+          ],
+          "closest_midpoints": [
+            [
+              0.3144613793379082,
+              0.213078337203864,
+              1.3120682042329768
+            ],
+            [
+              0.31451826930242294,
+              0.21304727257065764,
+              1.312124985920189
+            ],
+            [
+              0.527747142936731,
+              0.4254422628126243,
+              1.263542051058879
+            ],
+            [
+              0.5277589480600531,
+              0.4254880208990952,
+              1.26350427686479
+            ],
+            [
+              0.5766739299094573,
+              0.3820020707922742,
+              1.0772025188771777
+            ],
+            [
+              0.5766095416235633,
+              0.38196588901299217,
+              1.0772173652177872
+            ]
+          ],
+          "midpoint_distances": [
+            8.617215038160584e-05,
+            0.30485814076546996,
+            6.049837314515704e-05,
+            0.19746404314531626,
+            7.53351600641082e-05
+          ],
+          "rank": 14,
+          "condition": 77.36663779468675
+        },
+        "train_rmse_mm_deg": [
+          0.00020319645135101786,
+          1.914547024795792e-05
+        ],
+        "test_rmse_mm_deg": [
+          0.0002775362571115187,
+          2.7118103102016613e-05
+        ],
+        "all_rmse_mm_deg": [
+          0.00022416730253222708,
+          2.1257837981169176e-05
+        ],
+        "lag_minus1_plus1_rmse": [
+          [
+            0.030108202140658392,
+            0.004792133219473668
+          ],
+          [
+            0.03010179324777045,
+            0.0047917003018350356
+          ]
+        ]
+      },
+      "iiwa14": {
+        "parameters": {
+          "base_rotation": [
+            [
+              0.40016893704637846,
+              -0.6677738026284681,
+              0.6276487635184881
+            ],
+            [
+              -0.5769263694191875,
+              0.34857056164859823,
+              0.7386843221706927
+            ],
+            [
+              -0.7120539207756437,
+              -0.6577056424230343,
+              -0.24576920440310845
+            ]
+          ],
+          "tool_rotation": [
+            [
+              -0.5696682782669501,
+              0.7513865318146892,
+              0.33301100964361774
+            ],
+            [
+              -0.8010386097659782,
+              -0.5982644675488585,
+              -0.020415007535375895
+            ],
+            [
+              0.18388909266336995,
+              -0.27838445839517273,
+              0.9427019120185706
+            ]
+          ],
+          "base_xyz": [
+            -0.05400514531497411,
+            0.09194163640190064,
+            1.2867779931051007
+          ],
+          "tool_xyz": [
+            -0.10478598455970771,
+            -0.24412410853609626,
+            -0.00011907268208789406
+          ]
+        },
+        "train_rmse_mm_deg": [
+          0.6060447804784581,
+          0.14214418432579595
+        ],
+        "test_rmse_mm_deg": [
+          0.7121871258292802,
+          0.12337929506994735
+        ],
+        "all_rmse_mm_deg": [
+          0.6304298828689103,
+          0.1384923908690583
+        ],
+        "lag_minus1_plus1_rmse": [
+          [
+            0.6270190957447654,
+            0.13882159865021135
+          ],
+          [
+            0.6347361765975565,
+            0.13827600918717367
+          ]
+        ]
+      },
+      "symmetric": {
+        "parameters": {
+          "axes_at_zero": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.7986809426648482,
+              0.0,
+              0.6017547272967528
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.6017547272967528,
+              0.0,
+              0.7986809426648482
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.6017547272967528,
+              -0.0,
+              -0.7986809426648482
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "points_at_zero": [
+            [
+              0.31454,
+              0.213,
+              1.3121
+            ],
+            [
+              0.31454,
+              0.213,
+              1.3121
+            ],
+            [
+              0.31454,
+              0.213,
+              1.3121
+            ],
+            [
+              0.31454,
+              0.518,
+              1.3121
+            ],
+            [
+              0.31454,
+              0.518,
+              1.3121
+            ],
+            [
+              0.31454,
+              0.7155,
+              1.3121
+            ],
+            [
+              0.31454,
+              0.7155,
+              1.3121
+            ]
+          ],
+          "tcp_at_zero": [
+            [
+              0.6017547272967528,
+              0.7986809426648482,
+              0.0,
+              0.31454
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.8965000000000001
+            ],
+            [
+              0.7986809426648482,
+              -0.6017547272967528,
+              0.0,
+              1.3121
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "lengths_m": [
+            0.305,
+            0.1975,
+            0.181
+          ],
+          "tilt_rad": 0.9251,
+          "shoulder": [
+            0.31454,
+            0.213,
+            1.3121
+          ]
+        },
+        "train_rmse_mm_deg": [
+          0.00465787615865796,
+          0.00027527200741722077
+        ],
+        "test_rmse_mm_deg": [
+          0.004683828798605491,
+          0.0002778378045787795
+        ],
+        "all_rmse_mm_deg": [
+          0.004663252158485525,
+          0.00027578962380974347
+        ],
+        "lag_minus1_plus1_rmse": [
+          [
+            0.030486785512827422,
+            0.004798618377301142
+          ],
+          [
+            0.03043626204196255,
+            0.0048009768365911915
+          ]
+        ]
+      }
+    }
+  },
+  "identification": {
+    "arm_model": null,
+    "hand_model": null,
+    "hardware_limits": null,
+    "arm_channels_per_side": 7,
+    "hand_channels_per_side": 6,
+    "hand_namespace": "ry_hand",
+    "mount_world": null,
+    "flange_to_hand": null,
+    "geometry_source": "right POE training, rounded and mirrored",
+    "assumptions": "arm radians, TCP metres, shared Mink frame, fixed waist; FK consistency only",
+    "sample_pairing": "independent timestamp sort, equal ordinal; hold out floor(FK elapsed seconds)%5==3",
+    "missing": [
+      "link TF",
+      "URDF",
+      "mesh",
+      "depth",
+      "right arm velocity",
+      "arm joint torque",
+      "left hand targets"
+    ]
+  }
+}

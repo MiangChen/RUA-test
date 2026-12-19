@@ -1,0 +1,18 @@
+# Python & virtual environments
+.venv_isaacsim/
+.venv_rrd/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local runtime shims & agent logs
+runtime_libs/
+.codex_orders/
+.codex_stage*.log
+.codex_stage*_out.md
+
+# Large external upstream downloads & bulky binary dumps
+assets_external/
+results/rrd_analysis/streams.npz
+results/g1_ryh5_inhand_audit/*.npz
+results/*.log

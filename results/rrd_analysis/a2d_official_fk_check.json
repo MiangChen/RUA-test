@@ -1,0 +1,38 @@
+{
+  "lift_m": 0.42,
+  "pitch_rad": 0.645699,
+  "raw_frame": "base_link -> arm_{l,r}_end_link",
+  "source": "agibot-world/GenieSimAssets@34e5a838eaf4a1fa69d947c395bc8f44bc0cda56/robot/G1_120s",
+  "pairing": "same sample index; no fit",
+  "tcp_conversion": "inferred local +0.5 mm Z, -90 deg yaw",
+  "left": {
+    "samples": 6737,
+    "rmse_mm": 2.167163611611828,
+    "tcp_z_plus_0_5mm_yaw_minus90_rmse_mm_deg": [
+      2.099422551265373,
+      0.00019341659277216883
+    ],
+    "diagnostic_tcp_symmetric_213mm_shoulder_rmse_mm": 0.0018736787898457243,
+    "rmse_deg": 90.00018599264376,
+    "bias_mm": [
+      -0.4933817570231963,
+      -2.1083636177203995,
+      0.08930353789996648
+    ]
+  },
+  "right": {
+    "samples": 6737,
+    "rmse_mm": 0.5025081922086087,
+    "tcp_z_plus_0_5mm_yaw_minus90_rmse_mm_deg": [
+      0.004729823865387627,
+      0.0001041220320506307
+    ],
+    "diagnostic_tcp_symmetric_213mm_shoulder_rmse_mm": 0.004729823865387627,
+    "rmse_deg": 90.00008682696442,
+    "bias_mm": [
+      -0.4631784323346341,
+      -0.11145107297250768,
+      0.1466881413709428
+    ]
+  }
+}

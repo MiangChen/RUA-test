@@ -1,0 +1,122 @@
+{
+  "samples": 6737,
+  "mac_reference_only": {
+    "sync_span_ms": {
+      "n": 1020,
+      "mean": 11.68191,
+      "median": 10.50291,
+      "p95": 22.65624,
+      "max": 37.07468
+    },
+    "triplets_over_33_33_ms": 2,
+    "head_hole_px": {
+      "n": 4,
+      "mean": 0.90352,
+      "median": 0.84617,
+      "p95": 1.47561,
+      "max": 1.57323
+    },
+    "head_shell_vertical_px": {
+      "n": 64,
+      "mean": 0.70153,
+      "median": 0.73456,
+      "p95": 1.60636,
+      "max": 2.05256
+    },
+    "right_shell_horizontal_px": {
+      "n": 72,
+      "mean": 0.83333,
+      "median": 1.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "right_strip_horizontal_px": {
+      "n": 50,
+      "mean": 4.56,
+      "median": 4.5,
+      "p95": 6.55,
+      "max": 7.0
+    },
+    "right_wide_horizontal_px": {
+      "n": 728,
+      "mean": 1.12225,
+      "median": 1.0,
+      "p95": 3.0,
+      "max": 5.0
+    },
+    "left_shell_horizontal_px": {
+      "n": 54,
+      "mean": 0.94444,
+      "median": 1.0,
+      "p95": 3.0,
+      "max": 3.0
+    },
+    "left_wide_horizontal_px": {
+      "n": 1056,
+      "mean": 1.06155,
+      "median": 1.0,
+      "p95": 3.0,
+      "max": 5.0
+    }
+  },
+  "right_mapping_max_rad": 1.6653345369377348e-16,
+  "right_tcp": {
+    "rmse_mm": 0.004729826753202514,
+    "rmse_deg": 0.00010412213003993075
+  },
+  "right_palm": {
+    "rmse_mm": 0.004729826753204068,
+    "rmse_deg": 0.00010412246853691444
+  },
+  "left_mapping_max_rad": 0.0,
+  "left_tcp": {
+    "rmse_mm": 2.099422553702888,
+    "rmse_deg": 0.0001934165714754959
+  },
+  "left_palm": {
+    "rmse_mm": 2.0994225537028868,
+    "rmse_deg": 0.00019341634531118212
+  },
+  "head": {
+    "image": "head_color_0613_1797582622032402432.png",
+    "sample": 4033,
+    "vs_mac_camera": {
+      "rmse_mm": 0.0005490705509196023,
+      "rmse_deg": 4.3093982945482836e-05
+    },
+    "shell_px": {
+      "n": 64,
+      "mean": 0.7015311056844795,
+      "p95": 1.6063643350436319,
+      "max": 2.0525606469002753
+    }
+  },
+  "right": {
+    "image": "hand_right_color_0612_1797582622006048512.png",
+    "sample": 4037,
+    "vs_mac_camera": {
+      "rmse_mm": 0.004467211701374925,
+      "rmse_deg": 0.00012558071150160286
+    },
+    "shell_px": {
+      "n": 72,
+      "mean": 0.8333333333333334,
+      "p95": 2.0,
+      "max": 2.0
+    }
+  },
+  "left": {
+    "image": "hand_left_color_0000_1797582601607316992.png",
+    "sample": 1,
+    "vs_mac_camera": {
+      "rmse_mm": 2.0981255041965245,
+      "rmse_deg": 9.126431316941534e-05
+    },
+    "shell_px": {
+      "n": 54,
+      "mean": 1.0,
+      "p95": 3.0,
+      "max": 3.0
+    }
+  }
+}
