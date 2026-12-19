@@ -92,10 +92,12 @@ def finish(name):
 class OffscreenScene:
     def __init__(self, scene, width, height, layout):
         self.scene = scene
+        self.layout = layout
         self.calibration = None
         self.size = width, height
-        if layout == '3cam':
+        if layout in ('3cam', '2x2'):
             self.calibration = json.loads(Path(scene.cfg.robot.spawn.asset_path).with_name('cameras.json').read_text())
+        if layout == '3cam':
             width, height = 2128, 960
         self.context = gl.create_standalone_context(backend='egl')
         self.context.enable(gl.DEPTH_TEST)
@@ -130,21 +132,27 @@ class OffscreenScene:
         self.cameras = [(tuple(view.position), np.asarray(view.ComputeViewMatrix() * view.ComputeProjectionMatrix(), dtype='f4'))
                         for view in frustums]
 
+    def calibrated_view(self, models, key, viewport):
+        camera = self.calibration[key]
+        width, height = camera['resolution']
+        intrinsic = np.asarray(camera['K'])
+        pose = models[camera['parent']].T
+        view = np.eye(4)
+        view[:3, :3] = camera['R_parent_to_opencv']
+        view[:3, 3] = camera['t_parent_to_opencv_m']
+        view = view @ np.linalg.inv(pose)
+        near, far = .003, 10.
+        vw, vh = viewport[2], viewport[3]
+        eff_w = height * vw / vh
+        projection = np.array([[2*intrinsic[0, 0]/eff_w, 0, 2*intrinsic[0, 2]/width-1, 0],
+                               [0, -2*intrinsic[1, 1]/height, 1-2*intrinsic[1, 2]/height, 0],
+                               [0, 0, (far+near)/(far-near), -2*far*near/(far-near)], [0, 0, 1, 0]])
+        return tuple(np.linalg.inv(view)[:3, 3]), (projection @ view).T.copy().astype('f4'), viewport
+
     def calibrated_views(self, models):
         for key, offset in [('head', (0, 80)), ('right', (1280, 480)), ('left', (1280, 0))]:
-            camera = self.calibration[key]
-            width, height = camera['resolution']
-            intrinsic = np.asarray(camera['K'])
-            pose = models[camera['parent']].T
-            view = np.eye(4)
-            view[:3, :3] = camera['R_parent_to_opencv']
-            view[:3, 3] = camera['t_parent_to_opencv_m']
-            view = view @ np.linalg.inv(pose)
-            near, far = .003, 10.
-            projection = np.array([[2*intrinsic[0, 0]/width, 0, 2*intrinsic[0, 2]/width-1, 0],
-                                   [0, -2*intrinsic[1, 1]/height, 1-2*intrinsic[1, 2]/height, 0],
-                                   [0, 0, (far+near)/(far-near), -2*far*near/(far-near)], [0, 0, 1, 0]])
-            yield tuple(np.linalg.inv(view)[:3, 3]), (projection @ view).T.copy().astype('f4'), (*offset, width, height)
+            width, height = self.calibration[key]['resolution']
+            yield self.calibrated_view(models, key, (*offset, width, height))
 
     def render(self):
         robot = self.scene['robot']
@@ -165,8 +173,18 @@ class OffscreenScene:
         self.frame.clear(.12, .17, .23)
         self.depth.use()
         width, height = self.frame.size
-        views = self.calibrated_views(models) if self.calibration else (
-            (eye, camera, (index * (width // 2), 0, width // 2, height)) for index, (eye, camera) in enumerate(self.cameras))
+        if self.layout == '3cam':
+            views = self.calibrated_views(models)
+        elif self.layout == '2x2':
+            qw, qh = width // 2, height // 2
+            views = [
+                (*self.cameras[0], (0, qh, qw, qh)),
+                (*self.cameras[1], (qw, qh, qw, qh)),
+                self.calibrated_view(models, 'head', (0, 0, qw, qh)),
+                self.calibrated_view(models, 'right', (qw, 0, qw, qh)),
+            ]
+        else:
+            views = ((eye, camera, (index * (width // 2), 0, width // 2, height)) for index, (eye, camera) in enumerate(self.cameras))
         for eye, camera, viewport in views:
             self.context.viewport = viewport
             self.program['eye'].value = eye
@@ -178,7 +196,7 @@ class OffscreenScene:
                 full.render()
         self.context.copy_framebuffer(self.output, self.frame)
         image = Image.frombytes('RGB', self.frame.size, self.output.read(), 'raw', 'RGB', 0, -1)
-        if self.calibration:
+        if self.layout == '3cam':
             from PIL import ImageOps
             return ImageOps.pad(image, self.size, color='#101e2c')
         return image

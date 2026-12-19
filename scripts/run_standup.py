@@ -22,7 +22,7 @@ def main() -> None:
     parser.add_argument('--open-loop', action='store_true')
     parser.add_argument('--trace-dir', type=Path)
     parser.add_argument('--arm', choices=('g1_ryh5',), default='g1_ryh5')
-    parser.add_argument('--video-layout', choices=('dual', '3cam'), default='dual')
+    parser.add_argument('--video-layout', choices=('dual', '3cam', '2x2'), default='dual')
     parser.add_argument('--audit-dir', type=Path, help='Save joint and link poses for offline mesh checks')
     parser.add_argument("--num-episodes", type=int, default=1)
     parser.add_argument("--seed", type=int, default=7)
@@ -38,8 +38,8 @@ def main() -> None:
     parser.add_argument("--duration", type=float, default=9.0)
     AppLauncher.add_app_launcher_args(parser)
     args = parser.parse_args()
-    if args.video_layout == '3cam' and args.video_backend != 'egl':
-        parser.error('3cam requires --video-backend egl')
+    if args.video_layout in ('3cam', '2x2') and args.video_backend != 'egl':
+        parser.error(f'{args.video_layout} requires --video-backend egl')
     args.randomize |= args.domain_rand
     if args.num_episodes < 1 or args.duration <= 0:
         parser.error('Episode count and duration must be positive')

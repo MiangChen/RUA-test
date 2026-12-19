@@ -23,7 +23,7 @@
    - **控制策略**：先用 3 个手指拿起螺丝，抬高后，松掉第三根手指，控制另外 2 个手指的力度，让螺丝能够在重力作用下自然下垂又不掉落，然后将螺丝放到桌面上。
    - **视频**：[demo_g1_ryh5_inhand_random_rule_method.mp4](results/demo_g1_ryh5_inhand_random_rule_method.mp4)
 
-   [![demo_g1_ryh5_inhand_random_rule_method](results/keyframes_g1_ryh5_inhand/03_release_1finger_pivot.png)](results/demo_g1_ryh5_inhand_random_rule_method.mp4)
+   [![demo_g1_ryh5_inhand_random_rule_method](results/keyframes_g1_ryh5_inhand/preview_2x2_pivot.png)](results/demo_g1_ryh5_inhand_random_rule_method.mp4)
 
 2. **模型训练方案（可以 sim2real）**
    - 待补充

@@ -16,7 +16,9 @@ class Recorder:
         self.layout = layout
         self.fps = fps
         self.scale = min(width / 1920, height / 1080)
-        self.fonts = [ImageFont.truetype('DejaVuSans-Bold.ttf', round(size * self.scale)) for size in (32, 24)]
+        self.fonts = [ImageFont.truetype('DejaVuSans-Bold.ttf', round(size * self.scale)) for size in (32, 24, 20)]
+        self.hud_unit = self.scale * (.76 if layout == '2x2' else 1.)
+        self.hud_fonts = [ImageFont.truetype('DejaVuSans-Bold.ttf', round(size * self.hud_unit)) for size in (32, 24)]
         light = sim_utils.DistantLightCfg(intensity=2200, angle=4)
         light.func('/World/Key', light, orientation=(.866, .5, 0., 0.))
         stage = omni.usd.get_context().get_stage()
@@ -32,11 +34,13 @@ class Recorder:
             stage.GetPrimAtPath(visuals).SetInstanceable(False)
             sim_utils.bind_visual_material(visuals, '/World/Brass')
         self.views = []
+        v_aperture = 40. * height / width
+        h_aperture = v_aperture * width / height if layout == '2x2' else 20.
         for name in ('Overview', 'Detail'):
             camera = UsdGeom.Camera.Define(stage, '/World/' + name)
             camera.CreateClippingRangeAttr((.01, 100.))
-            camera.CreateHorizontalApertureAttr(20.)
-            camera.CreateVerticalApertureAttr(40. * height / width)
+            camera.CreateHorizontalApertureAttr(h_aperture)
+            camera.CreateVerticalApertureAttr(v_aperture)
             camera.CreateFocalLengthAttr(29. if name == 'Overview' else 40.)
             transform = camera.AddTransformOp()
             product = rgb = None
@@ -74,21 +78,35 @@ class Recorder:
             image = Image.fromarray(pixels)
         draw = ImageDraw.Draw(image, 'RGBA')
         unit = self.scale
-        if self.layout == 'dual':
+        if self.layout in ('dual', '2x2'):
             draw.line((image.width // 2, 0, image.width // 2, image.height), fill='#101e2c', width=max(1, round(4*unit)))
-        draw.rounded_rectangle(tuple(value * unit for value in (30, 30, 495, 215)), 14 * unit, (10, 23, 40, 225))
-        draw.text((52*unit, 44*unit), task.stage.name, font=self.fonts[0], fill='white')
+        if self.layout == '2x2':
+            draw.line((0, image.height // 2, image.width, image.height // 2), fill='#101e2c', width=max(1, round(4*unit)))
+            hw, hh = image.width // 2, image.height // 2
+            for text, x, y in (
+                ('Overview', hw - 18*unit, 16*unit),
+                ('Detail', image.width - 18*unit, 16*unit),
+                ('Head Camera', hw - 18*unit, hh + 16*unit),
+                ('Right Wrist Camera', image.width - 18*unit, hh + 16*unit),
+            ):
+                bbox = draw.textbbox((x, y), text, anchor='ra', font=self.fonts[2])
+                pad = 8 * unit
+                draw.rounded_rectangle((bbox[0]-pad, bbox[1]-pad/2, bbox[2]+pad, bbox[3]+pad/2), 8*unit, (10, 23, 40, 200))
+                draw.text((x, y), text, anchor='ra', font=self.fonts[2], fill='#e8f4ff')
+        hud_unit, hud_fonts = self.hud_unit, self.hud_fonts
+        draw.rounded_rectangle(tuple(value * hud_unit for value in (24, 24, 495, 215)), 14 * hud_unit, (10, 23, 40, 225))
+        draw.text((46*hud_unit, 38*hud_unit), task.stage.name, font=hud_fonts[0], fill='white')
         metrics = task.metrics
         lift = bolt_clearance(task.bolt.data.root_state_w[0], task.table_top_z) * 1000
         label = f'tilt_deg  {metrics.upright_tilt_deg:5.1f}     lift_mm  {max(0., lift):5.1f}'
-        draw.text((52*unit, 97*unit), label, font=self.fonts[1], fill='#9ddfff')
-        draw.text((52*unit, 133*unit), f'wrist_rot  {task.wrist_rot:.2f}°', font=self.fonts[1], fill='#9ddfff')
+        draw.text((46*hud_unit, 91*hud_unit), label, font=hud_fonts[1], fill='#9ddfff')
+        draw.text((46*hud_unit, 127*hud_unit), f'wrist_rot  {task.wrist_rot:.2f}°', font=hud_fonts[1], fill='#9ddfff')
         forces = '  '.join(f'{name}:{force:.1f}' for name, force in zip('TIM', task.forces))
-        draw.text((52*unit, 169*unit), 'F(N)  ' + forces, font=self.fonts[1], fill='#ffdb84')
+        draw.text((46*hud_unit, 163*hud_unit), 'F(N)  ' + forces, font=hud_fonts[1], fill='#ffdb84')
         if final:
             passed = metrics.success
-            draw.text((470*unit, 44*unit), 'PASS' if passed else 'FAIL', anchor='ra',
-                      font=self.fonts[0], fill='#65ffc1' if passed else '#ff8070')
+            draw.text((470*hud_unit, 38*hud_unit), 'PASS' if passed else 'FAIL', anchor='ra',
+                      font=hud_fonts[0], fill='#65ffc1' if passed else '#ff8070')
         data = image.tobytes()
         for _ in range(self.fps if final else 1):
             self.encoder.stdin.write(data)
