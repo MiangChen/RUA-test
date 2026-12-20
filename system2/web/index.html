@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>G1 + RY-H5 · System 2 Console</title>
+<style>
+  :root {
+    --bg: #0b1017;
+    --panel: #131b26;
+    --panel-2: #1a2433;
+    --border: #263447;
+    --text: #e8f0fb;
+    --muted: #8ea4be;
+    --cyan: #22d3ee;
+    --green: #10b981;
+    --amber: #f59e0b;
+    --red: #ef4444;
+    --blue: #3b82f6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
+  .dot.busy { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+  .dot.err { background: var(--red); box-shadow: 0 0 8px var(--red); }
+  .toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .perm-group {
+    display: inline-flex;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2px;
+  }
+  .perm-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .perm-btn.active-review { background: rgba(245, 158, 11, 0.22); color: #fcd34d; }
+  .perm-btn.active-full { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
+  button, select, input, textarea {
+    font-family: inherit;
+    color: var(--text);
+  }
+  .btn {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .btn:hover { border-color: var(--cyan); }
+  .btn-primary { background: var(--blue); border-color: var(--blue); }
+  .btn-primary:hover { filter: brightness(1.1); }
+  .btn-green { background: var(--green); border-color: var(--green); color: #052e16; }
+  .btn-stop { background: var(--red); border-color: var(--red); color: #fff; font-weight: 800; letter-spacing: 0.5px; }
+  .btn-stop:hover { filter: brightness(1.12); }
+
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.65fr 1fr;
+    gap: 12px;
+    padding: 12px;
+    min-height: 0;
+  }
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--muted);
+  }
+
+  /* Camera Views */
+  .cam-wrap { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+  .cam-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-rows: 1.15fr 1fr;
+    gap: 8px;
+  }
+  .cam-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-height: 0; }
+  .cam-box {
+    position: relative;
+    background: #070b10;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: crosshair;
+  }
+  .cam-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    user-select: none;
+    pointer-events: none;
+  }
+  .cam-label {
+    position: absolute;
+    top: 6px;
+    left: 8px;
+    background: rgba(11, 16, 23, 0.78);
+    border: 1px solid rgba(34, 211, 238, 0.4);
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 5px;
+    pointer-events: none;
+  }
+  .cam-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .stitched-box {
+    flex: 1;
+    min-height: 0;
+    background: #070b10;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+  .stitched-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+  /* Tactile Telemetry */
+  .telemetry-bar {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+  }
+  .finger-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 6px 8px;
+  }
+  .finger-head { display: flex; justify-content: space-between; font-size: 11px; margin-bottom: 5px; }
+  .taxel-row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; }
+  .taxel { height: 10px; border-radius: 2px; background: #1e293b; transition: background 0.1s; }
+
+  /* Right Column */
+  .chat-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-right: 2px;
+  }
+  .select-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  select, textarea, input[type="text"] {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+  textarea { resize: vertical; min-height: 62px; }
+  .preset-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .chip:hover { color: var(--text); border-color: var(--cyan); }
+  .review-box {
+    background: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.55);
+    border-radius: 8px;
+    padding: 10px;
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .review-box.show { display: flex; }
+  .review-actions { display: flex; gap: 8px; }
+  .json-pre {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    color: #93c5fd;
+    max-height: 170px;
+    overflow: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+  }
+  .manual-bar {
+    display: none;
+    background: rgba(34, 211, 238, 0.08);
+    border: 1px solid rgba(34, 211, 238, 0.45);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+    gap: 6px;
+    flex-direction: column;
+  }
+  .manual-bar.show { display: flex; }
+  .status-line {
+    font-size: 12px;
+    color: var(--cyan);
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .badge {
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .badge-pass { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+  .badge-fail { background: rgba(239, 68, 68, 0.2); color: #fca5a5; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span id="statusDot" class="dot"></span>
+    <span>G1 + RY-H5 · System 2 Console</span>
+    <span id="stageText" class="status-line">Connecting...</span>
+  </div>
+  <div class="toolbar">
+    <div class="perm-group" title="Request Review: 大模型输出后需人工批准再执行；Full Access: 自动提交执行">
+      <button id="btnReview" class="perm-btn active-review" onclick="setPermission('request_review')">🔒 Request Review</button>
+      <button id="btnFull" class="perm-btn" onclick="setPermission('full_access')">⚡ Full Access</button>
+    </div>
+    <select id="selLength" style="width:82px">
+      <option value="60">60 mm</option>
+      <option value="75">75 mm</option>
+    </select>
+    <button class="btn" onclick="resetScene(false)">Reset</button>
+    <button class="btn" onclick="resetScene(true)">Randomize</button>
+    <button class="btn btn-stop" onclick="emergencyStop()">■ STOP</button>
+  </div>
+</header>
+
+<main>
+  <!-- Left Column: 3-Camera Feeds + Tactile Telemetry -->
+  <div class="col">
+    <div class="card cam-wrap">
+      <div class="card-title">
+        <span>3-Camera Live Perception (0~1000 Normalized)</span>
+        <div style="display:flex; gap:6px;">
+          <button id="btnViewSplit" class="btn" onclick="setViewMode('split')">Split 3-Cam</button>
+          <button id="btnViewStitched" class="btn" onclick="setViewMode('stitched')">VLM Stitched Grid</button>
+        </div>
+      </div>
+
+      <div id="splitGrid" class="cam-grid">
+        <div class="cam-box" data-cam="head_cam" onclick="onCameraClick(event, 'head_cam')">
+          <img id="img_head_cam" src="/api/camera/head_cam" alt="head_cam" />
+          <svg id="svg_head_cam" class="cam-overlay" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
+          <span class="cam-label">head_cam (Global)</span>
+        </div>
+        <div class="cam-bottom">
+          <div class="cam-box" data-cam="left_wrist_cam" onclick="onCameraClick(event, 'left_wrist_cam')">
+            <img id="img_left_wrist_cam" src="/api/camera/left_wrist_cam" alt="left_wrist_cam" />
+            <svg id="svg_left_wrist_cam" class="cam-overlay" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
+            <span class="cam-label">left_wrist_cam</span>
+          </div>
+          <div class="cam-box" data-cam="right_wrist_cam" onclick="onCameraClick(event, 'right_wrist_cam')">
+            <img id="img_right_wrist_cam" src="/api/camera/right_wrist_cam" alt="right_wrist_cam" />
+            <svg id="svg_right_wrist_cam" class="cam-overlay" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
+            <span class="cam-label">right_wrist_cam (Close-up)</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="stitchedBox" class="stitched-box">
+        <img id="img_stitched" src="/api/stitched?grid=1&overlay=1" alt="stitched" />
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>System 0 · 5×8 Normal Tactile (90 Hz, 0.01 N) &amp; Arm FK</span>
+        <span id="tcpText" class="status-line">TCP: —</span>
+      </div>
+      <div id="telemetryBar" class="telemetry-bar"></div>
+    </div>
+  </div>
+
+  <!-- Right Column: CCS Planner Chat + Review Gate + Execution Log -->
+  <div class="col">
+    <div class="card">
+      <div class="card-title">
+        <span>System 2 · CCS Model Backend</span>
+        <button class="btn" style="padding:3px 8px;font-size:11px;" onclick="loadProviders()">Reload CCS</button>
+      </div>
+      <div class="select-row">
+        <select id="selProvider" onchange="onProviderChange()"></select>
+        <select id="selModel"></select>
+      </div>
+      <div id="manualBar" class="manual-bar">
+        <div><strong>人工标点模式</strong>：在左侧相机图上依次点击 <span id="manualStep" style="color:var(--cyan);font-weight:700;">1. object_head (right_wrist)</span></div>
+        <div style="display:flex;gap:6px;">
+          <button class="btn" onclick="resetManualPoints()">清空重标</button>
+          <button class="btn btn-primary" id="btnSubmitManual" onclick="submitManualPlan()" disabled>提交标点计划</button>
+        </div>
+      </div>
+      <textarea id="txtPrompt" placeholder="输入自然语言任务指令，例如：把桌上的白色螺栓抓起，利用重力让螺帽下垂，竖直立在桌面中央空地上。">把桌上的白色螺栓抓起，利用重力让螺帽自然下垂，然后竖直立在桌面中央空地上。</textarea>
+      <div class="preset-row">
+        <span class="chip" onclick="setPrompt('把桌上的白色螺栓抓起，利用重力让螺帽自然下垂，然后竖直立在桌面中央空地上。')">竖立螺栓 (Stand Up)</span>
+        <span class="chip" onclick="setPrompt('把桌上的螺栓平抓起来，移动到桌面左侧空地放下。')">平抓搬运 (Pick &amp; Place)</span>
+      </div>
+      <button id="btnSend" class="btn btn-primary" onclick="sendChat()">发送给 System 2 规划</button>
+    </div>
+
+    <div class="card" style="flex:1; min-height:0;">
+      <div class="card-title">
+        <span>Decision Review &amp; Execution Telemetry</span>
+        <span id="permBadge" class="badge" style="background:rgba(245,158,11,0.2);color:#fcd34d;">REQUEST REVIEW</span>
+      </div>
+      <div class="chat-scroll">
+        <div id="reviewBox" class="review-box">
+          <div style="font-size:12px;font-weight:700;color:#fcd34d;">⏸ 等待人工批准执行（Request Review）</div>
+          <div id="reviewReason" style="font-size:12px;line-height:1.45;"></div>
+          <div id="reviewMeta" style="font-size:11px;color:var(--muted);"></div>
+          <div class="review-actions">
+            <button class="btn btn-green" style="flex:1" onclick="approvePlan()">✅ Approve &amp; Execute</button>
+            <button class="btn" onclick="rejectPlan()">✕ Reject</button>
+          </div>
+        </div>
+
+        <div id="resultCard" style="display:none;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:9px;font-size:12px;">
+          <div style="font-weight:700;margin-bottom:6px;display:flex;justify-content:space-between;">
+            <span>最新执行验收</span>
+            <span id="resultBadge" class="badge"></span>
+          </div>
+          <div id="resultSummary" style="color:var(--muted);line-height:1.5;"></div>
+        </div>
+
+        <div id="logDirBar" style="display:none;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);border-radius:7px;padding:6px 9px;font-size:11px;color:#a7f3d0;font-family:ui-monospace,Menlo,monospace;word-break:break-all;"></div>
+
+        <div id="planJsonBox" style="display:none;">
+          <div style="font-size:11px;color:var(--muted);margin-bottom:4px;">Structured Decision JSON &amp; 3D Resolution</div>
+          <pre id="planJson" class="json-pre"></pre>
+        </div>
+
+        <div id="errBox" style="display:none;background:rgba(239,68,68,0.14);border:1px solid var(--red);border-radius:7px;padding:8px;font-size:12px;color:#fecaca;"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+const FINGER_NAMES = ["Thumb", "Index", "Middle", "Ring", "Little"];
+const MANUAL_ORDER = ["object_head", "grasp_point", "object_tip", "place_target"];
+let providers = [];
+let viewMode = "split";
+let currentState = null;
+let manualPoints = {};
+
+function initTelemetryDOM() {
+  const bar = document.getElementById("telemetryBar");
+  bar.innerHTML = FINGER_NAMES.map((name, i) => `
+    <div class="finger-card">
+      <div class="finger-head"><span>${name}</span><span id="ftot_${i}" style="color:var(--cyan)">0.00 N</span></div>
+      <div class="taxel-row">${Array.from({length: 8}, (_, j) => `<div class="taxel" id="tx_${i}_${j}"></div>`).join("")}</div>
+    </div>
+  `).join("");
+}
+
+async function api(path, opts = {}) {
+  const res = await fetch(path, {
+    headers: { "Content-Type": "application/json" },
+    ...opts,
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+  return data;
+}
+
+async function loadProviders() {
+  const data = await api("/api/providers");
+  providers = data.providers || [];
+  const sel = document.getElementById("selProvider");
+  sel.innerHTML = "";
+  for (const p of providers) {
+    const opt = document.createElement("option");
+    opt.value = p.id;
+    opt.textContent = `${p.is_current ? "★ " : ""}[${p.app_type}] ${p.name} (${p.base_host || p.api_format})`;
+    sel.appendChild(opt);
+  }
+  const mOpt = document.createElement("option");
+  mOpt.value = "manual";
+  mOpt.textContent = "🖱 Manual Click (人工点图标注)";
+  sel.appendChild(mOpt);
+  onProviderChange();
+}
+
+function onProviderChange() {
+  const id = document.getElementById("selProvider").value;
+  const selModel = document.getElementById("selModel");
+  const manualBar = document.getElementById("manualBar");
+  const btnSend = document.getElementById("btnSend");
+  selModel.innerHTML = "";
+  if (id === "manual") {
+    const o = document.createElement("option");
+    o.value = "manual";
+    o.textContent = "Click on cameras";
+    selModel.appendChild(o);
+    manualBar.classList.add("show");
+    btnSend.style.display = "none";
+    setViewMode("split");
+    updateManualHint();
+    return;
+  }
+  manualBar.classList.remove("show");
+  btnSend.style.display = "";
+  const p = providers.find(x => x.id === id);
+  const models = (p && p.models && p.models.length) ? p.models : [p ? p.model : ""];
+  for (const m of models) {
+    const o = document.createElement("option");
+    o.value = m;
+    o.textContent = m;
+    if (p && m === p.model) o.selected = true;
+    selModel.appendChild(o);
+  }
+}
+
+function setPrompt(text) { document.getElementById("txtPrompt").value = text; }
+
+function setViewMode(mode) {
+  viewMode = mode;
+  document.getElementById("splitGrid").style.display = mode === "split" ? "grid" : "none";
+  document.getElementById("stitchedBox").style.display = mode === "stitched" ? "flex" : "none";
+  refreshImages();
+}
+
+async function setPermission(mode) {
+  const res = await api("/api/permission", { method: "POST", body: JSON.stringify({ mode }) });
+  renderState(res.state);
+}
+
+async function resetScene(randomize) {
+  const length_mm = Number(document.getElementById("selLength").value);
+  const res = await api("/api/reset", { method: "POST", body: JSON.stringify({ length_mm, randomize }) });
+  resetManualPoints();
+  renderState(res.state);
+  refreshImages();
+}
+
+async function emergencyStop() {
+  const res = await api("/api/stop", { method: "POST", body: "{}" });
+  renderState(res.state);
+}
+
+async function sendChat() {
+  const prompt = document.getElementById("txtPrompt").value.trim();
+  const provider_id = document.getElementById("selProvider").value;
+  const model = document.getElementById("selModel").value;
+  if (!prompt || provider_id === "manual") return;
+  const btn = document.getElementById("btnSend");
+  btn.disabled = true;
+  btn.textContent = "规划中（等待 CCS 模型返回）...";
+  showError(null);
+  try {
+    const res = await api("/api/chat", {
+      method: "POST",
+      body: JSON.stringify({ prompt, provider_id, model }),
+    });
+    renderState(res.state);
+    refreshImages();
+  } catch (e) {
+    showError(e.message);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "发送给 System 2 规划";
+  }
+}
+
+function resetManualPoints() {
+  manualPoints = {};
+  updateManualHint();
+  drawOverlays();
+}
+
+function updateManualHint() {
+  const nextIdx = MANUAL_ORDER.findIndex(k => !manualPoints[k]);
+  const el = document.getElementById("manualStep");
+  const btn = document.getElementById("btnSubmitManual");
+  if (nextIdx === -1) {
+    el.textContent = "4 点已标完，点击「提交标点计划」";
+    btn.disabled = false;
+  } else {
+    const k = MANUAL_ORDER[nextIdx];
+    const hint = k === "place_target" ? "(推荐点 head_cam)" : "(推荐点 right_wrist_cam)";
+    el.textContent = `${nextIdx + 1}. ${k} ${hint}`;
+    btn.disabled = true;
+  }
+}
+
+function onCameraClick(ev, cam) {
+  if (document.getElementById("selProvider").value !== "manual") return;
+  const img = document.getElementById(`img_${cam}`);
+  const rect = img.getBoundingClientRect();
+  // Account for object-fit: contain letterboxing
+  const natRatio = img.naturalWidth / (img.naturalHeight || 1);
+  const boxRatio = rect.width / (rect.height || 1);
+  let rw = rect.width, rh = rect.height, ox = rect.left, oy = rect.top;
+  if (natRatio > boxRatio) {
+    rh = rect.width / natRatio;
+    oy = rect.top + (rect.height - rh) / 2;
+  } else {
+    rw = rect.height * natRatio;
+    ox = rect.left + (rect.width - rw) / 2;
+  }
+  const nx = Math.max(0, Math.min(1000, ((ev.clientX - ox) / rw) * 1000));
+  const ny = Math.max(0, Math.min(1000, ((ev.clientY - oy) / rh) * 1000));
+  const nextKey = MANUAL_ORDER.find(k => !manualPoints[k]);
+  if (!nextKey) return;
+  manualPoints[nextKey] = { cam, xy: [Math.round(nx * 10) / 10, Math.round(ny * 10) / 10] };
+  updateManualHint();
+  drawOverlays();
+}
+
+async function submitManualPlan() {
+  showError(null);
+  const plan = {
+    reasoning: "由操作员在前端相机画面手动标定 4 个 2D 关键点，经 Mask Snap + pixel_to_3d 转 3D 后调用 GeneralSystem0。",
+    arm: "right",
+    action_mode: "stand_upright",
+    keypoints: manualPoints,
+    mask_snap: true,
+    params: {
+      lift_height_m: 0.165,
+      release_finger: "middle",
+      pivot_hold_s: 1.5,
+      grasp_forces_N: [5.5, 4.2, 2.6],
+      pivot_forces_N: [1.15, 1.15, 2.0],
+    },
+  };
+  try {
+    const res = await api("/api/manual_plan", {
+      method: "POST",
+      body: JSON.stringify({ prompt: document.getElementById("txtPrompt").value, plan }),
+    });
+    renderState(res.state);
+    refreshImages();
+  } catch (e) {
+    showError(e.message);
+  }
+}
+
+async function approvePlan() {
+  showError(null);
+  const pid = currentState?.pending_plan?.plan_id;
+  try {
+    const st = await api("/api/approve", { method: "POST", body: JSON.stringify({ plan_id: pid }) });
+    renderState(st.state);
+  } catch (e) { showError(e.message); }
+}
+
+async function rejectPlan() {
+  const st = await api("/api/reject", { method: "POST", body: "{}" });
+  renderState(st.state);
+  refreshImages();
+}
+
+function showError(msg) {
+  const box = document.getElementById("errBox");
+  if (!msg) { box.style.display = "none"; return; }
+  box.style.display = "block";
+  box.textContent = msg;
+}
+
+function drawOverlays() {
+  const cams = ["head_cam", "left_wrist_cam", "right_wrist_cam"];
+  const pending = currentState?.pending_plan;
+  const kps = document.getElementById("selProvider").value === "manual" && Object.keys(manualPoints).length
+    ? manualPoints
+    : (pending?.plan?.keypoints || {});
+  const snapped = pending?.resolved_3d?.snap_info?.snapped ? pending.resolved_3d.snapped_grasp_2d : null;
+  const colors = { object_head: "#facc15", grasp_point: "#f87171", object_tip: "#facc15", place_target: "#34d399" };
+
+  for (const cam of cams) {
+    const svg = document.getElementById(`svg_${cam}`);
+    let html = "";
+    // Light 200-step grid
+    for (let v = 200; v < 1000; v += 200) {
+      html += `<line x1="${v}" y1="0" x2="${v}" y2="1000" stroke="rgba(34,211,238,0.18)" stroke-width="1.5" stroke-dasharray="8 8"/>`;
+      html += `<line x1="0" y1="${v}" x2="1000" y2="${v}" stroke="rgba(34,211,238,0.18)" stroke-width="1.5" stroke-dasharray="8 8"/>`;
+    }
+    if (kps.object_head && kps.object_tip && kps.object_head.cam === cam && kps.object_tip.cam === cam) {
+      html += `<line x1="${kps.object_head.xy[0]}" y1="${kps.object_head.xy[1]}" x2="${kps.object_tip.xy[0]}" y2="${kps.object_tip.xy[1]}" stroke="#22d3ee" stroke-width="4" opacity="0.85"/>`;
+    }
+    for (const [name, it] of Object.entries(kps)) {
+      if (it.cam !== cam) continue;
+      const c = colors[name] || "#fff";
+      html += `<circle cx="${it.xy[0]}" cy="${it.xy[1]}" r="13" fill="none" stroke="${c}" stroke-width="4"/>`;
+      html += `<circle cx="${it.xy[0]}" cy="${it.xy[1]}" r="4" fill="${c}"/>`;
+      html += `<text x="${it.xy[0] + 18}" y="${it.xy[1] + 5}" fill="${c}" font-size="28" font-weight="700" stroke="#000" stroke-width="3" paint-order="stroke">${name}</text>`;
+    }
+    if (snapped && snapped.cam === cam) {
+      html += `<circle cx="${snapped.xy[0]}" cy="${snapped.xy[1]}" r="8" fill="#10b981" stroke="#fff" stroke-width="2"/>`;
+    }
+    svg.innerHTML = html;
+  }
+}
+
+function renderState(st) {
+  if (!st) return;
+  currentState = st;
+  document.getElementById("stageText").textContent = `[${st.status.toUpperCase()}] ${st.stage_label}`;
+  const dot = document.getElementById("statusDot");
+  dot.className = "dot" + (st.status === "executing" || st.status === "planning" ? " busy" : (st.status === "error" || st.status === "stopped" ? " err" : ""));
+
+  const isFull = st.permission_mode === "full_access";
+  document.getElementById("btnReview").className = "perm-btn" + (!isFull ? " active-review" : "");
+  document.getElementById("btnFull").className = "perm-btn" + (isFull ? " active-full" : "");
+  const pb = document.getElementById("permBadge");
+  pb.textContent = isFull ? "⚡ FULL ACCESS (AUTO)" : "🔒 REQUEST REVIEW";
+  pb.style.background = isFull ? "rgba(16,185,129,0.2)" : "rgba(245,158,11,0.2)";
+  pb.style.color = isFull ? "#6ee7b7" : "#fcd34d";
+
+  // Telemetry
+  const tel = st.telemetry;
+  document.getElementById("tcpText").textContent =
+    `TCP: (${tel.tcp_xyz_mm.join(", ")}) mm | t=${tel.sim_time_s}s | seq=${tel.sequence}`;
+  for (let i = 0; i < 5; i++) {
+    document.getElementById(`ftot_${i}`).textContent = `${tel.finger_totals_N[i].toFixed(2)} N`;
+    for (let j = 0; j < 8; j++) {
+      const f = tel.taxels_5x8[i][j];
+      const el = document.getElementById(`tx_${i}_${j}`);
+      if (f <= 0) el.style.background = "#1e293b";
+      else {
+        const a = Math.min(1, 0.25 + f / 4.0);
+        el.style.background = `rgba(34, 211, 238, ${a.toFixed(2)})`;
+      }
+    }
+  }
+
+  // Review box
+  const rb = document.getElementById("reviewBox");
+  if (st.status === "awaiting_review" && st.pending_plan) {
+    rb.classList.add("show");
+    document.getElementById("reviewReason").textContent = st.pending_plan.plan.reasoning || "无说明";
+    const meta = st.pending_plan.meta || {};
+    const snap = st.pending_plan.resolved_3d?.snap_info || {};
+    document.getElementById("reviewMeta").textContent =
+      `Provider: ${meta.provider_name} (${meta.model}) | 耗时 ${meta.elapsed_s}s | Mask Snap: ${snap.snapped ? snap.snap_error_px + " px" : "off"}`;
+  } else {
+    rb.classList.remove("show");
+  }
+
+  // Auto-saved log path
+  const ldb = document.getElementById("logDirBar");
+  if (st.last_log_dir) {
+    ldb.style.display = "block";
+    ldb.textContent = `💾 自动保存目录: ${st.last_log_dir}`;
+  } else {
+    ldb.style.display = "none";
+  }
+
+  // Plan JSON
+  const pjb = document.getElementById("planJsonBox");
+  if (st.pending_plan) {
+    pjb.style.display = "block";
+    document.getElementById("planJson").textContent = JSON.stringify(
+      { plan: st.pending_plan.plan, resolved_3d: st.pending_plan.resolved_3d },
+      null,
+      2
+    );
+  } else {
+    pjb.style.display = "none";
+  }
+
+  // Result card
+  const rc = document.getElementById("resultCard");
+  if (st.last_execution_result) {
+    rc.style.display = "block";
+    const r = st.last_execution_result;
+    const ok = r.checks.lift && r.checks.pivot && r.checks.stand;
+    const rb2 = document.getElementById("resultBadge");
+    rb2.textContent = ok ? "ALL PASS" : "PARTIAL / FAIL";
+    rb2.className = "badge " + (ok ? "badge-pass" : "badge-fail");
+    document.getElementById("resultSummary").innerHTML =
+      `lift=${r.checks.lift} (${r.lift_clearance_mm.toFixed(1)} mm) · pivot=${r.checks.pivot} (${r.pivot_deg.toFixed(2)}°) · stand=${r.checks.stand} (final=${r.final_deg.toFixed(3)}°, xy=${r.xy_error_mm.toFixed(1)} mm)`;
+  } else {
+    rc.style.display = "none";
+  }
+
+  if (st.last_error) showError(st.last_error);
+  drawOverlays();
+}
+
+function refreshImages() {
+  const ts = Date.now();
+  if (viewMode === "split") {
+    document.getElementById("img_head_cam").src = `/api/camera/head_cam?t=${ts}`;
+    document.getElementById("img_left_wrist_cam").src = `/api/camera/left_wrist_cam?t=${ts}`;
+    document.getElementById("img_right_wrist_cam").src = `/api/camera/right_wrist_cam?t=${ts}`;
+  } else {
+    document.getElementById("img_stitched").src = `/api/stitched?grid=1&overlay=1&t=${ts}`;
+  }
+}
+
+async function pollLoop() {
+  try {
+    const st = await api("/api/state");
+    const wasExec = currentState && currentState.status === "executing";
+    renderState(st);
+    if (st.status === "executing" || wasExec) refreshImages();
+  } catch (_) {}
+  setTimeout(pollLoop, 350);
+}
+
+initTelemetryDOM();
+loadProviders();
+pollLoop();
+</script>
+</body>
+</html>

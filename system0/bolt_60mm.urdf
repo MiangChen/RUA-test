@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="sharpa_standup_bolt">
+  <link name="bolt">
+    <inertial>
+      <origin xyz="0 0 0.03" />
+      <mass value="0.064" />
+      <inertia ixx="2.2444e-05" ixy="0" ixz="0" iyy="2.2444e-05" iyz="0" izz="3.488e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.037" />
+      <geometry>
+        <cylinder radius="0.008" length="0.046" />
+      </geometry>
+      <material name="shaft">
+        <color rgba="0.55 0.58 0.62 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../sharpa_bolt/assets/standup_bolt.obj" />
+      </geometry>
+      <material name="head">
+        <color rgba="0.32 0.35 0.40 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.037" />
+      <geometry>
+        <cylinder radius="0.008" length="0.046" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../sharpa_bolt/assets/standup_bolt.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

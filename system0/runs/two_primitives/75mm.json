@@ -1,0 +1,31 @@
+{
+  "length_mm": 75,
+  "mass_g": 80.0,
+  "com_mm": 37.5,
+  "dt": 0.002,
+  "version": "4.2.0",
+  "controller_sha256": "aeb9f5ae80daeb37680334125f20725fdc2f7c4974ff36d608405c1e3ce533dd",
+  "lift_clearance_mm": 147.77774119412467,
+  "lift_tilt_deg": 95.63146453887941,
+  "pivot_deg": 9.9832330930971,
+  "pivot_tail_peak_rad_s": 0.08903738355491041,
+  "pivot_zero_force_steps": 0,
+  "force_ratio_peak": 3.6766711893613717,
+  "landing_stop": true,
+  "contact_s": null,
+  "contact_deg": null,
+  "release_s": 13.268,
+  "release_deg": 6.697727237132775,
+  "last_separation_s": 13.276,
+  "last_separation_deg": 6.670885172195325,
+  "hold_s": 1.5,
+  "head_only_steps": 750,
+  "hold_peak_deg": 0.004326775578885893,
+  "final_deg": 0.0007161629227344843,
+  "xy_error_mm": 4.268262532434358,
+  "checks": {
+    "lift": true,
+    "pivot": true,
+    "stand": true
+  }
+}

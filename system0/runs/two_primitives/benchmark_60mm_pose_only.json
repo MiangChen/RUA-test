@@ -1,0 +1,318 @@
+{
+  "tag": "60mm_pose_only",
+  "length_mm": 60,
+  "episodes": 12,
+  "seed": 42,
+  "pose_range": {
+    "dx_mm": [
+      -30,
+      30
+    ],
+    "dy_mm": [
+      -30,
+      30
+    ],
+    "dyaw_deg": [
+      -30,
+      30
+    ]
+  },
+  "annotation_noise_mm": {
+    "x": [
+      -0.0,
+      0.0
+    ],
+    "y": [
+      -0.0,
+      0.0
+    ],
+    "z": [
+      -0.0,
+      0.0
+    ]
+  },
+  "pass_all": 8,
+  "pass_lift": 12,
+  "pass_pivot": 12,
+  "pass_stand": 8,
+  "mean_pivot_deg": 7.68,
+  "mean_xy_error_mm": 9.38,
+  "records": [
+    {
+      "episode": 0,
+      "dx_mm": 16.44,
+      "dy_mm": -3.67,
+      "dyaw_deg": 21.52,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": false,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": false
+      },
+      "lift_clearance_mm": 146.05,
+      "pivot_deg": 7.6,
+      "pivot_tail_peak_rad_s": 0.0406,
+      "final_deg": 96.2046,
+      "xy_error_mm": 17.14,
+      "landing_stop": true
+    },
+    {
+      "episode": 1,
+      "dx_mm": 11.84,
+      "dy_mm": -24.35,
+      "dyaw_deg": 28.54,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": false,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": false
+      },
+      "lift_clearance_mm": 146.44,
+      "pivot_deg": 7.46,
+      "pivot_tail_peak_rad_s": 0.0611,
+      "final_deg": 96.2046,
+      "xy_error_mm": 14.63,
+      "landing_stop": true
+    },
+    {
+      "episode": 2,
+      "dx_mm": 15.67,
+      "dy_mm": 17.16,
+      "dyaw_deg": -22.31,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.63,
+      "pivot_deg": 7.72,
+      "pivot_tail_peak_rad_s": 0.0286,
+      "final_deg": 0.0006,
+      "xy_error_mm": 6.34,
+      "landing_stop": true
+    },
+    {
+      "episode": 3,
+      "dx_mm": -2.98,
+      "dy_mm": -7.75,
+      "dyaw_deg": 25.61,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": false,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": false
+      },
+      "lift_clearance_mm": 146.46,
+      "pivot_deg": 7.5,
+      "pivot_tail_peak_rad_s": 0.0613,
+      "final_deg": 96.2046,
+      "xy_error_mm": 17.96,
+      "landing_stop": true
+    },
+    {
+      "episode": 4,
+      "dx_mm": 8.63,
+      "dy_mm": 19.37,
+      "dyaw_deg": -3.4,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.38,
+      "pivot_deg": 7.85,
+      "pivot_tail_peak_rad_s": 0.0266,
+      "final_deg": 0.0,
+      "xy_error_mm": 5.95,
+      "landing_stop": true
+    },
+    {
+      "episode": 5,
+      "dx_mm": -16.37,
+      "dy_mm": 3.28,
+      "dyaw_deg": -26.17,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.71,
+      "pivot_deg": 7.65,
+      "pivot_tail_peak_rad_s": 0.0988,
+      "final_deg": 0.0018,
+      "xy_error_mm": 6.26,
+      "landing_stop": true
+    },
+    {
+      "episode": 6,
+      "dx_mm": 19.66,
+      "dy_mm": 7.9,
+      "dyaw_deg": 15.49,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": false,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": false
+      },
+      "lift_clearance_mm": 145.78,
+      "pivot_deg": 7.68,
+      "pivot_tail_peak_rad_s": 0.0991,
+      "final_deg": 96.2046,
+      "xy_error_mm": 13.16,
+      "landing_stop": true
+    },
+    {
+      "episode": 7,
+      "dx_mm": -8.73,
+      "dy_mm": 28.24,
+      "dyaw_deg": 23.59,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 146.15,
+      "pivot_deg": 7.64,
+      "pivot_tail_peak_rad_s": 0.0401,
+      "final_deg": 0.0023,
+      "xy_error_mm": 31.12,
+      "landing_stop": false
+    },
+    {
+      "episode": 8,
+      "dx_mm": 16.7,
+      "dy_mm": -18.32,
+      "dyaw_deg": -2.0,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.65,
+      "pivot_deg": 7.77,
+      "pivot_tail_peak_rad_s": 0.0346,
+      "final_deg": 0.0002,
+      "xy_error_mm": 5.89,
+      "landing_stop": true
+    },
+    {
+      "episode": 9,
+      "dx_mm": -27.37,
+      "dy_mm": -20.74,
+      "dyaw_deg": 10.98,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.93,
+      "pivot_deg": 7.78,
+      "pivot_tail_peak_rad_s": 0.0286,
+      "final_deg": 0.0005,
+      "xy_error_mm": 7.25,
+      "landing_stop": true
+    },
+    {
+      "episode": 10,
+      "dx_mm": 14.69,
+      "dy_mm": 28.05,
+      "dyaw_deg": -10.45,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.33,
+      "pivot_deg": 7.8,
+      "pivot_tail_peak_rad_s": 0.0271,
+      "final_deg": 0.0029,
+      "xy_error_mm": 6.26,
+      "landing_stop": true
+    },
+    {
+      "episode": 11,
+      "dx_mm": -7.77,
+      "dy_mm": -1.83,
+      "dyaw_deg": -18.63,
+      "noise_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "checks": {
+        "lift": true,
+        "pivot": true,
+        "stand": true
+      },
+      "lift_clearance_mm": 145.63,
+      "pivot_deg": 7.72,
+      "pivot_tail_peak_rad_s": 0.0987,
+      "final_deg": 0.0004,
+      "xy_error_mm": 5.97,
+      "landing_stop": true
+    }
+  ]
+}

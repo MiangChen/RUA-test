@@ -10,6 +10,8 @@ runtime_libs/
 .codex_orders/
 .codex_stage*.log
 .codex_stage*_out.md
+MUJOCO_LOG.TXT
+system2/logs/
 
 # Large external upstream downloads & bulky binary dumps
 assets_external/
