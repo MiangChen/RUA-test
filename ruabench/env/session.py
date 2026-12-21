@@ -248,6 +248,9 @@ class SimulationSession(ResourceScope):
             work_args += " --/app/useFabricSceneDelegate=false"
         from isaaclab.app import AppLauncher
 
+        extra_kit_args = os.environ.get("RUABENCH_EXTRA_KIT_ARGS", "")
+        experience = os.environ.get("RUABENCH_EXPERIENCE")
+
         launcher_type = AppLauncher
         app_ordinal = (
             int(app_device.split(":")[1]) if app_device and app_device.startswith("cuda:") else 0
@@ -274,11 +277,13 @@ class SimulationSession(ResourceScope):
                 enable_cameras=config.camera.enabled,
                 multi_gpu=False,
                 **({"device": app_device} if app_device is not None else {}),
+                **({"experience": experience} if experience else {}),
                 kit_args=texture_cache_kit_args()
                 + portable_kit_args()
                 + work_args
                 + kit_cache_kit_args(cache_role)
                 + thread_args
+                + (f" {extra_kit_args}" if extra_kit_args else "")
                 + f" --/renderer/activeGpu={rtx_gpu} --/renderer/multiGpu/enabled=false",
             )
         for sig, handler in saved_signals.items():

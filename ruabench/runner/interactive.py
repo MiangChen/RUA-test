@@ -219,7 +219,8 @@ class InteractiveBridge:
             slot.actions.frame_error = motion.frame_error
         config = run.episode_configs[self.env_id] if hasattr(run, "episode_configs") else run.config
         camera = config.environment.camera
-        for name in run.renderer.view_names:
+        view_names = tuple(run.renderer.view_names) if run.renderer is not None else ()
+        for name in view_names:
             if name == "external":
                 fov = slot.world.camera.camera_pose(camera.view)["vertical_fov_degrees"]
             elif name == "wrist":
@@ -267,7 +268,7 @@ class InteractiveBridge:
             "robot_base_pose": slot.world.robot.description()["base_pose"],
             "joint_names": list(slot.world.robot.joint_names),
             "gripper_max_width_m": slot.world.robot.gripper_max_width_m,
-            "cameras": list(run.renderer.view_names),
+            "cameras": list(view_names),
             "control_hz": run.config.run.control_hz,
             "mode": mode,
             "difficulty": difficulty,
@@ -364,7 +365,7 @@ class InteractiveBridge:
     def observation(self, run):
         # Offline callers must see the final action state even between regular
         # video capture ticks. Render that state without taking a physics step.
-        if getattr(run, "_offline", False):
+        if getattr(run, "_offline", False) and run.renderer is not None:
             run.renderer.drain(on_frame=run.record_frame)
             run.sync_render_frame()
             now = run.steps / run.config.environment.simulation.physics_hz
@@ -384,19 +385,23 @@ class InteractiveBridge:
         result = run.policy_observation(
             slot, run.steps / run.config.environment.simulation.physics_hz
         )
-        primary = (self.metadata or {}).get("primary_wrist_camera")
-        result["frame_id"] = run.renderer.last["frame_id"]
-        result["cameras"] = {
-            name: {
-                **calibration,
-                "pose": run.renderer.last["cameras"][name]["poses"][slot.index],
-                "frame_id": result["frame_id"],
-                "sim_time_s": result["captured_sim_time_s"],
+        if run.renderer is not None:
+            primary = (self.metadata or {}).get("primary_wrist_camera")
+            result["frame_id"] = run.renderer.last["frame_id"]
+            result["cameras"] = {
+                name: {
+                    **calibration,
+                    "pose": run.renderer.last["cameras"][name]["poses"][slot.index],
+                    "frame_id": result["frame_id"],
+                    "sim_time_s": result["captured_sim_time_s"],
+                }
+                for name, calibration in self.camera_calibration.items()
             }
-            for name, calibration in self.camera_calibration.items()
-        }
-        if primary in result["cameras"]:
-            result["cameras"].setdefault("wrist", result["cameras"][primary])
+            if primary in result["cameras"]:
+                result["cameras"].setdefault("wrist", result["cameras"][primary])
+        else:
+            result["frame_id"] = None
+            result["cameras"] = {}
         result["status"] = self._status(slot)
         if not slot.active:
             self.episode_start_s = slot.metrics.start

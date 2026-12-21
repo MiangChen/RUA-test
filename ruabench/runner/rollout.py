@@ -801,6 +801,23 @@ class RolloutRunner:
                     )
             if profiled:
                 env.timings["snapshot_s"].append(time.perf_counter() - started)
+            for slot in env.slots:
+                if not slot.active:
+                    continue
+                robot = slot.world.robot
+                link_names = tuple(getattr(robot.articulation, "body_names", ()))
+                link_poses = {name: robot.frame_pose(name) for name in link_names}
+                env.event(
+                    slot,
+                    type="state",
+                    sim_time_s=env.steps * dt,
+                    entity_positions={
+                        name: data["position"] for name, data in slot.state["entities"].items()
+                    },
+                    joint_pos=slot.state["robot"]["joint_pos"],
+                    link_poses=link_poses,
+                    lag_s=env.clock.lag_s(env.steps * dt),
+                )
             final_frame = len(env.slots) == 1 and not env.slots[0].active
             if env.renderer is not None and (env.steps % camera_steps == 0 or final_frame):
                 started = time.perf_counter() if profiled else 0.0
@@ -916,6 +933,9 @@ class RolloutRunner:
         try:
             if not env._initialized:
                 env._initialize()
+                stage_export = os.environ.get("RUABENCH_EXPORT_STAGE")
+                if stage_export:
+                    env.sim.stage.GetRootLayer().Export(stage_export)
             env._manual = False
             if env._owns_gc_freeze or not gc.get_freeze_count():
                 setup_started = time.monotonic()

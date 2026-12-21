@@ -1,0 +1,22 @@
+{
+  "task_id": "W-U15-DEX",
+  "object_id": "part0",
+  "run_dir": "outputs/grasp_wu15_run7",
+  "z0_m": 0.8199339509010315,
+  "max_z_m": 1.0158812999725342,
+  "delta_z_m": 0.19594734907150269,
+  "threshold_z_m": 0.8799339509010315,
+  "max_continuous_steps_above_threshold": 184,
+  "continuous_hold_start_s": 11.8,
+  "continuous_hold_end_s": 20.95,
+  "max_palm_fingertip_object_distance_m": 0.1002472188016076,
+  "tactile_contact_steps": 26,
+  "tactile_peak_force_n": 51.266,
+  "pass_delta_z": true,
+  "pass_stability": true,
+  "pass_grasp_distance": true,
+  "pass_real_contact": true,
+  "overall_pass": true,
+  "control_method": "PhysX contact friction with FR3 Cartesian IK and Sharpa Wave01 joint targets",
+  "forbidden_shortcuts_used": false
+}

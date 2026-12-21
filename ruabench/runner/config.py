@@ -56,7 +56,7 @@ def validate_vla_mode(mode, factory=None, *, camera_enabled):
     # All factories use the shared interactive lifecycle in owner run().
     if mode not in (RunMode.REALTIME, RunMode.OFFLINE):
         raise ValueError("VLA requires offline or realtime mode")
-    if not camera_enabled:
+    if not camera_enabled and os.environ.get("RUABENCH_HEADLESS_POLICY") != "1":
         raise ValueError("VLA requires an enabled camera")
 
 

@@ -1001,8 +1001,10 @@ class RUABenchEnvironment(TaskEnv):
         # The image buffers, camera poses and capture timestamps share this receipt.
         frame = getattr(self.renderer, "last", None) or {}
         captured_sim_s = frame.get("sim_time_s", frame.get("time_s", self.frame_time))
-        frames = {"external": self.renderer.snapshot(slot.index)}
-        if self.renderer.wrist_frame is not None:
+        frames = {}
+        if self.renderer is not None:
+            frames["external"] = self.renderer.snapshot(slot.index)
+        if self.renderer is not None and self.renderer.wrist_frame is not None:
             for view in self.renderer.view_names:
                 if view != "external":
                     frames[view] = self.renderer.snapshot(slot.index, view)
@@ -1064,7 +1066,7 @@ class RUABenchEnvironment(TaskEnv):
                 }
                 for name, metadata in frame["cameras"].items()
             }
-        if self.renderer.depth_buffers is not None:
+        if self.renderer is not None and self.renderer.depth_buffers is not None:
             depth_frames = {"external": self.renderer.snapshot_depth(slot.index)}
             if self.renderer.wrist_frame is not None:
                 for view in self.renderer.view_names:

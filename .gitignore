@@ -28,3 +28,12 @@ MUJOCO_LOG.TXT
 # Filesystem metadata remains ignored after documentation allowlists.
 ._*
 .DS_Store
+
+# Local Codex logs and summaries
+.codex_*.log
+.codex_*_summary.md
+
+# Tracked reproduction handover artifacts
+!repro_artifacts/
+!repro_artifacts/**
+!repro_artifacts/*.mp4
